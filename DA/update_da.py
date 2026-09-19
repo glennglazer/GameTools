@@ -91,8 +91,33 @@ def _ensure_daa_db(dao_db: Path, daa_db: Path) -> None:
         log.info('Re-created DAO:A DB at %s', daa_db)
 
 
+def _clear_unwritable_outputs(cmd: list) -> None:
+    """Delete any existing but non-writable file arguments in cmd.
+
+    Previous Docker runs may have left output files (raw JSON, parsed JSON)
+    owned by a different uid.  Scripts will fail trying to overwrite them.
+    Deleting only requires write access to the parent directory, not to the
+    file itself, so this works even when we can't chmod the file.
+    """
+    for arg in cmd:
+        p = Path(str(arg))
+        try:
+            if p.is_file() and not os.access(p, os.W_OK):
+                if os.access(p.parent, os.W_OK):
+                    log.info('Removing non-writable output file: %s', p)
+                    p.unlink()
+                else:
+                    log.warning(
+                        'Cannot remove non-writable output file '
+                        '(parent directory also not writable): %s', p
+                    )
+        except OSError:
+            pass  # best-effort; let the script fail with its own error if needed
+
+
 def run_step(label: str, cmd: list) -> None:
     """Run one pipeline step; relay its output; halt the process on failure."""
+    _clear_unwritable_outputs(cmd)
     log.info('[%s] starting', label)
     result = subprocess.run(
         [sys.executable] + [str(c) for c in cmd],

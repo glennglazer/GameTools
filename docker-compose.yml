@@ -5,6 +5,7 @@ services:
       args:
         USER_ID: ${UID:-1000}
         GROUP_ID: ${GID:-1000}
+    user: "${UID:-1000}:${GID:-1000}"
     volumes:
       - .:/app
       - /etc/passwd:/etc/passwd:ro
