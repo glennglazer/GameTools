@@ -116,7 +116,8 @@ def full_replace(df: pd.DataFrame, table: str, conn: sqlite3.Connection) -> None
 
 
 def create_unique_indexes(conn: sqlite3.Connection) -> None:
-    """Create unique indexes idempotently (IF NOT EXISTS)."""
+    """Create unique indexes idempotently (IF NOT EXISTS), skipping absent tables."""
+    import re as _re
     statements = [
         "CREATE UNIQUE INDEX IF NOT EXISTS idx_dai_armor_name "
         "ON inquisition_armor_schematics (name)",
@@ -150,6 +151,15 @@ def create_unique_indexes(conn: sqlite3.Connection) -> None:
     ]
     cur = conn.cursor()
     for ddl in statements:
+        # Skip index creation if the target table does not exist yet
+        m = _re.search(r'\bON\s+(\w+)\s*\(', ddl)
+        if m:
+            tbl = m.group(1)
+            exists = cur.execute(
+                "SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (tbl,)
+            ).fetchone()
+            if not exists:
+                continue
         cur.execute(ddl)
     conn.commit()
 

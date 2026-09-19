@@ -170,16 +170,35 @@ _CRITICAL_WT = """\
 """
 
 # ── Herbs upgrade cost section (pivot table: rows=herbs, cols=upgrades) ───────
+# Real DAI format: per-line cells, !style=...|Header format, Totals column at end.
+# Herb name cells use {{:HerbPage|style=iconmini}} transclusion (disambiguation
+# stripped by _page_to_display_name so "Spindleweed (Inquisition)" → "Spindleweed").
 _COLD_RESIST_HERBS_WT = """\
 === Cold Resistance Tonic ===
-{|class="wikitable"
-! Ingredient !! Duration I !! Duration II !! Power I
+{| class="daotable sortable collapsible" width="63%"
+!style="text-align:center; width: 23%;"|Upgrade
+!style="text-align:center; width: 15%;"|Duration I
+!style="text-align:center; width: 15%;"|Duration II
+!style="text-align:center; width: 15%;"|Power I
+!style="text-align:center; width: 10%;"|Totals
 |-
-| [[Spindleweed]] || 5 || <!--None--> || <!--None-->
+| {{:Spindleweed (Inquisition)|style=iconmini}}
+| 5
+| <!--None-->
+| <!--None-->
+| 5
 |-
-| [[Rashvine]] || <!--None--> || 5 || <!--None-->
+| {{:Rashvine|style=iconmini}}
+| <!--None-->
+| 5
+| <!--None-->
+| 5
 |-
-| [[Witherstalk]] || <!--None--> || <!--None--> || 5
+| {{:Witherstalk|style=iconmini}}
+| <!--None-->
+| <!--None-->
+| 5
+| 5
 |}
 """
 

@@ -105,96 +105,63 @@ def parse_template_fields(block: str) -> dict[str, str]:
     return fields
 
 
-# ── wikitable parser ─────────────────────────────────────────────────────────
+# ── per-line wikitable cell splitter ─────────────────────────────────────────
 
-def parse_wikitable_rows(wikitext: str) -> tuple[list[str], list[list[str]]]:
-    """Parse a wikitable into (header_cells, data_rows).
+def _parse_per_line_cells(block: str) -> list[str]:
+    """Split a per-line wikitable row block into cell content strings.
 
-    Returns:
-      headers: list of cleaned header cell strings
-      rows:    list of rows, each a list of cleaned cell strings
+    DAI wikitables use vertical format — each cell starts with a lone '|' line;
+    subsequent non-'|' lines (e.g. bullet-list items) belong to the same cell.
+    Skips '|}' (table end), '|-' (row separator), and table-level '|class'/
+    '|style' attributes.
     """
-    headers: list[str] = []
-    rows: list[list[str]] = []
-
-    for line in wikitext.splitlines():
+    cells: list[list[str]] = []
+    for line in block.splitlines():
         stripped = line.strip()
-        # Header row: starts with ! (may be ! A !! B !! C or ! A\n! B...)
-        if stripped.startswith("!") and not stripped.startswith("!-"):
-            raw_headers = re.split(r"\s*!!\s*", stripped.lstrip("!").strip())
-            headers = [clean_cell(h) for h in raw_headers]
-        # Data row: starts with | (single row with || separators)
-        elif stripped.startswith("|") and not stripped.startswith("|-") \
-                and not stripped.startswith("|+") and not stripped.startswith("|}") \
-                and not stripped.startswith("|class") and not stripped.startswith("|style"):
-            raw_cells = re.split(r"\s*\|\|\s*", stripped.lstrip("|").strip())
-            cells = [clean_cell(c) for c in raw_cells]
-            if cells:
-                rows.append(cells)
-
-    return headers, rows
+        if (
+            stripped.startswith("|")
+            and not stripped.startswith("|}")
+            and not stripped.startswith("|-")
+            and not stripped.startswith("|class")
+            and not stripped.startswith("|style")
+        ):
+            cells.append([stripped[1:]])   # strip leading '|'
+        elif cells and stripped:
+            cells[-1].append(stripped)
+    return ["\n".join(c).strip() for c in cells]
 
 
 # ── recipe section parser ────────────────────────────────────────────────────
 
-# Matches: {{:PageName|style=iconmini}} to get page name
-_TRANSCLUSION_RE = re.compile(r"\{\{:([^|]+)\|style=iconmini\}\}")
-# Matches: (N) for ingredient quantity
-_QTY_PARENS_RE = re.compile(r"\((\d+)\)")
-# Matches: N at start for ingredient quantity before transclusion
-_QTY_PREFIX_RE = re.compile(r"^(\d+)\s*\{")
-# Matches currency template
-_CURRENCY_RE = re.compile(r"\{\{CurrencyInquisition\|(\d+)\}\}")
-
-
-def _extract_page_name(cell_raw: str) -> str | None:
-    """Extract the wiki page name from {{:PageName|style=iconmini}}."""
-    m = _TRANSCLUSION_RE.search(cell_raw)
-    if m:
-        return m.group(1).strip()
-    # Fallback: wiki link [[Page|Display]]
-    m2 = re.search(r"\[\[([^\]|]+)(?:\|[^\]]*)?\]\]", cell_raw)
-    if m2:
-        return m2.group(1).strip()
-    return None
-
-
-def _extract_ingredient_qty(cell_raw: str) -> int | None:
-    """Extract ingredient quantity from a cell (e.g., '2' or '(2)')."""
-    # Pattern: N before transclusion
-    m = _QTY_PREFIX_RE.search(cell_raw)
-    if m:
-        return int(m.group(1))
-    # Pattern: (N) anywhere
-    m2 = _QTY_PARENS_RE.search(cell_raw)
-    if m2:
-        return int(m2.group(1))
-    # Plain integer cell
-    stripped = cell_raw.strip()
-    if stripped.isdigit():
-        return int(stripped)
-    return None
-
-
 def _page_to_display_name(page: str) -> str:
     """Convert a wiki page name to a display name (strip disambiguation suffixes)."""
     name = page.replace("_", " ")
-    # Strip (Inquisition) disambiguation
     name = re.sub(r"\s*\(Inquisition\)\s*$", "", name).strip()
-    # Strip (Dragon Age: Inquisition) disambiguation
     name = re.sub(r"\s*\(Dragon Age:.*?\)\s*$", "", name).strip()
     return name
+
+
+# Matches {{:PageName|...}} to capture the page name
+_TRANSCLUSION_NAME_RE = re.compile(r"\{\{:([^|{}]+)")
 
 
 def parse_recipe_section(section: dict) -> list[dict]:
     """Parse one recipe table section into recipe records.
 
-    Tries to parse the standard DAI recipe table which has columns:
-      Recipe Icon | Item Icon | Herb1 (qty) | Herb2 (qty) | ... | Cost
+    DAI recipe tables use per-line cell format (vertical wikitable style):
+      |-
+      |{{:FooRecipe|style=iconmini}}          ← cell 0: recipe icon
+      |{{:FooItem|style=iconmini}}            ← cell 1: item icon
+      |{{:Herb1 (Inquisition)|style=iconmini}} (N)  ← cell 2: base ingredients
+      |                                       ← cell 3: upgraded ingredients
+      * {{:Herb1|style=iconmini}} (N)
+      * {{:Herb2|style=iconmini}} (N)
+      |                                       ← cell 4: location (ignored)
+      * ...
 
-    Or the alternate column-per-herb format:
-      Recipe | Item | Herb1 | Herb2 | ... | Gold
-      where column headers are herb names and cell values are quantities.
+    Only the base ingredients (cell 2) are stored.
+    No gold cost: DAI potions cost only herbs; the CurrencyInquisition in the
+    Location cell is the purchase price for the *recipe*, not the crafting cost.
 
     Returns list of {name, type, gold, ingredients (JSON)} dicts.
     """
@@ -202,143 +169,43 @@ def parse_recipe_section(section: dict) -> list[dict]:
     wikitext = section["wikitext"]
     records: list[dict] = []
 
-    # Parse table headers and rows
-    headers, rows = parse_wikitable_rows(wikitext)
-
-    if headers and rows:
-        # Check if this is a column-per-herb format (headers contain herb names)
-        # Header 0 = Recipe, Header 1 = Item, middle = herbs, last = Gold/Cost
-        herb_col_indices: list[tuple[int, str]] = []
-        gold_col_idx = -1
-        item_col_idx = -1
-
-        for i, h in enumerate(headers):
-            h_clean = h.strip()
-            if i == 0:
-                continue  # recipe column
-            elif i == 1 or "potion" in h_clean.lower() or "tonic" in h_clean.lower() or "grenade" in h_clean.lower():
-                item_col_idx = i
-            elif "gold" in h_clean.lower() or "cost" in h_clean.lower() or "currency" in h_clean.lower():
-                gold_col_idx = i
-            elif h_clean:
-                # Assume it's a herb column
-                herb_col_indices.append((i, h_clean))
-
-        if herb_col_indices:
-            # Column-per-herb format
-            for row in rows:
-                if len(row) < 2:
-                    continue
-                item_page = _extract_page_name(row[item_col_idx]) if item_col_idx >= 0 and item_col_idx < len(row) else None
-                if not item_page:
-                    # Try first non-recipe cell with transclusion
-                    for cell in row[1:3]:
-                        p = _extract_page_name(cell)
-                        if p and "Recipe" not in p:
-                            item_page = p
-                            break
-                if not item_page:
-                    continue
-                name = _page_to_display_name(item_page)
-                ingredients: dict[str, int] = {}
-                for idx, herb_name in herb_col_indices:
-                    if idx < len(row):
-                        qty_str = row[idx].strip()
-                        if qty_str and not html_comment_is_none(qty_str) and qty_str.isdigit():
-                            qty = int(qty_str)
-                            if qty > 0:
-                                ingredients[herb_name] = qty
-                gold = 0
-                if gold_col_idx >= 0 and gold_col_idx < len(row):
-                    m = _CURRENCY_RE.search(section["wikitext"])
-                    if m:
-                        gold = int(m.group(1))
-                records.append({
-                    "name": name,
-                    "type": recipe_type,
-                    "gold": gold,
-                    "ingredients": json.dumps(ingredients),
-                })
-            return records
-
-    # Fallback: scan for rows with transclusion patterns
-    # Row format: | {{:RecipePage|...}} || {{:ItemPage|...}} || qty_herb_cells || {{CurrencyInquisition|N}}
-    lines = wikitext.splitlines()
-    i = 0
-    while i < len(lines):
-        line = lines[i].strip()
-        # Look for rows that start a recipe row (recipe transclusion with "Recipe" in name)
-        m_recipe = re.match(r"\|\s*\{\{:([^|]+Recipe[^|]*)\|style=iconmini\}\}", line)
-        if m_recipe:
-            recipe_pg = m_recipe.group(1).strip()
-            # Collect the rest of the row (may be on next lines until next |- or |})
-            row_lines = [line]
-            j = i + 1
-            while j < len(lines):
-                nxt = lines[j].strip()
-                if nxt.startswith("|-") or nxt.startswith("|}") or (
-                    nxt.startswith("|") and re.match(r"\|\s*\{\{:", nxt)
-                ):
-                    break
-                row_lines.append(nxt)
-                j += 1
-
-            # Split all row content by ||
-            full_row = " ".join(row_lines)
-            cells = [c.strip() for c in re.split(r"\|\|", full_row.lstrip("|"))]
-
-            # Find item page (first cell with transclusion not containing "Recipe")
-            item_page = None
-            for cell in cells:
-                p = _extract_page_name(cell)
-                if p and "Recipe" not in p:
-                    item_page = p
-                    break
-
-            if not item_page:
-                i += 1
-                continue
-
-            name = _page_to_display_name(item_page)
-
-            # Find ingredients: cells that have both a page name and a quantity
-            ingredients: dict[str, int] = {}
-            for cell in cells[2:]:  # skip recipe and item cells
-                # Try currency template first (cost cell)
-                if _CURRENCY_RE.search(cell):
-                    continue
-                p = _extract_page_name(cell)
-                if p:
-                    herb_name = _page_to_display_name(p)
-                    qty = _extract_ingredient_qty(cell)
-                    if qty and qty > 0:
-                        ingredients[herb_name] = qty
-                else:
-                    # Could be "N [[Herb]]" style
-                    m_qty_link = re.search(r"(\d+)\s+\[\[([^\]|]+)", cell)
-                    if m_qty_link:
-                        qty = int(m_qty_link.group(1))
-                        herb_name = _page_to_display_name(m_qty_link.group(2))
-                        if qty > 0:
-                            ingredients[herb_name] = qty
-
-            # Find gold cost
-            gold = 0
-            for cell in cells:
-                mc = _CURRENCY_RE.search(cell)
-                if mc:
-                    gold = int(mc.group(1))
-                    break
-
-            records.append({
-                "name": name,
-                "type": recipe_type,
-                "gold": gold,
-                "ingredients": json.dumps(ingredients),
-            })
-            i = j
+    for row_block in re.split(r"(?m)^\|-+\s*$", wikitext):
+        cells = _parse_per_line_cells(row_block)
+        if len(cells) < 3:
             continue
-        i += 1
+
+        # Cell 0: recipe icon — page name must contain "Recipe"
+        m0 = _TRANSCLUSION_NAME_RE.match(cells[0].strip())
+        if not m0 or "Recipe" not in m0.group(1):
+            continue
+
+        # Cell 1: item icon — any non-Recipe transclusion
+        m1 = _TRANSCLUSION_NAME_RE.match(cells[1].strip())
+        if not m1:
+            continue
+        item_page = m1.group(1).strip()
+        name = _page_to_display_name(item_page)
+
+        # Cell 2: base ingredients — {{:HerbPage|style=iconmini}} (N)
+        ingredients: dict[str, int] = {}
+        for m in re.finditer(
+            r"\{\{:([^|{}]+)\|style=iconmini\}\}\s*\((\d+)\)", cells[2]
+        ):
+            herb_page = m.group(1).strip()
+            qty = int(m.group(2))
+            herb_name = _page_to_display_name(herb_page)
+            if herb_name and qty > 0:
+                ingredients[herb_name] = qty
+
+        if not ingredients:
+            continue
+
+        records.append({
+            "name": name,
+            "type": recipe_type,
+            "gold": 0,
+            "ingredients": json.dumps(ingredients),
+        })
 
     return records
 
@@ -348,48 +215,76 @@ def parse_recipe_section(section: dict) -> list[dict]:
 def parse_herbs_section(section: dict) -> list[dict]:
     """Parse one potion's upgrade cost table from the herbs page.
 
-    The table format (pivot: rows=herbs, columns=upgrades):
-      ! Ingredient !! Upgrade I !! Upgrade II !! Upgrade III
-      |-
-      | [[Spindleweed]] || 5 || <!--None--> || <!--None-->
-      | [[Rashvine]] || <!--None--> || 5 || <!--None-->
+    DAI herbs tables also use per-line cell format.  Headers use the
+    !style="..."|HeaderName pattern (one header per line); data rows have
+    one cell per line starting with '|'.
 
-    Returns list of {upgrade_name, ingredients (JSON)} per upgrade column that
-    has at least one herb.
+    Table layout (rows=herbs, columns=upgrades):
+      ! Upgrade                      ← col 0: herb name
+      ! Increase Healing I           ← col 1: upgrade name
+      ! Increase Healing II          ← col 2: upgrade name
+      ! Totals                       ← last col: sum, excluded
+      |-
+      | {{:DawnLotus|style=iconmini}}
+      | 1
+      | <!--None-->
+      | 1                            ← Totals cell, excluded
+
+    Returns list of {potion, upgrade_name, ingredients (JSON)} per upgrade
+    column that has at least one herb.
     """
     potion_name = section["name"]
     wikitext = section["wikitext"]
     records: list[dict] = []
 
-    headers, rows = parse_wikitable_rows(wikitext)
+    # Parse headers: each !-prefixed line holds one header name
+    headers: list[str] = []
+    for line in wikitext.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("!") and not stripped.startswith("!-"):
+            text = stripped.lstrip("!")
+            # Handle !style="..."|HeaderName format — take text after last |
+            if "|" in text:
+                text = text.rsplit("|", 1)[1]
+            h = clean_cell(text)
+            if h:
+                headers.append(h)
+
     if not headers:
-        print(f"  WARNING: no table headers found in herbs section '{potion_name}'", file=sys.stderr)
+        print(f"  WARNING: no table headers found in herbs section '{potion_name}'",
+              file=sys.stderr)
         return records
 
-    # First column is herb name; remaining columns are upgrade names
-    upgrade_cols = headers[1:] if len(headers) > 1 else []
+    # Col 0 = herb name; last col = "Totals" (skip); middle cols = upgrade names
+    upgrade_cols = headers[1:-1] if len(headers) > 2 else headers[1:]
     if not upgrade_cols:
-        print(f"  WARNING: no upgrade columns in herbs section '{potion_name}'", file=sys.stderr)
+        print(f"  WARNING: no upgrade columns in herbs section '{potion_name}'",
+              file=sys.stderr)
         return records
 
     # Build dict: upgrade_col → {herb: qty}
     upgrade_ingredients: dict[str, dict[str, int]] = {col: {} for col in upgrade_cols}
 
-    for row in rows:
-        if len(row) < 2:
+    for row_block in re.split(r"(?m)^\|-+\s*$", wikitext):
+        cells = _parse_per_line_cells(row_block)
+        if len(cells) < 2:
             continue
-        herb_name = strip_links(row[0]).strip()
+
+        # Cell 0: herb icon {{:HerbPage|style=iconmini}}
+        m0 = _TRANSCLUSION_NAME_RE.search(cells[0])
+        if not m0:
+            continue
+        herb_page = m0.group(1).strip()
+        herb_name = _page_to_display_name(herb_page)
         if not herb_name:
             continue
-        # Strip (Inquisition) disambiguation
-        herb_name = re.sub(r"\s*\(Inquisition\)\s*$", "", herb_name).strip()
-        herb_name = re.sub(r"\s*\(Dragon Age:.*?\)\s*$", "", herb_name).strip()
 
+        # Cells 1..len(upgrade_cols): one quantity per upgrade (skip Totals at end)
         for col_idx, upgrade_name in enumerate(upgrade_cols):
-            cell_idx = col_idx + 1  # offset by herb column
-            if cell_idx >= len(row):
+            cell_idx = col_idx + 1
+            if cell_idx >= len(cells):
                 continue
-            cell_val = row[cell_idx].strip()
+            cell_val = cells[cell_idx].strip()
             if not cell_val or html_comment_is_none(cell_val):
                 continue
             if cell_val.isdigit():
