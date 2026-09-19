@@ -1,0 +1,2 @@
+ sg docker -c "docker compose up -d dev"
+ sg docker -c "docker compose exec dev bash"
