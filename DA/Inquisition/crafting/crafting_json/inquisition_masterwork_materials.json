@@ -1,0 +1,974 @@
+[
+  {
+    "name": "Fade-Touched August Ram Leather (Ability Cost)",
+    "material_type": "Leather",
+    "effect": "Abilities cost 7.5% less Mana/Stamina.",
+    "tier": 2,
+    "location": "Various",
+    "acquisition": "* Randomly looted from august rams in the Emerald Graves, Emprise du Lion and the Wastes.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched August Ram Leather (Horn of Valor)",
+    "material_type": "Leather",
+    "effect": "10% chance to grant 8 seconds of Horn of Valor.",
+    "tier": 2,
+    "location": "Various",
+    "acquisition": "* Randomly looted from august rams in Emprise du Lion, Emerald Graves and the Wastes.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Bear Hide (Max Stamina)",
+    "material_type": "Leather",
+    "effect": "Increase maximum Stamina by 15.",
+    "tier": 2,
+    "location": "Hinterlands Storm Coast",
+    "acquisition": "* Randomly looted from bears in the Hinterlands and on the Coast.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Bear Hide (Stamina)",
+    "material_type": "Leather",
+    "effect": "On kill: Grants 35 Stamina.",
+    "tier": 2,
+    "location": "Hinterlands Storm Coast",
+    "acquisition": "* Randomly looted from bears in the Hinterlands and on the Coast.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Bloodstone (Damage)",
+    "material_type": "Metal",
+    "effect": "7.5% extra damage for each enemy within 8 meters.",
+    "tier": 2,
+    "location": "Various",
+    "acquisition": "* Randomly found on the Plains, Emerald Graves and Emprise du Lion. * Random trials reward after reaching level 13.",
+    "value": 599
+  },
+  {
+    "name": "Fade-Touched Bloodstone (Unbowed)",
+    "material_type": "Metal",
+    "effect": "5% chance to use Unbowed on a hit.",
+    "tier": 2,
+    "location": "Various",
+    "acquisition": "* Randomly found on the Plains, Emerald Graves and Emprise du Lion. * Random trials reward after reaching level 13.",
+    "value": 599
+  },
+  {
+    "name": "Fade-Touched Blue Vitriol (Max Stamina)",
+    "material_type": "Metal",
+    "effect": "Increase maximum Stamina by 10.",
+    "tier": 1,
+    "location": "Fallow Mire",
+    "acquisition": "* Randomly found in the Fallow Mire.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Bronto Hide (Max Stamina)",
+    "material_type": "Leather",
+    "effect": "Increase maximum Stamina by 10.",
+    "tier": 1,
+    "location": "Emerald Graves",
+    "acquisition": "* Randomly looted from brontos in the Emerald Graves.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Bronto Hide (Stamina)",
+    "material_type": "Leather",
+    "effect": "On kill: Grants 20 Stamina.",
+    "tier": 1,
+    "location": "Emerald Graves",
+    "acquisition": "* Randomly looted from brontos in the Emerald Graves.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Canine Leather (Damage)",
+    "material_type": "Leather",
+    "effect": "+10% damage bonus if not being hit for 5 seconds.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from black wolves, hyenas and mabari in the Hinterlands, Crestwood, the Coast, the Forbidden Oasis, the Plains, Emerald Graves, Emprise du Lion and the Approach.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Cotton (Heal)",
+    "material_type": "Cloth",
+    "effect": "On dying: 5% chance to heal for half health.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from One-Handed Warrior Highwaymen in Crestwood. * Randomly looted from mabari on the Coast. * Randomly looted from Blades of Hessarian on the Coast.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Cotton (Walking Bomb)",
+    "material_type": "Cloth",
+    "effect": "10% chance to apply Walking Bomb for 5 seconds, with detonation of 50% weapon damage.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from One-Handed Warrior Highwaymen in Crestwood. * Randomly looted from mabari on the Coast. * Randomly looted from Blades of Hessarian on the Coast.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Craggy Skin (Stealth)",
+    "material_type": "Leather",
+    "effect": "+75% faster movement speed when in Stealth",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from bogfishers in the Frostback Basin. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Craggy Skin (Veilstrike)",
+    "material_type": "Leather",
+    "effect": "10% chance to cast Veilstrike on a hit",
+    "tier": 3,
+    "location": "Frostback Basin",
+    "acquisition": "* Randomly looted from bogfishers and the Nox Morta in the Frostback Basin.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Dales Loden Wool (Caltrops)",
+    "material_type": "Cloth",
+    "effect": "10% chance to drop Caltrops on a hit, doing 70% weapon damage per second.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Red Templars in Emprise du Lion and the Arbor Wilds. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Dales Loden Wool (Focus)",
+    "material_type": "Cloth",
+    "effect": "+30% focus gain.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Red Templars in Emprise du Lion and the Arbor Wilds. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Darkened Samite (Focus)",
+    "material_type": "Cloth",
+    "effect": "7.5% extra focus for each enemy within 8 meters.",
+    "tier": 2,
+    "location": "Winter Palace Western Approach",
+    "acquisition": "* Randomly looted from Venatori in the Winter Palace and the Approach.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Darkened Samite (Mind Blast)",
+    "material_type": "Cloth",
+    "effect": "5% chance to cast Mind Blast on a hit.",
+    "tier": 2,
+    "location": "Winter Palace Western Approach",
+    "acquisition": "* Randomly looted from Venatori in the Winter Palace and the Approach.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Dawnstone (Heal)",
+    "material_type": "Metal",
+    "effect": "Heal 25% of damage taken over 10 seconds.",
+    "tier": 3,
+    "location": "Emprise du Lion Frostback Basin",
+    "acquisition": "* Randomly found in Emprise du Lion. * Randomly looted from Fade rifts in the Frostback Basin.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Dawnstone (Walking Fortress)",
+    "material_type": "Metal",
+    "effect": "10% chance to grant 5 seconds of Walking Fortress.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly found in Emprise du Lion. * Randomly looted from Fade rifts in the Frostback Basin. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Deepstalker Hide (Fear)",
+    "material_type": "Leather",
+    "effect": "2% chance to cast Fear on a hit.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from deepstalkers on the Coast and Crestwood. * Randomly looted from deepstalkers in the Deep Roads.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Deepstalker Hide (Poison)",
+    "material_type": "Leather",
+    "effect": "On hit: 5% chance to apply poison.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from deepstalkers on the Coast and Crestwood. * Randomly looted from deepstalkers in the Deep Roads.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Dragonling Scales (Berserk)",
+    "material_type": "Leather",
+    "effect": "Berserk: +10% damage bonus +100% damage from all sources.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from dragonlings in the Hinterlands, the Coast, Emprise du Lion and the Wastes.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Dragonling Scales (Immolate)",
+    "material_type": "Leather",
+    "effect": "10% chance to inflict Immolate damage at 50% weapon power.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from dragonlings in the Hinterlands, the Coast, Emprise du Lion and the Wastes.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Drakestone (Max Stamina)",
+    "material_type": "Metal",
+    "effect": "Increase maximum Stamina by 10.",
+    "tier": 1,
+    "location": "Hinterlands",
+    "acquisition": "* Randomly found in the Hinterlands and Valammar.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Druffalo Hide (Max Stamina)",
+    "material_type": "Leather",
+    "effect": "Increase maximum Stamina by 10.",
+    "tier": 1,
+    "location": "Crestwood",
+    "acquisition": "* Randomly looted from druffalos in Crestwood.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Everite (Heal)",
+    "material_type": "Metal",
+    "effect": "Heal 25% of damage taken over 10 seconds.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly found in the Emerald Graves and Emprise du Lion. * Randomly found in the Frostback Basin. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Everite (Walking Fortress)",
+    "material_type": "Metal",
+    "effect": "10% chance to grant 3 seconds of Walking Fortress. (stated effect)10% chance to grant 5 seconds of Walking Fortress. (actual effect)",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly found in the Emerald Graves and Emprise du Lion. * Randomly found in the Frostback Basin.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Everknit Wool (Caltrops)",
+    "material_type": "Cloth",
+    "effect": "10% chance to drop Caltrops on a hit, doing 50% weapon damage per second.",
+    "tier": 2,
+    "location": "Hinterlands Crestwood",
+    "acquisition": "* Randomly looted from Red Templars in the Hinterlands and Crestwood.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Everknit Wool (Focus)",
+    "material_type": "Cloth",
+    "effect": "+7.5% extra focus for each enemy within 8 meters. (stated effect)+20% focus gain. (actual effect)",
+    "tier": 2,
+    "location": "Hinterlands Crestwood",
+    "acquisition": "* Randomly looted from Red Templars in the Hinterlands and Crestwood.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Fennec Fur (Speed)",
+    "material_type": "Leather",
+    "effect": "+25% faster movement speed when in Stealth",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from fennecs in the Hinterlands, Crestwood, the Coast, the Forbidden Oasis, the Plains, Emerald Graves, the Approach and the Wastes.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Great Bear Hide (Max Stamina)",
+    "material_type": "Leather",
+    "effect": "Increase maximum Stamina by 20.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from great bears in the Emerald Graves and Emprise du Lion. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Great Bear Hide (Stamina)",
+    "material_type": "Leather",
+    "effect": "On kill: Grants 50 Stamina.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from great bears in the Emerald Graves and Emprise du Lion. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Gurgut Skin (Guard)",
+    "material_type": "Leather",
+    "effect": "On Hit: Gain 5 Guard",
+    "tier": 3,
+    "location": "Exalted Plains Frostback Basin",
+    "acquisition": "* Randomly looted from gurguts on the Plains and the Frostback Basin.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Gurgut Skin (Speed)",
+    "material_type": "Leather",
+    "effect": "+50% faster movement speed when in Stealth",
+    "tier": 2,
+    "location": "Exalted Plains Frostback Basin",
+    "acquisition": "* Randomly looted from gurguts on the Plains and the Frostback Basin.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Gurn Hide (Health)",
+    "material_type": "Leather",
+    "effect": "Take only 1 damage from all attacks, but health lowered to 12. (effect shown)On hit: 10% chance to apply poison (actual effect)",
+    "tier": 2,
+    "location": "Western Approach",
+    "acquisition": "* Randomly looted from gurns in the Approach.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Halla Leather (Stealth)",
+    "material_type": "Leather",
+    "effect": "Enter Stealth when not attacking during combat (stated effect).Increase maximum Stamina by 15. (actual effect).",
+    "tier": 2,
+    "location": "Exalted Plains",
+    "acquisition": "* Randomly looted from halla on the Plains.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Hardened Gurn Hide (Damage)",
+    "material_type": "Leather",
+    "effect": "+30% damage bonus if not being hit for 5 seconds.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from gurns in the Wastes. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Hardened Gurn Hide (Immolate)",
+    "material_type": "Leather",
+    "effect": "10% chance to inflict Immolate damage at 100% weapon power.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from gurns in the Wastes. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Highever Weave (Magic)",
+    "material_type": "Cloth",
+    "effect": "On kill: +20 to magic for 10 seconds",
+    "tier": 2,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Carta in Valammar. * Randomly looted from Hurlocks in Valammar and on the Coast. * Randomly looted from Venatori Marksman in the Approach. * Randomly looted from assassins during Josephine's inner circle quest Of Somewhat Fallen Fortune.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Honeycomb",
+    "material_type": "Cloth",
+    "effect": "On hit: Chance to inflict Bees! on target.",
+    "tier": 3,
+    "location": "Sundered Hall, Shattered Library",
+    "acquisition": "* Looted in the Shattered Library's Sundered Hall, from a skeleton covered in bees.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Imperial Vestment Cotton (Heal)",
+    "material_type": "Cloth",
+    "effect": "On dying: 15% chance to heal for half health.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Sentinel elves in the Arbor Wilds and Temple of Mythal. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Imperial Vestment Cotton (Walking Bomb)",
+    "material_type": "Cloth",
+    "effect": "10% chance to apply Walking Bomb for 5 seconds, with detonation of 100% weapon damage.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Sentinel elves in the Arbor Wilds and Temple of Mythal. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Infused Vyrantium Samite (Focus)",
+    "material_type": "Cloth",
+    "effect": "10% extra focus for each enemy with 8 meters.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Venatori in the Wastes. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Infused Vyrantium Samite (Mind Blast)",
+    "material_type": "Cloth",
+    "effect": "10% chance to cast Mind Blast on a hit.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Venatori in the Wastes. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Iron (Heal)",
+    "material_type": "Metal",
+    "effect": "Heal 15% of damage taken over 10 seconds.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly found in Haven, the Hinterlands, the Coast and Crestwood.",
+    "value": 1949
+  },
+  {
+    "name": "Fade-Touched Iron (Unbowed)",
+    "material_type": "Metal",
+    "effect": "2% chance to use Unbowed on a hit.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly found in Haven, the Hinterlands, the Coast and Crestwood.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched King's Willow Weave (Magic)",
+    "material_type": "Cloth",
+    "effect": "On kill: +30 to magic for 10 seconds",
+    "tier": 3,
+    "location": "Emprise du Lion",
+    "acquisition": "* Randomly looted from Darkspawn and Ghouls in Emprise du Lion.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Lambswool (Caltrops)",
+    "material_type": "Cloth",
+    "effect": "10% chance to drop Caltrops on a hit, doing 30% weapon damage per second.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Templars Knights and Templar Archers in the Hinterlands during the Mage-Templar War.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Lambswool (Guard)",
+    "material_type": "Cloth",
+    "effect": "On hit: Gain 2 Guard",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Templars Knights and Templar Archers in the Hinterlands during the Mage-Templar War.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Lurker Scales (Stealth)",
+    "material_type": "Leather",
+    "effect": "+75% faster movement speed when in Stealth",
+    "tier": 3,
+    "location": "Hissing Wastes Frostback Basin",
+    "acquisition": "* Randomly looted from lurkers in the Wastes. * Randomly looted from lurkers in the Frostback Basin.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Lurker Scales (Veilstrike)",
+    "material_type": "Leather",
+    "effect": "10% chance to cast Veilstrike on a hit",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from lurkers in the Wastes. * Randomly looted from lurkers in the Frostback Basin. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Lustrous Cotton (Heal)",
+    "material_type": "Cloth",
+    "effect": "On dying: 10% chance to heal for half health.",
+    "tier": 2,
+    "location": "Hinterlands Western Approach",
+    "acquisition": "* Randomly looted from Outlaws in the Hinterlands. * Randomly looted from One-Handed Warrior White Claws in the Approach.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Lustrous Cotton (Walking Bomb)",
+    "material_type": "Cloth",
+    "effect": "10% chance to apply Walking Bomb for 5 seconds, with detonation of 75% weapon damage.",
+    "tier": 2,
+    "location": "Hinterlands Western Approach",
+    "acquisition": "* Randomly looted from Outlaws in the Hinterlands. * Randomly looted from One-Handed Warrior White Claws in the Approach.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Nevarrite (Abyss)",
+    "material_type": "Metal",
+    "effect": "Chance to cast Pull of the Abyss on hit.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly found in the Wastes. * Randomly looted from Fade rifts in the Frostback Basin. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Nevarrite (Explode)",
+    "material_type": "Metal",
+    "effect": "On kill: Target explodes for 75% weapon damage",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly found in the Wastes. * Randomly looted from Fade rifts in the Frostback Basin. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Nugskin (Stealth)",
+    "material_type": "Leather",
+    "effect": "+25% faster movement speed when in Stealth",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from nugs in the Hinterlands, the Coast, Forbidden Oasis, Crestwood, the Plains, Emerald Graves and Emprise du Lion.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Nugskin (Veilstrike)",
+    "material_type": "Leather",
+    "effect": "2% chance to cast Veilstrike on a hit",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from nugs in the Hinterlands, the Coast, Forbidden Oasis, Crestwood, the Plains, Emerald Graves and Emprise du Lion.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Obsidian (Chain Lightning)",
+    "material_type": "Metal",
+    "effect": "10% chance to inflict Chain Lightning damage at 75% weapon power.",
+    "tier": 2,
+    "location": "Various",
+    "acquisition": "* Randomly found in the Hinterlands around the Blood Cliffs, Crestwood, the Plains and Emerald Graves.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Obsidian (Guard)",
+    "material_type": "Metal",
+    "effect": "On hit: Gain 3 Guard",
+    "tier": 2,
+    "location": "Various",
+    "acquisition": "* Randomly found in the Hinterlands around the Blood Cliffs, Crestwood, the Plains and Emerald Graves. * Looted in Redcliffe Village, from a chest inside the house on the right at top of the small hill. * Looted in Hinterlands from containers in the Dwarven Boat on the far north side of the Blood Cliffs region.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Onyx (Chain Lightning)",
+    "material_type": "Metal",
+    "effect": "10% chance to inflict Chain Lightning damage at 50% weapon power.",
+    "tier": 1,
+    "location": "Hinterlands",
+    "acquisition": "* Randomly found in the Hinterlands at the Mage Hideout, Templar Encampment and Grand Forest Villa.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Onyx (Guard)",
+    "material_type": "Metal",
+    "effect": "On hit: Gain 2 Guard",
+    "tier": 1,
+    "location": "Hinterlands",
+    "acquisition": "* Randomly found in the Hinterlands at the Mage Hideout, Templar Encampment and Grand Forest Villa.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Paragon's Luster (Heal)",
+    "material_type": "Metal",
+    "effect": "Heal 20% of damage taken over 10 seconds.",
+    "tier": 2,
+    "location": "Various",
+    "acquisition": "* Randomly found in the Forbidden Oasis, the Plains and the Approach.",
+    "value": 2999
+  },
+  {
+    "name": "Fade-Touched Paragon's Luster (Walking Fortress)",
+    "material_type": "Metal",
+    "effect": "10% chance to grant 3 seconds of Walking Fortress.",
+    "tier": 2,
+    "location": "Various",
+    "acquisition": "* Randomly found in the Forbidden Oasis, the Plains and the Approach.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Phoenix Scales (Damage)",
+    "material_type": "Leather",
+    "effect": "+20% damage bonus if not being hit for 5 seconds.",
+    "tier": 2,
+    "location": "Western Approach",
+    "acquisition": "* Randomly looted from phoenixes in the Approach.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Phoenix Scales (Immolate)",
+    "material_type": "Leather",
+    "effect": "10% chance to inflict Immolate damage at 75% weapon power.",
+    "tier": 2,
+    "location": "Western Approach",
+    "acquisition": "* Randomly looted from phoenixes in the Approach.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Plaideweave (Magic)",
+    "material_type": "Cloth",
+    "effect": "On kill: +10 to magic for 10 seconds",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Archer Highwaymen in Crestwood. * Randomly looted from Carta and Hurlocks in Valammar. * Randomly looted from Darkspawn in Crestwood, the Coast, Coracavus and the Approach.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Plush Fustian Velvet (Focus)",
+    "material_type": "Cloth",
+    "effect": "7.5% extra focus for each enemy within 8 meters. (stated effect)Abilities cost 10% less Mana/Stamina. (actual effect)",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Red Templars in Emprise du Lion and the Arbor Wilds. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Plush Fustian Velvet (Hidden Blades)",
+    "material_type": "Cloth",
+    "effect": "10% chance to use Hidden Blades on a hit, with 5 added hits.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Red Templars in Emprise du Lion and the Arbor Wilds. * Looted in the Frostback Basin, from a chest located within the right vault of Razikale's Reach (the chest is accessible upon correct completion of the floor puzzle); see main quest On Ameridan's Trail. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Pyrophite (Damage)",
+    "material_type": "Metal",
+    "effect": "7.5% extra damage for each enemy within 8 meters.",
+    "tier": 2,
+    "location": "Emerald Graves",
+    "acquisition": "* Randomly found in the Emerald Graves. * Rewarded upon completing war table operation Smash with any advisor.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Pyrophite (Unbowed)",
+    "material_type": "Metal",
+    "effect": "5% chance to use Unbowed on a hit.",
+    "tier": 2,
+    "location": "Emerald Graves",
+    "acquisition": "* Randomly found in the Emerald Graves.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Quillback Leather (Health)",
+    "material_type": "Leather",
+    "effect": "Take only 1 damage from all attacks, but health lowered to 12.",
+    "tier": 2,
+    "location": "Western Approach",
+    "acquisition": "* Randomly looted from quillbacks in the Approach.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Ram Leather (Ability Cost)",
+    "material_type": "Leather",
+    "effect": "Abilities cost 5% less Mana/Stamina.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from rams in the Hinterlands, the Coast and Crestwood.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Ram Leather (Horn of Valor)",
+    "material_type": "Leather",
+    "effect": "10% chance to grant 5 seconds of Horn of Valor.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from rams in the Hinterlands, the Coast and Crestwood.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Ring Velvet (Ability Cost)",
+    "material_type": "Cloth",
+    "effect": "Abilities cost 7.5% less Mana/Stamina.",
+    "tier": 2,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Freemen on the Plains. * Randomly looted from Harlequins in the Winter Palace. * Randomly looted from Raider Footpad White Claws in the Approach. * Randomly looted from corpses in the Cradle of Sulevin, Chateau d'Onterre, Din'an Hanin, the Plains, the Mire and the Lost Temple of Dirthamen.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Ring Velvet (Hidden Blades)",
+    "material_type": "Cloth",
+    "effect": "10% chance to use Hidden Blades on a hit, with 4 added hits.",
+    "tier": 2,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Freemen on the Plains. * Randomly looted from Harlequins in the Winter Palace. * Randomly looted from Raider Footpad White Claws in the Approach. * Randomly looted from corpses in the Cradle of Sulevin, Chateau d'Onterre, Din'an Hanin, the Plains, the Mire and the Lost Temple of Dirthamen.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Rough Hide (Poison)",
+    "material_type": "Leather",
+    "effect": "On hit: 10% chance to apply poison.",
+    "tier": 2,
+    "location": "Fallow Mire",
+    "acquisition": "* Randomly looted from bogfishers in the Mire.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Rough Hide (Veilstrike)",
+    "material_type": "Leather",
+    "effect": "5% chance to cast Veilstrike on a hit",
+    "tier": 2,
+    "location": "Fallow Mire",
+    "acquisition": "* Randomly looted from bogfishers in the Mire.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Royale Sea Silk (Ability Cost)",
+    "material_type": "Cloth",
+    "effect": "Abilities cost 20% less Mana/Stamina if not being hit for 5 seconds.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Venatori in the Wastes. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Royale Sea Silk (Fade Cloak)",
+    "material_type": "Cloth",
+    "effect": "10% chance to cast Fade Cloak on a hit.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Venatori in the Wastes. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Samite (Focus)",
+    "material_type": "Cloth",
+    "effect": "5% extra focus for each enemy within 8 meters.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from One-Handed Warrior Bandits and Outlaws in the Hinterlands. * Randomly looted from One-Handed Warrior Highwaymen in Crestwood.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Samite (Mind Blast)",
+    "material_type": "Cloth",
+    "effect": "2% chance to cast Mind Blast on a hit.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from One-Handed Warrior Bandits and Outlaws in the Hinterlands. * Randomly looted from One-Handed Warrior Highwaymen in Crestwood.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Serpentstone (Berserk)",
+    "material_type": "Metal",
+    "effect": "Berserk: +10% damage bonus, 100% damage from all sources.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly found on the Coast, Forbidden Oasis and the Wastes.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Serpentstone (Shield Bash)",
+    "material_type": "Metal",
+    "effect": "2% chance to use Shield Bash on a hit.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly found on the Coast, Forbidden Oasis and the Wastes.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Silk (Ability Cost)",
+    "material_type": "Cloth",
+    "effect": "Abilities cost 10% less Mana/Stamina if not being hit for 5 seconds.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Sellswords and Rebel Spellbinders in the Hinterlands during the Mage-Templar War.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Silk (Fade Cloak)",
+    "material_type": "Cloth",
+    "effect": "2% chance to cast Fade Cloak on a hit.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Sellswords and Rebel Spellbinders in the Hinterlands during the Mage-Templar War.",
+    "value": 1949
+  },
+  {
+    "name": "Fade-Touched Silk Brocade (Ability Cost)",
+    "material_type": "Cloth",
+    "effect": "Abilities cost 15% less Mana/Stamina if not being hit for 5 seconds.",
+    "tier": 2,
+    "location": "Various",
+    "acquisition": "* Randomly looted from arcane horrors. * Randomly looted from Prowler Highwaymen in Crestwood. * Looted from Venatori Mages in the Forbidden Oasis and the Approach.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Silk Brocade (Fade Cloak)",
+    "material_type": "Cloth",
+    "effect": "5% chance to cast Fade Cloak on a hit.",
+    "tier": 2,
+    "location": "Various",
+    "acquisition": "* Randomly looted from arcane horrors. * Randomly looted from Prowler Highwaymen in Crestwood. * Randomly Looted from Venatori Mages in the Forbidden Oasis and the Approach.",
+    "value": 2999
+  },
+  {
+    "name": "Fade-Touched Silverite (Chain Lightning)",
+    "material_type": "Metal",
+    "effect": "10% chance to inflict Chain Lightning damage at 100% weapon power.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly found in Emprise du Lion and the Arbor Wilds. * Randomly found in the Frostback Basin. * Randomly awarded from Deep Roads Expeditions: Bastion of the Pure Ore Harvesting (25% chance). * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Silverite (Guard)",
+    "material_type": "Metal",
+    "effect": "On hit: Gain 5 Guard",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly found in Emprise du Lion and the Arbor Wilds. * Randomly found in the Frostback Basin. * Randomly awarded from Deep Roads Expeditions: Bastion of the Pure Ore Harvesting (25% chance). * Random trials reward after reaching level 13. * Always found in the Rift Closure Loot Drop Node directly West of the Swampside Camp in the Frostback Basin.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Snoufleur Skin (Heal)",
+    "material_type": "Leather",
+    "effect": "On hit: heal 1% of maximum health",
+    "tier": 3,
+    "location": "Exalted Plains Emprise du Lion",
+    "acquisition": "* Randomly looted from snoufleurs on the Plains and Emprise du Lion.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Snoufleur Skin (Horn of Valor)",
+    "material_type": "Leather",
+    "effect": "10% chance to grant 12 seconds of Horn of Valor.",
+    "tier": 3,
+    "location": "Exalted Plains Emprise du Lion",
+    "acquisition": "* Randomly looted from snoufleurs on the Plains and Emprise du Lion.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Stormheart (Berserk)",
+    "material_type": "Metal",
+    "effect": "Berserk 30% damage bonus, 300% damage from all sources.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly found in the Flooded Caves, Emerald Graves and Arbor Wilds. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Stormheart (Shield Bash)",
+    "material_type": "Metal",
+    "effect": "10% chance to use Shield Bash on a hit.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly found in the Flooded Caves, Emerald Graves and Arbor Wilds. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Summer Stone (Damage)",
+    "material_type": "Metal",
+    "effect": "5% extra damage for each enemy within 8 meters.",
+    "tier": 1,
+    "location": "Storm Coast Fallow Mire",
+    "acquisition": "* Randomly found on the Coast and the Mire.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Summer Stone (Unbowed)",
+    "material_type": "Metal",
+    "effect": "2% chance to use Unbowed on a hit.",
+    "tier": 1,
+    "location": "Storm Coast Fallow Mire",
+    "acquisition": "* Randomly found on the the Coast and the Mire.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Tusket Hide (Veilstrike)",
+    "material_type": "Leather",
+    "effect": "10% Chance to cast Veilstrike on a hit (stated effect)5% Chance to cast Veilstrike on a hit (actual effect)",
+    "tier": 3,
+    "location": "Frostback Basin",
+    "acquisition": "* Randomly looted from tuskets in the Frostback Basin.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Varghest Scales (Damage)",
+    "material_type": "Leather",
+    "effect": "+20% damage bonus if not being hit for 5 seconds.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from varghests in the Approach. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Varghest Scales (Immolate)",
+    "material_type": "Leather",
+    "effect": "10% chance to inflict Immolate damage at 75% weapon power",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from varghests in the Approach. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Velveteen (Ability Cost)",
+    "material_type": "Cloth",
+    "effect": "Abilities cost 5% less Mana/Stamina.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Archer Highwaymen in Crestwood. * Randomly looted from Blades of Hessarian on the Coast. * Randomly looted from corpses in the Lost Temple of Dirthamen.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Velveteen (Hidden Blades)",
+    "material_type": "Cloth",
+    "effect": "10% chance to use Hidden Blades on a hit, with 3 added hits.",
+    "tier": 1,
+    "location": "Various",
+    "acquisition": "* Randomly looted from Archer Highwaymen in Crestwood. * Randomly looted from Blades of Hessarian on the Coast. * Randomly looted from corpses in the Lost Temple of Dirthamen.",
+    "value": 195
+  },
+  {
+    "name": "Fade-Touched Veridium (Berserk)",
+    "material_type": "Metal",
+    "effect": "Berserk: 20% damage bonus, 200% damage from all sources.",
+    "tier": 2,
+    "location": "Various",
+    "acquisition": "* Randomly found on the Plains, Crestwood and the Emerald Graves.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Veridium (Shield Bash)",
+    "material_type": "Metal",
+    "effect": "5% chance to use Shield Bash on a hit.",
+    "tier": 2,
+    "location": "Various",
+    "acquisition": "* Randomly found on the Plains, Crestwood and the Emerald Graves.",
+    "value": 299
+  },
+  {
+    "name": "Fade-Touched Volcanic Aurum (Focus)",
+    "material_type": "Metal",
+    "effect": "10% extra focus for each enemy within 8 meters.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly found in the Wastes. * Randomly looted from Fade rifts in the Frostback Basin. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Volcanic Aurum (Unbowed)",
+    "material_type": "Metal",
+    "effect": "10% chance to use Unbowed on a hit.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly found in the Wastes. * Randomly looted from Fade rifts in the Frostback Basin. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Wyvern Scales (Fear)",
+    "material_type": "Leather",
+    "effect": "10% chance to cast Fear on a hit.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from wyverns in Crestwood and the Wastes. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Fade-Touched Wyvern Scales (Poison)",
+    "material_type": "Leather",
+    "effect": "On hit: 15% chance to apply poison.",
+    "tier": 3,
+    "location": "Various",
+    "acquisition": "* Randomly looted from wyverns in Crestwood and the Wastes. * Random trials reward after reaching level 13.",
+    "value": 4799
+  },
+  {
+    "name": "Golden Halla Hide (Stealth)",
+    "material_type": "Leather",
+    "effect": "10% chance to cast Fade Cloak on a hit.",
+    "tier": 2,
+    "location": "Exalted Plains Elven Mountain Ruins",
+    "acquisition": "* Looted from Hanal'ghilan on the Plains. * Looted from the Golden Halla encountered in the Elven Mountain Ruins.",
+    "value": 4799
+  }
+]

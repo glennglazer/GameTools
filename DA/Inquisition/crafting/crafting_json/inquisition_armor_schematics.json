@@ -1,0 +1,1973 @@
+[
+  {
+    "name": "Adventurer Hat Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Antaam-saar Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Apprentice Armor Arms Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Apprentice Armor Legs Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Apprentice Armor Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Apprentice Coat Arms Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Apprentice Coat Legs Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Apprentice Coat Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Apprentice Mail Arms Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Apprentice Mail Legs Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Apprentice Mail Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Armor of the Dragon Hunter Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 12, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Assassin Hat Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 10, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Avvar Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemage Armor Arms Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemage Armor Legs Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemage Armor Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemage Coat Arms Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemage Coat Legs Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemage Coat Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemage Cowl Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemage Mail Arms Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemage Mail Legs Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemage Mail Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemaster Armor Arms Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemaster Armor Legs Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemaster Armor Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemaster Coat Arms Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemaster Coat Legs Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemaster Coat Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemaster Mail Arms Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemaster Mail Legs Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemaster Mail Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Carta Coat Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Carta Hat Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Cole's Hat Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 10, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Cowl of the Pure Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 12, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dalish Scout Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 12, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dalish Warrior Armor Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Defender Armor Arms Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Defender Armor Legs Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Defender Armor Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Defender Coat Arms Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Defender Coat Legs Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Defender Coat Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Defender Mail Arms Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Defender Mail Legs Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Defender Mail Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dread Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 10, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Duke's Mane Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 11, \"material_type\": \"metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dwarven Helmet Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Elven Cowl Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Enchanter Armor Arms Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Enchanter Armor Legs Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Enchanter Armor Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Enchanter Coat Arms Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Enchanter Coat Legs Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Enchanter Coat Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Enchanter Mail Arms Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Enchanter Mail Legs Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Enchanter Mail Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Enhanced Antaam-saar Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Enhanced Avvar Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Enhanced Shokra-taar Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Enhanced Stone-Bear Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Fereldan Scout Hat Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Formal Attire Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Free Army Battlemage Armor Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Free Army Scout Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Free Army Warrior Armor Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Griffon Helmet Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 10, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Griffon Mail Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 13, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Griffon Plate Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 13, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Griffon Robes Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 13, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hat of Majesty Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 10, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Heavy Adventurer Armor Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Heavy Armor of the Dragon Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Helm of the Inquisitor Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 7, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hunter Armor Arms Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hunter Armor Legs Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hunter Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hunter Coat Arms Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hunter Coat Legs Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hunter Coat Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hunter Mail Arms Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hunter Mail Legs Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hunter Mail Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Inquisition Scout Hat Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 7, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Inquisitor Hat Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 7, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Keeper Robe Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 12, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Knight Helmet Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 10, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Legion of the Dead Armor Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 12, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Light Adventurer Armor Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Light Armor of the Dragon Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Medium Adventurer Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Medium Armor of the Dragon Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Orlesian Army Battlemage Armor Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 9, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Orlesian Army Scout Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Orlesian Army Warrior Armor Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Orlesian Helmet Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Orlesian Hennin Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 10, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Orlesian Mage Hat Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Overlord Helm Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 10, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Overseer Cowl Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 7, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Plate Mail of the Dragon Hunter Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 12, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Prowler Armor Arms Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Prowler Armor Legs Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Prowler Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Prowler Coat Arms Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Prowler Coat Legs Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Prowler Coat Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Prowler Mail Arms Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Prowler Mail Legs Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Prowler Mail Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Refined Battlemage Coat Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Refined Battlemage Mail Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Refined Battlemaster Coat Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Refined Battlemaster Mail Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Refined Prowler Coat Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Refined Prowler Mail Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Revered Defender Armor Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 14, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 10, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 10, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Revered Defender Helm Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 12, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Scout Armor Arms Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Scout Armor Legs Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Scout Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Scout Coat Arms Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Scout Coat Legs Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Scout Coat Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Scout Hat Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Scout Mail Arms Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Scout Mail Legs Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Scout Mail Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Seer Cowl Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Shokra-taar Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Skirmisher Hat Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Stone Stalker Coat Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 14, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 10, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 10, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Stone Stalker Mask Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 12, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Stone-Bear Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Apprentice Armor Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Apprentice Coat Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Apprentice Mail Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Battlemage Armor Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Battlemage Coat Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Battlemage Mail Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Battlemaster Armor Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Battlemaster Coat Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Battlemaster Mail Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Defender Armor Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Defender Coat Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Defender Mail Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Enchanter Armor Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Enchanter Coat Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Enchanter Mail Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Hunter Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Hunter Coat Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Hunter Mail Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Prowler Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Prowler Coat Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Prowler Mail Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Scout Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Scout Coat Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Scout Mail Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Vanguard Armor Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Vanguard Coat Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Vanguard Mail Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superb Antaam-saar Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 12, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superb Avvar Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superb Heavy Armor of the Dragon Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 12, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superb Light Armor of the Dragon Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 12, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superb Medium Armor of the Dragon Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 12, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superb Shokra-taar Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superb Stone-Bear Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Adventurer Hat Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 7, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Battlemage Armor Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Battlemage Coat Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Battlemage Mail Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Battlemaster Armor Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Battlemaster Coat Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Battlemaster Mail Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Enchanter Armor Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Enchanter Coat Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Enchanter Mail Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Hunter Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Hunter Coat Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Hunter Mail Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Inquisitor Hat Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 10, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Orlesian Helmet Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 10, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Prowler Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Prowler Coat Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Prowler Mail Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Seer Cowl Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 10, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Skirmisher Hat Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 10, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Vanguard Armor Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Vanguard Coat Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Vanguard Mail Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Venatori Helmet Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 10, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superior Warden Helmet Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 7, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Templar Armor Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Templar Helmet Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Templar Scribe Cowl Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "The Skin That Shields Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 12, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "The Skin That Stalks Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 12, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 10, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 10, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "The Skin That Strikes Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 12, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 10, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Vanguard Armor Arms Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Vanguard Armor Legs Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Vanguard Armor Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Vanguard Coat Arms Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Vanguard Coat Legs Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Vanguard Coat Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Vanguard Mail Arms Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Vanguard Mail Legs Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Vanguard Mail Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Venatori Helmet Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Vestments of the Dragon Hunter Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 12, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Vestments of the Pure Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 14, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 10, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 10, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Warden Battlemage Armor Schematic",
+    "schematic_type": "Light Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 9, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 9, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Warden Helmet Schematic",
+    "schematic_type": "Helmet",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Warden Scout Armor Schematic",
+    "schematic_type": "Medium Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Warden Warrior Armor Schematic",
+    "schematic_type": "Heavy Armor",
+    "tier": null,
+    "class_restriction": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  }
+]

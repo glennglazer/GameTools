@@ -1,0 +1,218 @@
+[
+  {
+    "name": "Cleansing Rune Schematic",
+    "rune_name": "Cleansing Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Corrupting Rune Schematic",
+    "rune_name": "Corrupting Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Demon-Slaying Rune Schematic",
+    "rune_name": "Demon-Slaying Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Dragon-Slaying Rune Schematic",
+    "rune_name": "Dragon-Slaying Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Fire Rune Schematic",
+    "rune_name": "Fire Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Frost Rune Schematic",
+    "rune_name": "Frost Rune",
+    "rune_type": null,
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Lightning Rune Schematic",
+    "rune_name": "Lightning Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Master Cleansing Rune Schematic",
+    "rune_name": "Master Cleansing Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Master Corrupting Rune Schematic",
+    "rune_name": "Master Corrupting Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Master Demon-Slaying Rune Schematic",
+    "rune_name": "Master Demon-Slaying Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Master Dragon-Slaying Rune Schematic",
+    "rune_name": "Master Dragon-Slaying Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Master Fire Rune Schematic",
+    "rune_name": "Master Fire Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Master Frost Rune Schematic",
+    "rune_name": "Master Frost Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Master Lightning Rune Schematic",
+    "rune_name": "Master Lightning Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Master Spirit Rune Schematic",
+    "rune_name": "Master Spirit Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Spirit Rune Schematic",
+    "rune_name": "Spirit Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Superb Cleansing Rune Schematic",
+    "rune_name": "Superb Cleansing Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Superb Corrupting Rune Schematic",
+    "rune_name": "Superb Corrupting Rune",
+    "rune_type": null,
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Superb Demon-Slaying Rune Schematic",
+    "rune_name": "Superb Demon-Slaying Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Superb Dragon-Slaying Rune Schematic",
+    "rune_name": "Superb Dragon-Slaying Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Superb Fire Rune Schematic",
+    "rune_name": "Superb Fire Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Superb Frost Rune Schematic",
+    "rune_name": "Superb Frost Rune",
+    "rune_type": null,
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Superb Lightning Rune Schematic",
+    "rune_name": "Superb Lightning Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  },
+  {
+    "name": "Superb Spirit Rune Schematic",
+    "rune_name": "Superb Spirit Rune",
+    "rune_type": "Rune",
+    "tier": null,
+    "materials": "[]",
+    "rune_effect": null,
+    "acquisition": null
+  }
+]

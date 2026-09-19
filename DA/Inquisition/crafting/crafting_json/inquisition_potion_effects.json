@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Antivan Fire",
+    "type": "Grenade",
+    "effect": "Spreads sticky fire at the target location, causing 46 burning damage every second to enemies inside the fire. The fire remains for 30 seconds."
+  },
+  {
+    "name": "Cold Resistance Tonic",
+    "type": "Tonic",
+    "effect": "Grants a 40% resistance against cold damage for 120 seconds."
+  },
+  {
+    "name": "Confusion Grenade",
+    "type": "Grenade",
+    "effect": "Enemies within the area of effect will attack other enemies for 20 seconds."
+  },
+  {
+    "name": "Electrical Resistance Tonic",
+    "type": "Tonic",
+    "effect": "Grants a 40% resistance against electric damage for 120 seconds."
+  },
+  {
+    "name": "Fire Resistance Tonic",
+    "type": "Tonic",
+    "effect": "Grants a 40% resistance against fire damage for 120 seconds."
+  },
+  {
+    "name": "Healing Mist",
+    "type": "Potion",
+    "effect": null
+  },
+  {
+    "name": "Healing Potion",
+    "type": "Potion",
+    "effect": null
+  },
+  {
+    "name": "Jar of Bees",
+    "type": "Grenade",
+    "effect": "Summons a swarm of bees at the target location for 30 seconds. The swarm attacks the first enemy that comes near it, for 163 damage per second for 15 seconds. <br> A target affected by the swarm has a 10% chance every second to become panicked."
+  },
+  {
+    "name": "Lyrium Potion",
+    "type": "Potion",
+    "effect": "Increases [[Attributes (Inquisition)|Magic]] by 30 for 20 seconds."
+  },
+  {
+    "name": "Mighty Offense Tonic",
+    "type": "Tonic",
+    "effect": "Applies a +13 damage bonus for 20 seconds."
+  },
+  {
+    "name": "Pitch Grenade",
+    "type": "Grenade",
+    "effect": "Coats the target location with pitch, which remains for 60 seconds, slowing any enemies that enter it."
+  },
+  {
+    "name": "Regeneration Potion",
+    "type": "Potion",
+    "effect": "Restores 26 health every 2 seconds for 60 seconds."
+  },
+  {
+    "name": "Rock Armor Tonic",
+    "type": "Tonic",
+    "effect": "Grants a +12 bonus to armor rating for 30 seconds."
+  },
+  {
+    "name": "Spirit Resistance Tonic",
+    "type": "Tonic",
+    "effect": "Grants a 40% resistance against spirit damage for 120 seconds."
+  },
+  {
+    "name": "Tears of the Dead",
+    "type": "Tonic",
+    "effect": "The next 3 hits inflict poison on the target, causing 44 damage per second for 15 seconds. The poison remains on the weapon for 10 seconds before expiring."
+  }
+]

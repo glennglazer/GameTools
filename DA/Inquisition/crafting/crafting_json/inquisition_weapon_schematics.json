@@ -1,0 +1,2330 @@
+[
+  {
+    "name": "Acolyte Staff Blade Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Adorned Staff Grip Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Anderfels Cleaver Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Andraste's Grasp Schematic",
+    "weapon_type": "Dual-Blade Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Apostate Staff Blade Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Apostate Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Apprentice Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Archmage Staff Blade Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Archmage Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Archon Fire Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 20, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 12, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Armada Captain's Knife Schematic",
+    "weapon_type": "Dual-Blade Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Arming Sword Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Army Longsword Grip Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Avenger Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 13, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 7, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Axe of Green Edges Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Axe of the Dragon Hunter Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 20, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 12, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Balanced Dagger Grip Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Balanced Dagger Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Balanced Dual-Blade Grip Schematic",
+    "weapon_type": "Dual-Blade Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Balanced Greatsword Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Balanced Longsword Grip Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 7, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Balanced One-Handed Haft Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 7, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Barbarian Rock-Crasher Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 11, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemage Staff Blade Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Battlemage Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bianca Aiming I (Enhanced) Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 5, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bianca Aiming I Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bianca Aiming II (Enhanced) Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bianca Aiming II Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bianca Aiming III (Enhanced) Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 11, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bianca Aiming III Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 9, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bianca Aiming IV Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 14, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bianca Arms I (Enhanced) Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 7, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bianca Arms I Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bianca Arms II (Enhanced) Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bianca Arms II Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bianca Arms III (Enhanced) Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bianca Arms III Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bianca Arms IV (Enhanced) Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bianca Arms VII Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 10, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Blade of Red Birth Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 11, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Blade of Tidarion Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 12, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 12, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 12, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bladed Longbow Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Blunt Pommel Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 2, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Blunt Staff Edge Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bound Two-Handed Haft Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bow of the Beresaad Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bow of the Dragon Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Brand Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Bulky One-Handed Haft Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Butterfly Greatsword Grip Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Chalice Dagger Grip Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Chromatic Greatsword Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 20, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 12, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Coiled Strike Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Condensed Two-Handed Haft Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Crow Dual-Blade Schematic",
+    "weapon_type": "Dual-Blade Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Curved Dagger Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Curved Greatsword Grip Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Curved Longsword Grip Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Curved Staff Grip Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 2, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dagger of the Dragon Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Darkspawn Alpha Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Darkspawn Alpha Shield Schematic (Tier 3)",
+    "weapon_type": "Shield",
+    "tier": 3,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 10, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Darkspawn Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Decorative Pommel Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Decorative Two-Handed Haft Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dense Dual-Blade Grip Schematic",
+    "weapon_type": "Dual-Blade Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dense Longbow Grip Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dense Longbow Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dense Longsword Grip Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 7, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dense One-Handed Haft Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dense Staff Grip Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dense Two-Handed Haft Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Disciple Staff Blade Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Disciple Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Double-Bearded Axe Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dragon Staff Blade Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dual Spike-Blade Schematic",
+    "weapon_type": "Dual-Blade Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dual-Crescent Greatsword Grip Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dual-Curved Blade Schematic",
+    "weapon_type": "Dual-Blade Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dwarven Longsword Grip Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dwarven Longsword Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dwarven Maul Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dwarven Proving Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Dwarven Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Edged Dual-Blade Grip Schematic",
+    "weapon_type": "Dual-Blade Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Elgar'nan Enaste Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 20, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 12, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Enchanter Staff Blade Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Enchanter Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Encore Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Engraved Beard-Axe Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Engraved Longbow Grip Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 12, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Engraved Pommel Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Etched Pommel Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Fang Longsword Grip Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Fereldan Greatsword Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Firm Bianca Grip Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 9, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Firm Bow Grip Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Firm Dual-Blade Grip Schematic",
+    "weapon_type": "Dual-Blade Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Firm Greatsword Grip Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Firm Greatsword Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Firm Pommel Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "First Enchanter Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Formation Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Greatsword of the Dragon Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Grey Warden Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Griffon Mace Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Grunsmann's Bow Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Guarded Longbow Grip Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hakkon's Honor Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 14, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 7, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hakkon's Mercy Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 10, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hakkon's Valor Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 20, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 12, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hakkon's Wisdom Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 9, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hakkon's Wrath Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 20, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 12, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Heavy Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hilted One-Handed Haft Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hilted Staff Grip Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hossberg Twainer Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Hunting Bow Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Inscribed Bearded Axe Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Inscribed Staff Grip Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Inscribed Two-Handed Haft Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Jagged Battleaxe Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Jeweled Pommel Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Jeweled Staff Blade Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 2, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Keeper Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Kirkwall Mace Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Kite Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Knight Commander Longbow Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Leaf Mace Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Legion Mace Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Lionhead Maul Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Long-Bearded Axe Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Longsword of the Dragon Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Lyrium-Infused Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 10, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Lyrium-Reinforced Longbow Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 10, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Magister Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Archon Staff Blade Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Archon Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Balanced One-Handed Haft Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 9, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Balanced Pommel Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Battlemage Staff Grip Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Bound Longbow Grip Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 14, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Brute Hammer Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Carta Punisher Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Crescent Greatsword Grip Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Crow Blade Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Dagger Grip Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Dense Pommel Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Dual Curved Blade Schematic",
+    "weapon_type": "Dual-Blade Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Dual-Blade Slicer Schematic",
+    "weapon_type": "Dual-Blade Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Dwarven Mace Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Dwarven Maul Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 7, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Enchanter Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Engraved Greatsword Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 7, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Engraved Two-Handed Haft Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Etched Greatsword Grip Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Etched Two-Handed Grip Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Fereldan Broadaxe Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 7, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Firm Bianca Grip Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 11, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Firm Pommel Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Gilded Bianca Grip Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 14, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Grey Warden Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 11, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Guard Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 7, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Heavy Axe Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Hilted One-Handed Haft Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Horned Pommel Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Inscribed Axe Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Inscribed One-Handed Haft Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Jagged Battleaxe Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Jeweled Greatsword Grip Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Kirkwall Mace Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Mabari Grip Schematic",
+    "weapon_type": "Dual-Blade Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Magister Staff Blade Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 5, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Mortalitasi Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Nevarran Sword Grip Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Notched Staff Grip Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Ornate Bianca Grip Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Ornate Dagger Grip Schematic",
+    "weapon_type": "Dual-Blade Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Ornate Greatsword Grip Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Ornate Longbow Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 7, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Ornate One-Handed Haft Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 9, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Ornate Two-Handed Haft Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Qunari Staff Blade Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Reinforced Pommel Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Reinforced Two-Handed Haft Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Seeker Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 7, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Sentinel Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 10, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Serrated Greatsword Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Skull Grip Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 9, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Spiked Longbow Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Sten Sword Grip Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 9, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Sturdy Bianca Grip Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Tevinter Longsword Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Wave Blade Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Winged Longbow Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Masterwork Witch Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 7, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Maul of the Dragon Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Mortalitasi Firm Club Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Noble Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Notched Staff Grip Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Notched Two-Handed Haft Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Ornate Battleaxe Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Ornate Bianca Grip Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Ornate Dagger Grip Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Ornate Greatsword Grip Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Ornate One-Handed Haft Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 7, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Ornate Pommel Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Ornate Staff Blade Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Perseverance Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 20, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 12, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Pointed Dagger Grip Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 2, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Pointed Dual-Blade Schematic",
+    "weapon_type": "Dual-Blade Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Pointed Maul Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Polished Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Prismatic Greataxe Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 16, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 12, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Raider Hatchet Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Raider Sword Grip Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 5, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Recurved Longbow Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Reinforced Bow Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Reinforced One-Handed Haft Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 7, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Reinforced Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Revered Defender Bulwark Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 12, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 5, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Revered Defender Longsword Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 15, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 9, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Revered Defender Maul Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Ribsplitter Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Round Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Rugged Bow Grip Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Rugged Dagger Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Rugged Longbow Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Rugged One-Handed Haft Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Rugged Staff Grip Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 2, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Rugged Two-Handed Haft Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sacrificial Dagger Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sad Weapon Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sata-Kas Iss Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Seer Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sentinel Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Serpent's Rage Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sharp Pommel Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Shield of the Dragon Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Shield of the Emperor Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 10, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Smooth Pommel Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Solid Longbow Grip Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 12, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Spiked Longbow Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Spiked Pommel Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Spiked Staff Grip Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Split Longsword Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Split Staff Grip Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Split-Blade Dagger Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Staff of Corruption Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 20, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 12, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Staff of the Dragon Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Stone Stalker Blade Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sturdy Bianca Grip Schematic",
+    "weapon_type": "Bianca",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sulevin Blade Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 20, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 12, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Sundering Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superb Bow of the Dragon Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superb Dagger of the Dragon Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superb Greatsword of the Dragon Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superb Longsword of the Dragon Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superb Maul of the Dragon Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superb Shield of the Dragon Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Superb Staff of the Dragon Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Swan Longbow Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Templar Greatsword Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Templar Longbow Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Templar Mace Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Templar Shield Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Tevinter Longsword Grip Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 7, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Tevinter Longsword Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "The Best Defense Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 8, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 5, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "The Dancer's Axe Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 7, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "The Knight's Second Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Defense\", \"qty\": 11, \"material_type\": \"Metal\"}, {\"slot_type\": \"Defense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Thick Greatsword Grip Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Thick Longbow Grip Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 12, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Thin Staff Grip Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Thorny Staff Grip Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Thrusting Longsword Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "War Hammer Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Wave Blade Schematic",
+    "weapon_type": "Dagger",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Wide Greatsword Grip Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Wide Greatsword Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Wide-Blade Sword Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Wintersbreath Schematic",
+    "weapon_type": "Shield",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 10, \"material_type\": \"Metal\"}, {\"slot_type\": \"Utility\", \"qty\": 4, \"material_type\": \"Metal\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Witch Staff Blade Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Witch Staff Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Wrapped Longbow Grip Schematic",
+    "weapon_type": "Bow",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Utility\", \"qty\": 12, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 6, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Wrapped One-Handed Haft Schematic",
+    "weapon_type": "One-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 7, \"material_type\": \"Cloth\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Wrapped Pommel Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Metal\"}, {\"slot_type\": \"Offense\", \"qty\": 3, \"material_type\": \"Metal\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Wrapped Staff Grip Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Utility\", \"qty\": 3, \"material_type\": \"Cloth\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Wrapped Two-Handed Haft Schematic",
+    "weapon_type": "Two-Handed",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 4, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 2, \"material_type\": \"Leather\"}]",
+    "acquisition": null,
+    "requires": null
+  },
+  {
+    "name": "Wrath of Lovias Schematic",
+    "weapon_type": "Staff",
+    "tier": null,
+    "slots": "[{\"slot_type\": \"Offense\", \"qty\": 8, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Offense\", \"qty\": 6, \"material_type\": \"Leather\"}, {\"slot_type\": \"Masterwork\", \"qty\": 1, \"material_type\": \"Masterwork\"}]",
+    "acquisition": null,
+    "requires": null
+  }
+]

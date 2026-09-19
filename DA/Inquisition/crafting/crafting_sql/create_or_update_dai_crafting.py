@@ -85,6 +85,11 @@ def full_replace(df: pd.DataFrame, table: str, conn: sqlite3.Connection) -> None
     ).fetchone()
 
     if exists is None:
+        if df.empty:
+            # An empty DataFrame has no columns; pandas would generate invalid DDL.
+            # Skip table creation \u2014 it will be created on a future run when there is data.
+            print(f"     0 rows \u2192 {table} (skipped, no data)")
+            return
         df.to_sql(table, conn, if_exists="append", method="multi", index=False)
         print(f"  {len(df):4d} rows \u2192 {table} (new table)")
         return
