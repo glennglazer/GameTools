@@ -45,17 +45,56 @@ def load_json(path: Path) -> list[dict]:
         return json.load(fh)
 
 
+def _normalise(v) -> str:
+    """Canonical string for a scalar; handles None/NaN and integral floats.
+
+    Integral floats (1.0, 2.0) are treated the same as their integer form so
+    that round-trips through SQLite (INTEGER stored → read as int or float)
+    don't produce false-positive diffs.
+    """
+    if v is None or (isinstance(v, float) and pd.isna(v)):
+        return ''
+    if isinstance(v, float) and v == int(v):
+        return str(int(v))
+    return str(v)
+
+
+def _to_row_set(df: pd.DataFrame) -> frozenset:
+    """Order-independent frozenset of row tuples for whole-table comparison."""
+    return frozenset(tuple(_normalise(v) for v in row) for row in df.itertuples(index=False))
+
+
 def full_replace(df: pd.DataFrame, table: str, conn: sqlite3.Connection) -> None:
-    """Delete all rows (if table exists) then insert new rows."""
+    """Replace table rows only if content differs from current DB."""
     cur = conn.cursor()
     exists = cur.execute(
         f"SELECT name FROM sqlite_master WHERE type='table' AND name='{table}'"
     ).fetchone()
-    if exists is not None:
-        cur.execute(f"DELETE FROM {table}")
-        conn.commit()
+
+    if exists is None:
+        df.to_sql(table, conn, if_exists="append", method="multi", index=False)
+        print(f"  {len(df):4d} rows \u2192 {table} (new table)")
+        return
+
+    df_old = pd.read_sql_query(f"SELECT * FROM {table}", conn)
+    old_rows = _to_row_set(df_old.reindex(columns=df.columns))
+    new_rows = _to_row_set(df)
+
+    if old_rows == new_rows:
+        print(f"     0 changes \u2192 {table} ({len(df)} rows unchanged)")
+        return
+
+    added   = len(new_rows - old_rows)
+    deleted = len(old_rows - new_rows)
+    cur.execute(f"DELETE FROM {table}")
+    conn.commit()
     df.to_sql(table, conn, if_exists="append", method="multi", index=False)
-    print(f"    Upserted {len(df)} rows → {table}")
+
+    parts = []
+    if added:   parts.append(f"+{added} added")
+    if deleted: parts.append(f"-{deleted} deleted")
+    print(f"  {len(df):4d} rows \u2192 {table} ({', '.join(parts)})")
+
 
 
 def create_unique_indexes(conn: sqlite3.Connection) -> None:

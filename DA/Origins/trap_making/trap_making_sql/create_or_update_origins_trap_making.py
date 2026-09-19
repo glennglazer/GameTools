@@ -53,6 +53,33 @@ def load_json(path: str, label: str) -> list[dict]:
         return json.load(f)
 
 
+def _normalise(v) -> str:
+    """Canonical string for a scalar; handles None/NaN and integral floats.
+
+    Integral floats (1.0, 2.0) are treated the same as their integer form so
+    that round-trips through SQLite (INTEGER stored → read as int or float)
+    don't produce false-positive diffs.
+    """
+    if v is None or (isinstance(v, float) and pd.isna(v)):
+        return ''
+    if isinstance(v, float) and v == int(v):
+        return str(int(v))
+    return str(v)
+
+
+def _to_row_set(df: pd.DataFrame) -> frozenset:
+    """Order-independent frozenset of row tuples for whole-table comparison."""
+    return frozenset(tuple(_normalise(v) for v in row) for row in df.itertuples(index=False))
+
+
+def _rows_by_key(df: pd.DataFrame, key_col: str) -> dict:
+    """Return {key_value: row_tuple} for per-key diff comparison."""
+    result = {}
+    for _, row in df.iterrows():
+        result[row[key_col]] = tuple(_normalise(v) for v in row)
+    return result
+
+
 def upsert_by_key(
     conn: sqlite3.Connection,
     cur: sqlite3.Cursor,
@@ -60,16 +87,46 @@ def upsert_by_key(
     table: str,
     key_col: str,
 ) -> None:
-    """Delete existing rows by key column, then append all rows from df."""
+    """Upsert only rows that differ from current DB content; skip if unchanged."""
     exists = table_exists(cur, table)
-    if exists:
-        keys = [(v,) for v in df[key_col].tolist()]
-        cur.executemany(f"DELETE FROM {table} WHERE {key_col} = ?", keys)
-        conn.commit()
-    df.to_sql(table, conn, if_exists="append" if exists else "replace", method="multi", index=False)
     if not exists:
+        df.to_sql(table, conn, if_exists="replace", method="multi", index=False)
         cur.execute(f"CREATE UNIQUE INDEX idx_{table}_{key_col} ON {table}({key_col})")
         conn.commit()
+        print(f"  {len(df):4d} rows \u2192 {table} (new table)")
+        return
+
+    df_old = pd.read_sql_query(f"SELECT * FROM {table}", conn)
+    df_old = df_old.reindex(columns=df.columns)
+    old_by_key = _rows_by_key(df_old, key_col)
+    new_by_key = _rows_by_key(df, key_col)
+
+    added   = {k for k in new_by_key if k not in old_by_key}
+    deleted = {k for k in old_by_key if k not in new_by_key}
+    changed = {k for k in old_by_key if k in new_by_key and old_by_key[k] != new_by_key[k]}
+
+    if not added and not deleted and not changed:
+        print(f"     0 changes \u2192 {table} ({len(df)} rows unchanged)")
+        return
+
+    to_write = added | changed
+    cur.executemany(
+        f"DELETE FROM {table} WHERE {key_col} = ?",
+        [(k,) for k in deleted | to_write],
+    )
+    conn.commit()
+    if to_write:
+        df[df[key_col].isin(to_write)].to_sql(
+            table, conn, if_exists="append", method="multi", index=False
+        )
+        conn.commit()
+
+    parts = []
+    if added:   parts.append(f"+{len(added)} added")
+    if changed: parts.append(f"~{len(changed)} changed")
+    if deleted: parts.append(f"-{len(deleted)} deleted")
+    print(f"  {len(to_write) + len(deleted):4d} rows \u2192 {table} ({', '.join(parts)})")
+
 
 
 def upsert_ingredient_recipes(
@@ -77,20 +134,51 @@ def upsert_ingredient_recipes(
     cur: sqlite3.Cursor,
     df: pd.DataFrame,
 ) -> None:
-    """Upsert ingredient_recipes by deleting per-recipe then re-inserting."""
+    """Upsert ingredient-recipe rows; compare whole-table before writing."""
     table = ING_REC_TABLE
     exists = table_exists(cur, table)
-    if exists:
-        recipes = [(v,) for v in df["recipe"].unique().tolist()]
-        cur.executemany(f"DELETE FROM {table} WHERE recipe = ?", recipes)
-        conn.commit()
-    df.to_sql(table, conn, if_exists="append" if exists else "replace", method="multi", index=False)
     if not exists:
+        df.to_sql(table, conn, if_exists="replace", method="multi", index=False)
         cur.execute(
             f"CREATE UNIQUE INDEX idx_{table}_ing_rec "
             f"ON {table}(ingredient, recipe)"
         )
         conn.commit()
+        print(f"  {len(df):4d} rows \u2192 {table} (new table)")
+        return
+
+    df_old = pd.read_sql_query(f"SELECT * FROM {table}", conn)
+    old_rows = _to_row_set(df_old.reindex(columns=df.columns))
+    new_rows = _to_row_set(df)
+
+    if old_rows == new_rows:
+        print(f"     0 changes \u2192 {table} ({len(df)} rows unchanged)")
+        return
+
+    # Rewrite only the recipes whose rows changed
+    old_by_recipe: dict[str, set] = {}
+    for r in df_old.itertuples(index=False):
+        old_by_recipe.setdefault(r.recipe, set()).add(tuple(_normalise(v) for v in r))
+    new_by_recipe: dict[str, set] = {}
+    for r in df.itertuples(index=False):
+        new_by_recipe.setdefault(r.recipe, set()).add(tuple(_normalise(v) for v in r))
+    all_recipes = set(old_by_recipe) | set(new_by_recipe)
+    dirty = {r for r in all_recipes if old_by_recipe.get(r) != new_by_recipe.get(r)}
+
+    cur.executemany(f"DELETE FROM {table} WHERE recipe = ?", [(r,) for r in dirty])
+    conn.commit()
+    df[df["recipe"].isin(dirty)].to_sql(
+        table, conn, if_exists="append", method="multi", index=False
+    )
+    conn.commit()
+
+    added   = len(new_rows - old_rows)
+    deleted = len(old_rows - new_rows)
+    parts = []
+    if added:   parts.append(f"+{added} added")
+    if deleted: parts.append(f"-{deleted} deleted")
+    print(f"  {added + deleted:4d} rows \u2192 {table} ({', '.join(parts)})")
+
 
 
 def upsert_trap_effects(
@@ -98,40 +186,69 @@ def upsert_trap_effects(
     cur: sqlite3.Cursor,
     df: pd.DataFrame,
 ) -> None:
-    """Upsert trap effects by deleting all rows for each trap name, then re-inserting.
+    """Upsert trap effects (composite key: name, power, damage_type); skip if unchanged.
 
     Supports multiple rows per trap name (e.g. Poisoned Caltrop Trap has one row
-    each for physical and nature damage). The unique index is on (name, power, damage_type).
-
-    Migration: if the table already exists with the old single-column UNIQUE INDEX on
-    'name' (idx_origins_trap_making_effects_name), that index is dropped and replaced
-    with the composite index on (name, power, damage_type).
+    each for physical and nature damage). Migrates old single-column index if present.
     """
     table = EFFECTS_TABLE
     old_idx = f"idx_{table}_name"
     new_idx = f"idx_{table}_key"
     exists = table_exists(cur, table)
-    if exists:
-        # Drop old single-column index if it exists (schema migration)
-        old_idx_exists = cur.execute(
-            f"SELECT name FROM sqlite_master WHERE type='index' AND name='{old_idx}'"
-        ).fetchone()
-        if old_idx_exists:
-            cur.execute(f"DROP INDEX {old_idx}")
-            conn.commit()
-        names = [(v,) for v in df["name"].unique().tolist()]
-        cur.executemany(f"DELETE FROM {table} WHERE name = ?", names)
+
+    if not exists:
+        df.to_sql(table, conn, if_exists="replace", method="multi", index=False)
+        cur.execute(f"CREATE UNIQUE INDEX {new_idx} ON {table}(name, power, damage_type)")
         conn.commit()
-    df.to_sql(table, conn, if_exists="append" if exists else "replace", method="multi", index=False)
-    # Create composite index if it doesn't exist yet
+        print(f"  {len(df):4d} rows \u2192 {table} (new table)")
+        return
+
+    # Schema migration: replace old single-column index with composite one
+    old_idx_exists = cur.execute(
+        f"SELECT name FROM sqlite_master WHERE type='index' AND name='{old_idx}'"
+    ).fetchone()
+    if old_idx_exists:
+        cur.execute(f"DROP INDEX {old_idx}")
+        conn.commit()
     new_idx_exists = cur.execute(
         f"SELECT name FROM sqlite_master WHERE type='index' AND name='{new_idx}'"
     ).fetchone()
     if not new_idx_exists:
-        cur.execute(
-            f"CREATE UNIQUE INDEX {new_idx} ON {table}(name, power, damage_type)"
-        )
+        cur.execute(f"CREATE UNIQUE INDEX {new_idx} ON {table}(name, power, damage_type)")
         conn.commit()
+
+    df_old = pd.read_sql_query(f"SELECT * FROM {table}", conn)
+    old_rows = _to_row_set(df_old.reindex(columns=df.columns))
+    new_rows = _to_row_set(df)
+
+    if old_rows == new_rows:
+        print(f"     0 changes \u2192 {table} ({len(df)} rows unchanged)")
+        return
+
+    # Rewrite by trap name (Poisoned Caltrop Trap has 2 rows)
+    old_by_name: dict[str, set] = {}
+    for r in df_old.itertuples(index=False):
+        old_by_name.setdefault(r.name, set()).add(tuple(_normalise(v) for v in r))
+    new_by_name: dict[str, set] = {}
+    for r in df.itertuples(index=False):
+        new_by_name.setdefault(r.name, set()).add(tuple(_normalise(v) for v in r))
+    all_names = set(old_by_name) | set(new_by_name)
+    dirty = {n for n in all_names if old_by_name.get(n) != new_by_name.get(n)}
+
+    cur.executemany(f"DELETE FROM {table} WHERE name = ?", [(n,) for n in dirty])
+    conn.commit()
+    df[df["name"].isin(dirty)].to_sql(
+        table, conn, if_exists="append", method="multi", index=False
+    )
+    conn.commit()
+
+    added   = len(new_rows - old_rows)
+    deleted = len(old_rows - new_rows)
+    parts = []
+    if added:   parts.append(f"+{added} added")
+    if deleted: parts.append(f"-{deleted} deleted")
+    print(f"  {added + deleted:4d} rows \u2192 {table} ({', '.join(parts)})")
+
 
 
 def full_replace(
@@ -140,17 +257,36 @@ def full_replace(
     df: pd.DataFrame,
     table: str,
 ) -> None:
-    """Delete all rows then insert all rows (used for the supply table)."""
+    """Replace supply-table rows only if content differs from current DB."""
     exists = table_exists(cur, table)
-    if exists:
-        cur.execute(f"DELETE FROM {table}")
-        conn.commit()
-    df.to_sql(table, conn, if_exists="append" if exists else "replace", method="multi", index=False)
     if not exists:
+        df.to_sql(table, conn, if_exists="replace", method="multi", index=False)
         cur.execute(
             f"CREATE INDEX idx_{table}_key ON {table}(ingredient, vendor)"
         )
         conn.commit()
+        print(f"  {len(df):4d} rows \u2192 {table} (new table)")
+        return
+
+    df_old = pd.read_sql_query(f"SELECT * FROM {table}", conn)
+    old_rows = _to_row_set(df_old.reindex(columns=df.columns))
+    new_rows = _to_row_set(df)
+
+    if old_rows == new_rows:
+        print(f"     0 changes \u2192 {table} ({len(df)} rows unchanged)")
+        return
+
+    added   = len(new_rows - old_rows)
+    deleted = len(old_rows - new_rows)
+    cur.execute(f"DELETE FROM {table}")
+    conn.commit()
+    df.to_sql(table, conn, if_exists="append", method="multi", index=False)
+
+    parts = []
+    if added:   parts.append(f"+{added} added")
+    if deleted: parts.append(f"-{deleted} deleted")
+    print(f"  {len(df):4d} rows \u2192 {table} ({', '.join(parts)})")
+
 
 
 def main() -> None:
@@ -189,19 +325,14 @@ def main() -> None:
 
     try:
         upsert_by_key(conn, cur, df_recipes, RECIPES_TABLE, "name")
-        print(f"  Upserted {len(df_recipes)} rows → {RECIPES_TABLE}")
 
         upsert_ingredient_recipes(conn, cur, df_ing_recs)
-        print(f"  Upserted {len(df_ing_recs)} rows → {ING_REC_TABLE}")
 
         upsert_by_key(conn, cur, df_tiers, TIERS_TABLE, "recipe")
-        print(f"  Upserted {len(df_tiers)} rows → {TIERS_TABLE}")
 
         full_replace(conn, cur, df_supply, SUPPLY_TABLE)
-        print(f"  Upserted {len(df_supply)} rows → {SUPPLY_TABLE}")
 
         upsert_trap_effects(conn, cur, df_effects)
-        print(f"  Upserted {len(df_effects)} rows → {EFFECTS_TABLE}")
 
     except Exception as exc:
         print(f"Database error: {exc}", file=sys.stderr)
