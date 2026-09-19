@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "name": "Antivan Fire",
+    "type": "Grenade",
+    "gold": 0,
+    "ingredients": "{\"Blood Lotus\": 1}"
+  },
+  {
+    "name": "Confusion Grenade",
+    "type": "Grenade",
+    "gold": 0,
+    "ingredients": "{\"Blood Lotus\": 1}"
+  },
+  {
+    "name": "Healing Mist",
+    "type": "Grenade",
+    "gold": 0,
+    "ingredients": "{\"Spindleweed\": 1}"
+  },
+  {
+    "name": "Jar of Bees",
+    "type": "Grenade",
+    "gold": 0,
+    "ingredients": "{\"Blood Lotus\": 1}"
+  },
+  {
+    "name": "Pitch Grenade",
+    "type": "Grenade",
+    "gold": 0,
+    "ingredients": "{\"Blood Lotus\": 1}"
+  },
+  {
+    "name": "Lyrium Potion",
+    "type": "Potion",
+    "gold": 0,
+    "ingredients": "{\"Elfroot\": 1}"
+  },
+  {
+    "name": "Regeneration Potion",
+    "type": "Potion",
+    "gold": 0,
+    "ingredients": "{\"Elfroot\": 1}"
+  },
+  {
+    "name": "Cold Resistance Tonic",
+    "type": "Tonic",
+    "gold": 0,
+    "ingredients": "{\"Spindleweed\": 2}"
+  },
+  {
+    "name": "Electrical Resistance Tonic",
+    "type": "Tonic",
+    "gold": 0,
+    "ingredients": "{\"Spindleweed\": 1}"
+  },
+  {
+    "name": "Fire Resistance Tonic",
+    "type": "Tonic",
+    "gold": 0,
+    "ingredients": "{\"Spindleweed\": 1}"
+  },
+  {
+    "name": "Mighty Offense Tonic",
+    "type": "Tonic",
+    "gold": 0,
+    "ingredients": "{\"Elfroot\": 1}"
+  },
+  {
+    "name": "Rock Armor Tonic",
+    "type": "Tonic",
+    "gold": 0,
+    "ingredients": "{\"Elfroot\": 1}"
+  },
+  {
+    "name": "Spirit Resistance Tonic",
+    "type": "Tonic",
+    "gold": 0,
+    "ingredients": "{\"Spindleweed\": 1}"
+  },
+  {
+    "name": "Tears of the Dead",
+    "type": "Tonic",
+    "gold": 0,
+    "ingredients": "{\"Blood Lotus\": 1}"
+  }
+]

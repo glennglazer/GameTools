@@ -1,1 +1,67 @@
-[]
+[
+  {
+    "name": "Dragon's Tooth",
+    "chance": 40,
+    "acquisition": "Obtained from high dragons (up to four can be randomly looted)."
+  },
+  {
+    "name": "Essence of Perfection",
+    "chance": 100,
+    "acquisition": "Acquired upon completion of the side quest Fears of the Dreamers while in the Fade during the main quest Here Lies the Abyss."
+  },
+  {
+    "name": "Fusing Agent",
+    "chance": 30,
+    "acquisition": "Randomly available for purchase from Bonny Sims in Skyhold for ."
+  },
+  {
+    "name": "Great Bear Claws",
+    "chance": 30,
+    "acquisition": "Three can be looted from bears during the hinterlands' side quest Bergrit's Claws."
+  },
+  {
+    "name": "Halla's Horns",
+    "chance": 20,
+    "acquisition": "Randomly available for purchase from Bonny Sims in Skyhold for ."
+  },
+  {
+    "name": "Hardening Agent",
+    "chance": 20,
+    "acquisition": "Unobtainable via normal means."
+  },
+  {
+    "name": "Heartwood",
+    "chance": 40,
+    "acquisition": "Three can be looted within the Still Ruins, from a chest found the locked room."
+  },
+  {
+    "name": "Ironbark",
+    "chance": 20,
+    "acquisition": "Three are rewarded in the Hinterlands from the Map to a Waterfall. Looted from a chest located in the cave beneath Caer Bronach where the unique spider Snowball is encountered."
+  },
+  {
+    "name": "Masterwork Gurgut Skin",
+    "chance": 20,
+    "acquisition": "Randomly looted from Gurguts in the Frostback Basin."
+  },
+  {
+    "name": "Red Hart's Horns",
+    "chance": 40,
+    "acquisition": "Unobtainable via normal means."
+  },
+  {
+    "name": "Spider Eyes",
+    "chance": 20,
+    "acquisition": "Unobtainable via normal means."
+  },
+  {
+    "name": "White Wyvern Hide",
+    "chance": 40,
+    "acquisition": "Three can be looted in the Hissing Wastes from a chest found in the Golden Oasis region. |} === Cloth/ Leather/ Metal === === Masterwork === === Miscellaneous === === Rune === == Herbs == == Logging stands == == Quarries == == See also == Category:Dragon Age: Inquisition crafting Category:Dragon Age: Inquisition crafting materials Category:Dragon Age: Inquisition critical crafting materials"
+  },
+  {
+    "name": "Whitewood",
+    "chance": 20,
+    "acquisition": "Randomly available for purchase from Bonny Sims in Skyhold for ."
+  }
+]

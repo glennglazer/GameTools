@@ -1,1 +1,352 @@
-[]
+[
+  {
+    "potion": "Antivan Fire",
+    "upgrade_name": "Increase Damage I",
+    "ingredients": "{\"Blood Lotus\": 22, \"Dawn Lotus\": 1, \"Dragonthorn\": 1}"
+  },
+  {
+    "potion": "Antivan Fire",
+    "upgrade_name": "Increase Damage II",
+    "ingredients": "{\"Deep Mushroom\": 13, \"Ghoul's Beard\": 1, \"Rashvine\": 13}"
+  },
+  {
+    "potion": "Antivan Fire",
+    "upgrade_name": "Increase Duration I",
+    "ingredients": "{\"Blood Lotus\": 22, \"Dawn Lotus\": 1, \"Dragonthorn\": 1}"
+  },
+  {
+    "potion": "Antivan Fire",
+    "upgrade_name": "Increase Duration II",
+    "ingredients": "{\"Deep Mushroom\": 13, \"Ghoul's Beard\": 1, \"Rashvine\": 13}"
+  },
+  {
+    "potion": "Antivan Fire",
+    "upgrade_name": "Shockwave",
+    "ingredients": "{\"Felandaris\": 2, \"Rashvine\": 11, \"Vandal Aria\": 22}"
+  },
+  {
+    "potion": "Cold Resistance Tonic",
+    "upgrade_name": "Increase Duration I",
+    "ingredients": "{\"Spindleweed\": 5, \"Witherstalk\": 1}"
+  },
+  {
+    "potion": "Cold Resistance Tonic",
+    "upgrade_name": "Increase Duration II",
+    "ingredients": "{\"Rashvine\": 5}"
+  },
+  {
+    "potion": "Cold Resistance Tonic",
+    "upgrade_name": "Increase Potency I",
+    "ingredients": "{\"Spindleweed\": 5, \"Witherstalk\": 1}"
+  },
+  {
+    "potion": "Cold Resistance Tonic",
+    "upgrade_name": "Increase Potency II",
+    "ingredients": "{\"Rashvine\": 5}"
+  },
+  {
+    "potion": "Cold Resistance Tonic",
+    "upgrade_name": "Proximity Upgrade",
+    "ingredients": "{\"Amrita Vein\": 5, \"Felandaris\": 1}"
+  },
+  {
+    "potion": "Confusion Grenade",
+    "upgrade_name": "Increase Duration I",
+    "ingredients": "{\"Black Lotus\": 1, \"Blood Lotus\": 27, \"Witherstalk\": 1}"
+  },
+  {
+    "potion": "Confusion Grenade",
+    "upgrade_name": "Increase Duration II",
+    "ingredients": "{\"Deathroot\": 16, \"Embrium\": 16, \"Ghoul's Beard\": 2}"
+  },
+  {
+    "potion": "Confusion Grenade",
+    "upgrade_name": "Mind Wreck",
+    "ingredients": "{\"Arbor Blessing\": 14, \"Felandaris\": 3, \"Vandal Aria\": 14}"
+  },
+  {
+    "potion": "Confusion Grenade",
+    "upgrade_name": "Rage I",
+    "ingredients": "{\"Black Lotus\": 1, \"Blood Lotus\": 27, \"Witherstalk\": 1}"
+  },
+  {
+    "potion": "Confusion Grenade",
+    "upgrade_name": "Rage II",
+    "ingredients": "{\"Deathroot\": 16, \"Embrium\": 16, \"Ghoul's Beard\": 2}"
+  },
+  {
+    "potion": "Electrical Resistance Tonic",
+    "upgrade_name": "Increase Duration I",
+    "ingredients": "{\"Dawn Lotus\": 1, \"Spindleweed\": 5}"
+  },
+  {
+    "potion": "Electrical Resistance Tonic",
+    "upgrade_name": "Increase Duration II",
+    "ingredients": "{\"Rashvine\": 5}"
+  },
+  {
+    "potion": "Electrical Resistance Tonic",
+    "upgrade_name": "Increase Potency I",
+    "ingredients": "{\"Spindleweed\": 5, \"Witherstalk\": 1}"
+  },
+  {
+    "potion": "Electrical Resistance Tonic",
+    "upgrade_name": "Increase Potency II",
+    "ingredients": "{\"Rashvine\": 5}"
+  },
+  {
+    "potion": "Electrical Resistance Tonic",
+    "upgrade_name": "Proximity Resistance",
+    "ingredients": "{\"Amrita Vein\": 5, \"Felandaris\": 1}"
+  },
+  {
+    "potion": "Fire Resistance Tonic",
+    "upgrade_name": "Increase Duration I",
+    "ingredients": "{\"Crystal Grace\": 1, \"Spindleweed\": 5}"
+  },
+  {
+    "potion": "Fire Resistance Tonic",
+    "upgrade_name": "Increase Duration II",
+    "ingredients": "{\"Rashvine\": 5}"
+  },
+  {
+    "potion": "Fire Resistance Tonic",
+    "upgrade_name": "Increase Potency I",
+    "ingredients": "{\"Spindleweed\": 5, \"Witherstalk\": 1}"
+  },
+  {
+    "potion": "Fire Resistance Tonic",
+    "upgrade_name": "Increase Potency II",
+    "ingredients": "{\"Rashvine\": 5}"
+  },
+  {
+    "potion": "Fire Resistance Tonic",
+    "upgrade_name": "Proximity Resistance",
+    "ingredients": "{\"Amrita Vein\": 5, \"Felandaris\": 1}"
+  },
+  {
+    "potion": "Healing Mist",
+    "upgrade_name": "Healing Mist",
+    "ingredients": "{\"Embrium\": 10, \"Felandaris\": 2, \"Vandal Aria\": 20}"
+  },
+  {
+    "potion": "Healing Mist",
+    "upgrade_name": "Increase Healing I",
+    "ingredients": "{\"Dawn Lotus\": 1, \"Royal Elfroot\": 1, \"Spindleweed\": 20}"
+  },
+  {
+    "potion": "Healing Mist",
+    "upgrade_name": "Increase Healing II",
+    "ingredients": "{\"Embrium\": 10, \"Prophet's Laurel\": 2, \"Rashvine\": 10}"
+  },
+  {
+    "potion": "Healing Potion",
+    "upgrade_name": "Increase Healing I",
+    "ingredients": "{\"Dawn Lotus\": 1, \"Elfroot\": 29}"
+  },
+  {
+    "potion": "Healing Potion",
+    "upgrade_name": "Increase Healing II",
+    "ingredients": "{\"Embrium\": 34, \"Prophet's Laurel\": 5}"
+  },
+  {
+    "potion": "Jar of Bees",
+    "upgrade_name": "And Some Wasps",
+    "ingredients": "{\"Deep Mushroom\": 13, \"Felandaris\": 3, \"Vandal Aria\": 25}"
+  },
+  {
+    "potion": "Jar of Bees",
+    "upgrade_name": "Increase Duration I",
+    "ingredients": "{\"Blood Lotus\": 25, \"Witherstalk\": 1}"
+  },
+  {
+    "potion": "Jar of Bees",
+    "upgrade_name": "Increase Duration II",
+    "ingredients": "{\"Blood Lotus\": 30, \"Dragonthorn\": 1, \"Witherstalk\": 1}"
+  },
+  {
+    "potion": "Jar of Bees",
+    "upgrade_name": "Increase Panic Chance I",
+    "ingredients": "{\"Blood Lotus\": 25, \"Dragonthorn\": 1}"
+  },
+  {
+    "potion": "Jar of Bees",
+    "upgrade_name": "Increase Panic Chance II",
+    "ingredients": "{\"Deep Mushroom\": 15, \"Embrium\": 15, \"Ghoul's Beard\": 2}"
+  },
+  {
+    "potion": "Lyrium Potion",
+    "upgrade_name": "Increase Duration",
+    "ingredients": "{\"Deathroot\": 11, \"Embrium\": 11, \"Rashvine Nettle\": 2}"
+  },
+  {
+    "potion": "Lyrium Potion",
+    "upgrade_name": "Increase Magic Bonus",
+    "ingredients": "{\"Amrita Vein\": 2, \"Arbor Blessing\": 18, \"Embrium\": 9}"
+  },
+  {
+    "potion": "Lyrium Potion",
+    "upgrade_name": "Increase Maxium Mana",
+    "ingredients": "{\"Black Lotus\": 1, \"Elfroot\": 18}"
+  },
+  {
+    "potion": "Lyrium Potion",
+    "upgrade_name": "Increase Maxium Mana Bonus",
+    "ingredients": "{\"Deathroot\": 11, \"Embrium\": 11, \"Rashvine Nettle\": 2}"
+  },
+  {
+    "potion": "Mighty Offense Tonic",
+    "upgrade_name": "Critical Damage Bonus",
+    "ingredients": "{\"Deep Mushroom\": 11, \"Embrium\": 11, \"Rashvine Nettle\": 2}"
+  },
+  {
+    "potion": "Mighty Offense Tonic",
+    "upgrade_name": "Damage Bonus vs. Barrier",
+    "ingredients": "{\"Deep Mushroom\": 11, \"Embrium\": 11, \"Rashvine Nettle\": 2}"
+  },
+  {
+    "potion": "Mighty Offense Tonic",
+    "upgrade_name": "Damage Bonus vs. Guard",
+    "ingredients": "{\"Deep Mushroom\": 11, \"Embrium\": 11, \"Rashvine Nettle\": 2}"
+  },
+  {
+    "potion": "Mighty Offense Tonic",
+    "upgrade_name": "Increase Damage I",
+    "ingredients": "{\"Dawn Lotus\": 1, \"Elfroot\": 18}"
+  },
+  {
+    "potion": "Mighty Offense Tonic",
+    "upgrade_name": "Increase Damage II",
+    "ingredients": "{\"Amrita Vein\": 2, \"Arbor Blessing\": 18, \"Deep Mushroom\": 9}"
+  },
+  {
+    "potion": "Pitch Grenade",
+    "upgrade_name": "Debilitate I",
+    "ingredients": "{\"Blood Lotus\": 17, \"Crystal Grace\": 1}"
+  },
+  {
+    "potion": "Pitch Grenade",
+    "upgrade_name": "Debilitate II",
+    "ingredients": "{\"Deathroot\": 9, \"Ghoul's Beard\": 1, \"Rashvine\": 9}"
+  },
+  {
+    "potion": "Pitch Grenade",
+    "upgrade_name": "Immobilize",
+    "ingredients": "{\"Deathroot\": 8, \"Felandaris\": 2, \"Vandal Aria\": 16}"
+  },
+  {
+    "potion": "Pitch Grenade",
+    "upgrade_name": "Increase Duration I",
+    "ingredients": "{\"Blood Lotus\": 17, \"Crystal Grace\": 1}"
+  },
+  {
+    "potion": "Pitch Grenade",
+    "upgrade_name": "Increase Duration II",
+    "ingredients": "{\"Deathroot\": 9, \"Ghoul's Beard\": 1, \"Rashvine\": 9}"
+  },
+  {
+    "potion": "Regeneration Potion",
+    "upgrade_name": "Increase Duration I",
+    "ingredients": "{\"Elfroot\": 18, \"Royal Elfroot\": 1}"
+  },
+  {
+    "potion": "Regeneration Potion",
+    "upgrade_name": "Increase Duration II",
+    "ingredients": "{\"Deep Mushroom\": 11, \"Prophet's Laurel\": 2, \"Rashvine\": 11}"
+  },
+  {
+    "potion": "Regeneration Potion",
+    "upgrade_name": "Increase Healing I",
+    "ingredients": "{\"Elfroot\": 18, \"Royal Elfroot\": 1}"
+  },
+  {
+    "potion": "Regeneration Potion",
+    "upgrade_name": "Increase Healing II",
+    "ingredients": "{\"Deep Mushroom\": 11, \"Prophet's Laurel\": 2, \"Rashvine\": 11}"
+  },
+  {
+    "potion": "Regeneration Potion",
+    "upgrade_name": "Lifeward",
+    "ingredients": "{\"Amrita Vein\": 2, \"Arbor Blessing\": 18, \"Embrium\": 9}"
+  },
+  {
+    "potion": "Regeneration Potion",
+    "upgrade_name": "Proximity Heal",
+    "ingredients": "{\"Amrita Vein\": 2, \"Arbor Blessing\": 18, \"Embrium\": 9}"
+  },
+  {
+    "potion": "Rock Armor Tonic",
+    "upgrade_name": "Improved Duration I",
+    "ingredients": "{\"Crystal Grace\": 1, \"Elfroot\": 18}"
+  },
+  {
+    "potion": "Rock Armor Tonic",
+    "upgrade_name": "Improved Duration II",
+    "ingredients": "{\"Embrium\": 11, \"Rashvine\": 11, \"Rashvine Nettle\": 2}"
+  },
+  {
+    "potion": "Rock Armor Tonic",
+    "upgrade_name": "Improved Potency I",
+    "ingredients": "{\"Crystal Grace\": 1, \"Elfroot\": 18}"
+  },
+  {
+    "potion": "Rock Armor Tonic",
+    "upgrade_name": "Improved Potency II",
+    "ingredients": "{\"Embrium\": 11, \"Rashvine\": 11, \"Rashvine Nettle\": 2}"
+  },
+  {
+    "potion": "Rock Armor Tonic",
+    "upgrade_name": "Stun Enemies",
+    "ingredients": "{\"Rashvine\": 9, \"Vandal Aria\": 20}"
+  },
+  {
+    "potion": "Spirit Resistance Tonic",
+    "upgrade_name": "Improved Potency I",
+    "ingredients": "{\"Spindleweed\": 5, \"Witherstalk\": 1}"
+  },
+  {
+    "potion": "Spirit Resistance Tonic",
+    "upgrade_name": "Improved Potency II",
+    "ingredients": "{\"Rashvine\": 5}"
+  },
+  {
+    "potion": "Spirit Resistance Tonic",
+    "upgrade_name": "Increased Duration I",
+    "ingredients": "{\"Dragonthorn\": 1, \"Spindleweed\": 5}"
+  },
+  {
+    "potion": "Spirit Resistance Tonic",
+    "upgrade_name": "Increased Duration II",
+    "ingredients": "{\"Rashvine\": 5}"
+  },
+  {
+    "potion": "Spirit Resistance Tonic",
+    "upgrade_name": "Proximity Resistance",
+    "ingredients": "{\"Amrita Vein\": 5, \"Felandaris\": 1}"
+  },
+  {
+    "potion": "Tears of the Dead",
+    "upgrade_name": "Enhanced Potency",
+    "ingredients": "{\"Amrita Vein\": 2, \"Arbor Blessing\": 22, \"Deathroot\": 11}"
+  },
+  {
+    "potion": "Tears of the Dead",
+    "upgrade_name": "Increase Damage I",
+    "ingredients": "{\"Blood Lotus\": 23, \"Dragonthorn\": 1}"
+  },
+  {
+    "potion": "Tears of the Dead",
+    "upgrade_name": "Increase Damage II",
+    "ingredients": "{\"Deathroot\": 14, \"Deep Mushroom\": 14, \"Rashvine Nettle\": 2}"
+  },
+  {
+    "potion": "Tears of the Dead",
+    "upgrade_name": "Increase Duration I",
+    "ingredients": "{\"Blood Lotus\": 23, \"Dragonthorn\": 1}"
+  },
+  {
+    "potion": "Tears of the Dead",
+    "upgrade_name": "Increase Duration II",
+    "ingredients": "{\"Deathroot\": 14, \"Deep Mushroom\": 14, \"Rashvine Nettle\": 2}"
+  }
+]
