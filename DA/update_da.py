@@ -8,15 +8,18 @@ Runs the full update pipeline for all implemented Dragon Age game/system combina
             plus Awakening runecrafting (standalone Awakening-only system)
   - DA2   — DA2 crafting (standalone; 4 tables in DA/database/gametools.sqlite3)
   - DAI   — DAI crafting (standalone; 10 tables in DA/database/gametools.sqlite3; ~985 HTTP calls)
+  - DAV   — Veilguard crafting (standalone; 12 tables in DA/database/gametools.sqlite3)
+            subsystems: runes, caretaker (ranks+mementos+materials), enchantments (object+ability),
+            merchants (directory+shop_ranks+inventory), items (weapons+armor+accessories)
 
 Usage:
-    python3 update_da.py                    # run all pipelines (DAO:A, DA2, DAI)
-    python3 update_da.py DAI                # run only DAI crafting
+    python3 update_da.py                    # run all pipelines (DAO:A, DA2, DAI, DAV)
+    python3 update_da.py DAV                # run only DAV crafting
+    python3 update_da.py DAI DAV            # run DAI then DAV
     python3 update_da.py DAO DAO:A          # run Origins standalone then full Awakening chain
-    python3 update_da.py DAO:A DA2 DAI      # run everything except standalone Origins
 
-Valid pipeline names: DAO, DAO:A, DA2, DAI
-Default (no args):    DAO:A, DA2, DAI  — DAO is omitted since it runs inside the DAO:A chain
+Valid pipeline names: DAO, DAO:A, DA2, DAI, DAV
+Default (no args):    DAO:A, DA2, DAI, DAV  — DAO is omitted since it runs inside the DAO:A chain
 
 Note: DAO:A internally re-runs Origins as step 1 of each chain. Specifying both DAO and DAO:A
 runs Origins twice, which is correct but slightly redundant.
@@ -576,6 +579,122 @@ def update_dai_crafting() -> None:
     ])
 
 
+# ─── DAV (Veilguard) ──────────────────────────────────────────────────────────
+
+def update_dav_runes() -> None:
+    """Scrape → JSON → SQL for DAV Runes. Standalone; uses DA/database/gametools.sqlite3."""
+    runes_dir = _SCRIPT_DIR / 'Veilguard' / 'runes'
+    parse_dir = runes_dir / 'runes_parse'
+    json_dir  = runes_dir / 'runes_json'
+    sql_dir   = runes_dir / 'runes_sql'
+
+    raw_json   = json_dir / 'runes_raw.json'
+    runes_json = json_dir / 'veilguard_runes.json'
+
+    run_step('DAV runes scrape', [parse_dir / 'dav_scrape_runes.py', raw_json])
+    run_step('DAV runes JSON parse', [json_dir / 'dav_parse_runes.py', raw_json, runes_json])
+    run_step('DAV runes SQL load', [sql_dir / 'create_or_update_dav_runes.py', runes_json, _DB])
+
+
+def update_dav_caretaker() -> None:
+    """Scrape → JSON → SQL for DAV Caretaker (ranks, mementos, materials)."""
+    care_dir  = _SCRIPT_DIR / 'Veilguard' / 'caretaker'
+    parse_dir = care_dir / 'caretaker_parse'
+    json_dir  = care_dir / 'caretaker_json'
+    sql_dir   = care_dir / 'caretaker_sql'
+
+    raw_json      = json_dir / 'caretaker_raw.json'
+    ranks_json    = json_dir / 'veilguard_caretaker_ranks.json'
+    mementos_json = json_dir / 'veilguard_mementos.json'
+    materials_json = json_dir / 'veilguard_materials.json'
+
+    run_step('DAV caretaker scrape', [parse_dir / 'dav_scrape_caretaker.py', raw_json])
+    run_step('DAV caretaker JSON parse', [
+        json_dir / 'dav_parse_caretaker.py', raw_json, json_dir,
+    ])
+    run_step('DAV caretaker SQL load', [
+        sql_dir / 'create_or_update_dav_caretaker.py',
+        ranks_json, mementos_json, materials_json, _DB,
+    ])
+
+
+def update_dav_enchantments() -> None:
+    """Scrape → JSON → SQL for DAV Enchantments (object + ability)."""
+    enc_dir   = _SCRIPT_DIR / 'Veilguard' / 'enchantments'
+    parse_dir = enc_dir / 'enchantments_parse'
+    json_dir  = enc_dir / 'enchantments_json'
+    sql_dir   = enc_dir / 'enchantments_sql'
+
+    raw_json    = json_dir / 'enchantments_raw.json'
+    obj_json    = json_dir / 'veilguard_object_enchantments.json'
+    ability_json = json_dir / 'veilguard_ability_enchantments.json'
+
+    run_step('DAV enchantments scrape', [parse_dir / 'dav_scrape_enchantments.py', raw_json])
+    run_step('DAV enchantments JSON parse', [
+        json_dir / 'dav_parse_enchantments.py', raw_json, json_dir,
+    ])
+    run_step('DAV enchantments SQL load', [
+        sql_dir / 'create_or_update_dav_enchantments.py',
+        obj_json, ability_json, _DB,
+    ])
+
+
+def update_dav_merchants() -> None:
+    """Scrape → JSON → SQL for DAV Merchants (directory, shop ranks, inventory)."""
+    merch_dir = _SCRIPT_DIR / 'Veilguard' / 'merchants'
+    parse_dir = merch_dir / 'merchants_parse'
+    json_dir  = merch_dir / 'merchants_json'
+    sql_dir   = merch_dir / 'merchants_sql'
+
+    raw_json      = json_dir / 'merchants_raw.json'
+    merch_json    = json_dir / 'veilguard_merchants.json'
+    ranks_json    = json_dir / 'veilguard_merchant_shop_ranks.json'
+    inv_json      = json_dir / 'veilguard_merchant_inventory.json'
+
+    run_step('DAV merchants scrape', [parse_dir / 'dav_scrape_merchants.py', raw_json])
+    run_step('DAV merchants JSON parse', [
+        json_dir / 'dav_parse_merchants.py', raw_json, json_dir,
+    ])
+    run_step('DAV merchants SQL load', [
+        sql_dir / 'create_or_update_dav_merchants.py',
+        merch_json, ranks_json, inv_json, _DB,
+    ])
+
+
+def update_dav_items() -> None:
+    """Scrape → JSON → SQL for DAV Items (weapons, armor, accessories).
+
+    Network-intensive: ~200–400 HTTP calls for weapons, ~100 for armor, ~100 for accessories.
+    """
+    items_dir = _SCRIPT_DIR / 'Veilguard' / 'items'
+    parse_dir = items_dir / 'items_parse'
+    json_dir  = items_dir / 'items_json'
+    sql_dir   = items_dir / 'items_sql'
+
+    raw_json        = json_dir / 'items_raw.json'
+    weapons_json    = json_dir / 'veilguard_weapons.json'
+    armor_json      = json_dir / 'veilguard_armor.json'
+    accessories_json = json_dir / 'veilguard_accessories.json'
+
+    run_step('DAV items scrape', [parse_dir / 'dav_scrape_items.py', raw_json])
+    run_step('DAV items JSON parse', [
+        json_dir / 'dav_parse_items.py', raw_json, json_dir,
+    ])
+    run_step('DAV items SQL load', [
+        sql_dir / 'create_or_update_dav_items.py',
+        weapons_json, armor_json, accessories_json, _DB,
+    ])
+
+
+def _run_dav() -> None:
+    """Run all DAV (Veilguard) pipelines: runes, caretaker, enchantments, merchants, items."""
+    update_dav_runes()
+    update_dav_caretaker()
+    update_dav_enchantments()
+    update_dav_merchants()
+    update_dav_items()
+
+
 # ─── Pipeline dispatch ────────────────────────────────────────────────────────
 
 def _run_dao() -> None:
@@ -599,10 +718,11 @@ _PIPELINES: dict[str, callable] = {
     'DAO:A': _run_daa,
     'DA2':   update_da2_crafting,
     'DAI':   update_dai_crafting,
+    'DAV':   _run_dav,
 }
 
 # Default order (no args): DAO:A chains already include Origins sync, so standalone DAO is omitted.
-_DEFAULT_PIPELINES = ['DAO:A', 'DA2', 'DAI']
+_DEFAULT_PIPELINES = ['DAO:A', 'DA2', 'DAI', 'DAV']
 
 
 # ─── Entry point ──────────────────────────────────────────────────────────────

@@ -1,0 +1,1036 @@
+[
+  {
+    "name": "Archivist's Mail",
+    "type": "",
+    "owner": "Bellara",
+    "unique": false,
+    "base_rarity": "Legendary",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonating a Sundered enemy Detonates another nearby Sundered enemy (30 second cooldown)",
+      "Effect 2": "Enemies near the second Detonation become vulnerable to Electric damage",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Hero of the Veilguard reward (choice dependent)"
+    ]
+  },
+  {
+    "name": "Arlathan's Splendor",
+    "type": "",
+    "owner": "Bellara",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "+50% Detonation damage vs. Fade-Touched enemies",
+      "Effect 2": "Primers last 25 seconds longer vs. Fade-Touched enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Veil Jumpers Faction Shop: Rank 2",
+      "The Crossroads Converged City after completing Gate of Lost Ages"
+    ]
+  },
+  {
+    "name": "Camping Gear",
+    "type": "",
+    "owner": "Bellara",
+    "unique": false,
+    "base_rarity": "Common",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations deal +50% damage vs. Barrier",
+      "Effect 2": "Breaking Barriers with Detonations reduces Bellara's Ability cooldowns by 10 seconds",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Starting equipment",
+      "Chest in Arlathan Forest's Tattered Bridge area"
+    ]
+  },
+  {
+    "name": "Reborn Leathers",
+    "type": "",
+    "owner": "Bellara",
+    "unique": false,
+    "base_rarity": "Legendary",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations apply Shocked to all affected enemies",
+      "Effect 2": "Detonations deal an additional 200 Electric damage",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Hero of the Veilguard reward (choice dependent)"
+    ]
+  },
+  {
+    "name": "The Ready Explorer",
+    "type": "",
+    "owner": "Bellara",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations have +50% Penetration",
+      "Effect 2": "Detonations leave affected enemies Vulnerable for 5 seconds",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest during The Demon's Bargain",
+      "Chest during Through the Shadows"
+    ]
+  },
+  {
+    "name": "Utility Dress",
+    "type": "",
+    "owner": "Bellara",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "The entire party gains +25% Weakened duration",
+      "Effect 2": "Bellara deals +25% damage vs. Weakened enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Veil Jumpers Faction Shop: Rank 4",
+      "Chest in The Crossroads' Elvhenan's Haven"
+    ]
+  },
+  {
+    "name": "Crafter's Trappings",
+    "type": "",
+    "owner": "Davrin",
+    "unique": false,
+    "base_rarity": "Rare",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Enemies remain Weakened when Detonated (but cannot be Detonated again)",
+      "Effect 2": "+20% Weakened effectiveness",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest during The Waiting Stone",
+      "Grey Wardens Faction Shop"
+    ]
+  },
+  {
+    "name": "Grey Benefactor",
+    "type": "",
+    "owner": "Davrin",
+    "unique": false,
+    "base_rarity": "Legendary",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations damage is now dealt as Fire damage",
+      "Effect 2": "Deal +25 more Fire damage for each stack of Burning on the target",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Hero of the Veilguard reward (choice dependent)"
+    ]
+  },
+  {
+    "name": "Monster Leathers",
+    "type": "",
+    "owner": "Davrin",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "+25% Detonation damage vs. Darkspawn",
+      "Effect 2": "Primers last 25% longer vs. Darkspawn",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Starting armor for Davrin",
+      "Chest in Hossberg Wetlands' Sheltered Glade"
+    ]
+  },
+  {
+    "name": "The Griffon's Tail",
+    "type": "",
+    "owner": "Davrin",
+    "unique": false,
+    "base_rarity": "Rare",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "+50% Overwhelmed duration",
+      "Effect 2": "Davrin deals +25% damage vs. Overwhelmed enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Grey Wardens Faction Shop",
+      "Chest in Hossberg Wetlands' Gaspin Manor"
+    ]
+  },
+  {
+    "name": "Wildwood Benefactor",
+    "type": "",
+    "owner": "Davrin",
+    "unique": false,
+    "base_rarity": "Legendary",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonating Staggered enemies deals Stagger to all enemies",
+      "Effect 2": "Stagger from Detonating is increased by 10% for each enemy hit",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Hero of the Veilguard reward (choice dependent)"
+    ]
+  },
+  {
+    "name": "Winged Cape",
+    "type": "",
+    "owner": "Davrin",
+    "unique": false,
+    "base_rarity": "Rare",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations also apply Burning",
+      "Effect 2": "Detonations now deal 200 Fire damage vs. Burning enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest during The Cauldron",
+      "Clara in Hossberg Wetlands"
+    ]
+  },
+  {
+    "name": "Funeral Finery",
+    "type": "",
+    "owner": "Emmrich",
+    "unique": false,
+    "base_rarity": "Common",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations leech 50% of their damage",
+      "Effect 2": "Detonations apply Siphoned",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest in Necropolis Halls' Vault of the Beloved",
+      "Chest during House of the Dead"
+    ]
+  },
+  {
+    "name": "Graven Vestments",
+    "type": "",
+    "owner": "Emmrich",
+    "unique": false,
+    "base_rarity": "Legendary",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations deal +50% damage vs. health while you are at Low Health",
+      "Effect 2": "Detonations grant you Invulnerable while you are at Low Health",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Hero of the Veilguard reward (choice dependent)"
+    ]
+  },
+  {
+    "name": "Lich's Vestige",
+    "type": "",
+    "owner": "Emmrich",
+    "unique": false,
+    "base_rarity": "Legendary",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonating a Sundered enemy applies Quietus",
+      "Effect 2": "If the Detonated enemy already has Necrosis or Quietus, deal +200 Necrotic damage",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Hero of the Veilguard reward (choice dependent)"
+    ]
+  },
+  {
+    "name": "Preserved Gurn Hide",
+    "type": "",
+    "owner": "Emmrich",
+    "unique": false,
+    "base_rarity": "Rare",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "+10% Weakened effectiveness",
+      "Effect 2": "+25% damage vs. Weakened",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Mourn Watch Faction Shop: Rank 4",
+      "Chest in Necropolis Halls' Cascades"
+    ]
+  },
+  {
+    "name": "Researcher's Robes",
+    "type": "",
+    "owner": "Emmrich",
+    "unique": false,
+    "base_rarity": "Rare",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations deal +25% damage vs. health",
+      "Effect 2": "Detonations vs. enemies at Low Health reduces Emmrich's Ability cooldowns by 50%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest in Necropolis Halls' The Path of Sighs"
+    ]
+  },
+  {
+    "name": "The Boundless Scholar",
+    "type": "",
+    "owner": "Emmrich",
+    "unique": false,
+    "base_rarity": "Rare",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "+25% Detonation damage vs. Demons and Undead",
+      "Effect 2": "Primers last 25% longer vs. Demons and Undead",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Mourn Watch Faction Shop: Rank 1",
+      "Chest in Necropolis Halls' Vault of the Beloved"
+    ]
+  },
+  {
+    "name": "Inquisition Spotter",
+    "type": "",
+    "owner": "Lace",
+    "unique": false,
+    "base_rarity": "Legendary",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "All Detonations are more likely to disrupt affected enemies",
+      "Effect 2": "This chance for disruption applies to all enemies near a Detonation",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Hero of the Veilguard reward (choice dependent)"
+    ]
+  },
+  {
+    "name": "Scout's Compassion",
+    "type": "",
+    "owner": "Lace",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations have +50% Penetration.",
+      "Effect 2": "Detonations grant the whole party +25% Penetration for 10 seconds",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest in Crossroads' Elvhenan's Haven",
+      "Reward for completing The Waiting Stone"
+    ]
+  },
+  {
+    "name": "Spelunker's Gear",
+    "type": "",
+    "owner": "Lace",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "+50% Sundered duration",
+      "Effect 2": "Harding deals +50% damage vs. Sundered enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest in Arlathan Forest's Shoreside Ruins"
+    ]
+  },
+  {
+    "name": "The Warden's Peer",
+    "type": "",
+    "owner": "Lace",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations are +50% wider",
+      "Effect 2": "Detonations also apply Vulnerability to Physical if 3 or more enemies are hit",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest in the Crossroads' Converged City",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Titan's Vengeance",
+    "type": "",
+    "owner": "Lace",
+    "unique": false,
+    "base_rarity": "Legendary",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations also apply Bleeding",
+      "Effect 2": "Detonations deal +25% Physical damage vs enemies that are already bleeding",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Hero of the Veilguard reward (choice dependent)"
+    ]
+  },
+  {
+    "name": "Traveler's Kit",
+    "type": "",
+    "owner": "Lace",
+    "unique": false,
+    "base_rarity": "Common",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "+50% Detonation damage vs. Armor",
+      "Effect 2": "Breaking Armor with a Detonation reduces Harding's Ability cooldowns by 50%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Harding's starting equipment",
+      "Chest during The Waiting Stone"
+    ]
+  },
+  {
+    "name": "Corvid Cloak",
+    "type": "",
+    "owner": "Lucanis",
+    "unique": false,
+    "base_rarity": "Rare",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonating an Overwhelmed enemy applies Bleeding",
+      "Effect 2": "If the Detonated enemy already has Bleeding, deal an additional 100 Necrotic damage",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest during A Slow Poison, in the Antaam Garrison",
+      "Reward for completing Bloodbath"
+    ]
+  },
+  {
+    "name": "Covert Leathers",
+    "type": "",
+    "owner": "Lucanis",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "+25% Detonation damage vs. Mages",
+      "Effect 2": "Primers last much longer vs. Mages",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Lucanis' starting equipment",
+      "Chest during A Murder of Crows"
+    ]
+  },
+  {
+    "name": "Crow's Poise",
+    "type": "",
+    "owner": "Lucanis",
+    "unique": false,
+    "base_rarity": "Legendary",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonating an Overwhelmed enemy Detonates another nearby Overwhelmed enemy (30-second cooldown)",
+      "Effect 2": "Enemies near the second Detonation become Vulnerable to Necrotic damage",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Hero of the Veilguard reward (choice dependent)"
+    ]
+  },
+  {
+    "name": "Crow's Tenacity",
+    "type": "",
+    "owner": "Lucanis",
+    "unique": false,
+    "base_rarity": "Legendary",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations vs. Knocked Down enemies also deal Stagger to all enemies",
+      "Effect 2": "Stagger from Detonating is increased by 50% for each enemy hit",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Hero of the Veilguard reward (choice dependent)"
+    ]
+  },
+  {
+    "name": "The Mage-Killer",
+    "type": "",
+    "owner": "Lucanis",
+    "unique": false,
+    "base_rarity": "Rare",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "+10% Sundered effectiveness",
+      "Effect 2": "Lucanis deals +50% damage vs. Sundered enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Antivan Crows Faction Shop: Rank 1",
+      "Chest in Treviso's Heart and Central"
+    ]
+  },
+  {
+    "name": "Wings of Antiva",
+    "type": "",
+    "owner": "Lucanis",
+    "unique": false,
+    "base_rarity": "Rare",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations deal an additional 100 Necrotic damage",
+      "Effect 2": "The Necrotic damage dealt is increased per stack of Necrosis on the target",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest in The Crossroads",
+      "Antivan Crows Faction Shop: Rank 2"
+    ]
+  },
+  {
+    "name": "Dragon Coat",
+    "type": "",
+    "owner": "Neve",
+    "unique": false,
+    "base_rarity": "Common",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations deal 100 Cold damage",
+      "Effect 2": "This Cold damage is increased by +50% per stack of Chilled on the target",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Neve's starting equipment",
+      "The Tailor in Dock Town"
+    ]
+  },
+  {
+    "name": "Gabardine Overcoat",
+    "type": "",
+    "owner": "Neve",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "All Detonations are +50% wider",
+      "Effect 2": "Neve's next Ability deals +15% damage per enemy hit by a Detonation",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest in Dock Town's Andraste's Watch",
+      "Chest during The Snake Nest Deal"
+    ]
+  },
+  {
+    "name": "Investigator's Robes",
+    "type": "",
+    "owner": "Neve",
+    "unique": false,
+    "base_rarity": "Legendary",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations permanently reduce enemies' Cold Resistance.",
+      "Effect 2": "Detonations apply Frozen if the target's Cold Resistance drops below 0%.",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Hero of the Veilguard reward (choice dependent)"
+    ]
+  },
+  {
+    "name": "Tevinter Longcloak",
+    "type": "",
+    "owner": "Neve",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations apply Frozen",
+      "Effect 2": "Double the Frozen duration from Detonations vs. Venatori enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Shadow Dragons Faction Shop: Rank 2",
+      "Chest in Hossberg Wetlands' Blighted Grove"
+    ]
+  },
+  {
+    "name": "The Relentless Sleuth",
+    "type": "",
+    "owner": "Neve",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonations apply Chilled",
+      "Effect 2": "Chilled enemies deal -25% damage",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Shadow Dragons Faction Shop: Rank 1",
+      "Chest during The Returned Cultist case"
+    ]
+  },
+  {
+    "name": "Threader's Plates",
+    "type": "",
+    "owner": "Neve",
+    "unique": false,
+    "base_rarity": "Legendary",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Enemies remain Sundered when Detonated (but cannot be Detonated again)",
+      "Effect 2": "Sundered effectiveness increase by 20%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Hero of the Veilguard reward (choice dependent)"
+    ]
+  },
+  {
+    "name": "Fortune's Favor",
+    "type": "",
+    "owner": "Taash",
+    "unique": false,
+    "base_rarity": "Rare",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "+50% Stagger from Detonations",
+      "Effect 2": "Staggering enemies with Detonations reduces Taash's Ability cooldowns by 50%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Lords of Fortune Faction Shop: Rank 1",
+      "Chest in Rivain Coast's Tide Flats"
+    ]
+  },
+  {
+    "name": "Plumed Platemail",
+    "type": "",
+    "owner": "Taash",
+    "unique": false,
+    "base_rarity": "Rare",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "+50% Detonation damage vs. Dragons",
+      "Effect 2": "Detonating Dragons adds 1 stack to every Affliction already on them",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Taash's starting equipment",
+      "Chest in Necropolis Halls' Memorial Gardens"
+    ]
+  },
+  {
+    "name": "Rivain's Legacy",
+    "type": "",
+    "owner": "Taash",
+    "unique": false,
+    "base_rarity": "Legendary",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "All Detonations apply Burning to all affected enemies",
+      "Effect 2": "Detonations deal an additional +150% Fire damage if the target is already Burning",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Hero of the Veilguard reward (choice dependent)"
+    ]
+  },
+  {
+    "name": "Strong Arm",
+    "type": "",
+    "owner": "Taash",
+    "unique": false,
+    "base_rarity": "Rare",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Overwhelmed enemies have reduced Fire Resistance",
+      "Effect 2": "Bonuses to Overwhelmed effectiveness are also applied to this Fire Resistance reduction",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Quest reward for completing Fire on the Sands",
+      "Chest in Necropolis Halls' Lost Watcher's Wing"
+    ]
+  },
+  {
+    "name": "The Qun's Honor",
+    "type": "",
+    "owner": "Taash",
+    "unique": false,
+    "base_rarity": "Legendary",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "Detonating a Weakened enemy Detonates another nearby Weakened enemy (internal cooldown)",
+      "Effect 2": "The second Detonation now applies to all other nearby Weakened enemies, not just one",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Hero of the Veilguard reward (choice dependent)"
+    ]
+  },
+  {
+    "name": "Trussed Finery",
+    "type": "",
+    "owner": "Taash",
+    "unique": false,
+    "base_rarity": "Rare",
+    "defense_start": null,
+    "defense_per_rarity": null,
+    "defense_per_level": null,
+    "maximum_defense": null,
+    "ab_damage_start": null,
+    "ab_damage_per_rarity": null,
+    "ab_damage_per_level": null,
+    "maximum_ab_damage": null,
+    "effects": {
+      "Effect 1": "+20% Overwhelmed effectiveness",
+      "Effect 2": "Taash deals +50% damage vs. Overwhelmed enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Lords of Fortune Faction Shop: Rank 4",
+      "Chest in Rivain Coast's Warden Castle/part of The Warden Vault"
+    ]
+  }
+]

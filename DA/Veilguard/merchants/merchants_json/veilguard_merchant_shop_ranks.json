@@ -1,0 +1,182 @@
+[
+  {
+    "merchant_name": "Amylia",
+    "faction": "Veil Jumpers",
+    "shop_rank": 2,
+    "allied_strength": 500,
+    "gold_cost": 500,
+    "primary_material": "50 Heartwood",
+    "secondary_material": null,
+    "rare_material": null
+  },
+  {
+    "merchant_name": "Amylia",
+    "faction": "Veil Jumpers",
+    "shop_rank": 3,
+    "allied_strength": 1600,
+    "gold_cost": 1,
+    "primary_material": "60 Heartwood",
+    "secondary_material": "20 Flawless Crystals",
+    "rare_material": "5 Vhenadahl's Tears"
+  },
+  {
+    "merchant_name": "Amylia",
+    "faction": "Veil Jumpers",
+    "shop_rank": 4,
+    "allied_strength": 3200,
+    "gold_cost": 2,
+    "primary_material": "70 Heartwood",
+    "secondary_material": "50 Flawless Crystals",
+    "rare_material": "15 Vhenadahl's Tears"
+  },
+  {
+    "merchant_name": "Fletcher (The Veilguard)",
+    "faction": "Antivan Crows",
+    "shop_rank": 2,
+    "allied_strength": 500,
+    "gold_cost": 500,
+    "primary_material": "50 Heartwood",
+    "secondary_material": null,
+    "rare_material": null
+  },
+  {
+    "merchant_name": "Fletcher (The Veilguard)",
+    "faction": "Antivan Crows",
+    "shop_rank": 3,
+    "allied_strength": 1600,
+    "gold_cost": 1,
+    "primary_material": "60 Heartwood",
+    "secondary_material": "20 Imperial Weave",
+    "rare_material": "5 Vhenadahl's Tears"
+  },
+  {
+    "merchant_name": "Fletcher (The Veilguard)",
+    "faction": "Antivan Crows",
+    "shop_rank": 4,
+    "allied_strength": 3200,
+    "gold_cost": 2,
+    "primary_material": "70 Heartwood",
+    "secondary_material": "50 Imperial Weave",
+    "rare_material": "15 Vhenadahl's Tears"
+  },
+  {
+    "merchant_name": "Lorelei",
+    "faction": "Shadow Dragons",
+    "shop_rank": 2,
+    "allied_strength": 500,
+    "gold_cost": 500,
+    "primary_material": "50 Pure Ore",
+    "secondary_material": null,
+    "rare_material": null
+  },
+  {
+    "merchant_name": "Lorelei",
+    "faction": "Shadow Dragons",
+    "shop_rank": 3,
+    "allied_strength": 1600,
+    "gold_cost": 1,
+    "primary_material": "60 Pure Ore",
+    "secondary_material": "20 Imperial Weave",
+    "rare_material": "5 Fade-Touched Crystals"
+  },
+  {
+    "merchant_name": "Lorelei",
+    "faction": "Shadow Dragons",
+    "shop_rank": 4,
+    "allied_strength": 3200,
+    "gold_cost": 2,
+    "primary_material": "70 Pure Ore",
+    "secondary_material": "50 Imperial Weave",
+    "rare_material": "15 Fade-Touched Crystals"
+  },
+  {
+    "merchant_name": "Vorgoth",
+    "faction": "Mourn Watch",
+    "shop_rank": 2,
+    "allied_strength": 500,
+    "gold_cost": 500,
+    "primary_material": "50 Heartwood",
+    "secondary_material": null,
+    "rare_material": null
+  },
+  {
+    "merchant_name": "Vorgoth",
+    "faction": "Mourn Watch",
+    "shop_rank": 3,
+    "allied_strength": 1600,
+    "gold_cost": 1,
+    "primary_material": "60 Heartwood",
+    "secondary_material": "20 Imperial Weave",
+    "rare_material": "5 Fade-Touched Crystals"
+  },
+  {
+    "merchant_name": "Vorgoth",
+    "faction": "Mourn Watch",
+    "shop_rank": 4,
+    "allied_strength": 3200,
+    "gold_cost": 2,
+    "primary_material": "70 Heartwood",
+    "secondary_material": "50 Imperial Weave",
+    "rare_material": "15 Fade-Touched Crystals"
+  },
+  {
+    "merchant_name": "Mateo",
+    "faction": "Lords of Fortune",
+    "shop_rank": 2,
+    "allied_strength": 500,
+    "gold_cost": 500,
+    "primary_material": "50 Pure Ore",
+    "secondary_material": null,
+    "rare_material": null
+  },
+  {
+    "merchant_name": "Mateo",
+    "faction": "Lords of Fortune",
+    "shop_rank": 3,
+    "allied_strength": 1600,
+    "gold_cost": 1,
+    "primary_material": "60 Pure Ore",
+    "secondary_material": "20 Flawless Crystals",
+    "rare_material": "5 Fade-Touched Ore"
+  },
+  {
+    "merchant_name": "Mateo",
+    "faction": "Lords of Fortune",
+    "shop_rank": 4,
+    "allied_strength": 3200,
+    "gold_cost": 2,
+    "primary_material": "70 Pure Ore",
+    "secondary_material": "50 Flawless Crystals",
+    "rare_material": "15 Fade-Touched Ore"
+  },
+  {
+    "merchant_name": "Holden",
+    "faction": "Grey Wardens",
+    "shop_rank": 2,
+    "allied_strength": 500,
+    "gold_cost": 500,
+    "primary_material": "50 Pure Ore",
+    "secondary_material": null,
+    "rare_material": null
+  },
+  {
+    "merchant_name": "Holden",
+    "faction": "Grey Wardens",
+    "shop_rank": 3,
+    "allied_strength": 1600,
+    "gold_cost": 1,
+    "primary_material": "60 Pure Ore",
+    "secondary_material": "20 Flawless Crystals",
+    "rare_material": "5 Fade-Touched Ore"
+  },
+  {
+    "merchant_name": "Holden",
+    "faction": "Grey Wardens",
+    "shop_rank": 4,
+    "allied_strength": 3200,
+    "gold_cost": 2,
+    "primary_material": "70 Pure Ore",
+    "secondary_material": "50 Flawless Crystals",
+    "rare_material": "15 Fade-Touched Ore"
+  }
+]

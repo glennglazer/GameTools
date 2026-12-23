@@ -1,0 +1,256 @@
+[
+  {
+    "material": "Gold (Veilguard)",
+    "rarity": "Common",
+    "merchants": {}
+  },
+  {
+    "material": "Imperial Weave",
+    "rarity": "Common",
+    "merchants": {
+      "Elf spirit merchant": [
+        [
+          "gold",
+          150,
+          10
+        ]
+      ],
+      "Fletcher (The Veilguard)": [
+        [
+          "gold",
+          150,
+          10
+        ]
+      ],
+      "The Tailor": [
+        [
+          "heartwood",
+          25,
+          20
+        ],
+        [
+          "pure ore",
+          25,
+          20
+        ],
+        [
+          "flawless crystal",
+          25,
+          20
+        ]
+      ],
+      "Crow Tailor": [
+        [
+          "heartwood",
+          25,
+          20
+        ],
+        [
+          "pure ore",
+          25,
+          20
+        ],
+        [
+          "flawless crystal",
+          25,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "material": "Flawless Crystal",
+    "rarity": "Common",
+    "merchants": {}
+  },
+  {
+    "material": "Heartwood (Veilguard)",
+    "rarity": "Common",
+    "merchants": {}
+  },
+  {
+    "material": "Pure Ore",
+    "rarity": "Common",
+    "merchants": {
+      "Brunella": [
+        [
+          "heartwood",
+          25,
+          20
+        ],
+        [
+          "Imperial Weave",
+          25,
+          20
+        ],
+        [
+          "flawless crystal",
+          25,
+          20
+        ]
+      ],
+      "Weapons Dealer": [
+        [
+          "heartwood",
+          25,
+          20
+        ],
+        [
+          "Imperial Weave",
+          25,
+          20
+        ],
+        [
+          "flawless crystal",
+          25,
+          20
+        ]
+      ],
+      "Novelty Sword Dealer": [
+        [
+          "heartwood",
+          25,
+          20
+        ],
+        [
+          "Imperial Weave",
+          25,
+          20
+        ],
+        [
+          "flawless crystal",
+          25,
+          20
+        ]
+      ],
+      "Wisp merchants": [
+        [
+          "Etheric Remnant",
+          5,
+          40
+        ]
+      ]
+    }
+  },
+  {
+    "material": "Etheric Remnant",
+    "rarity": "Uncommon",
+    "merchants": {}
+  },
+  {
+    "material": "Fade-Touched Crystal",
+    "rarity": "Rare",
+    "merchants": {}
+  },
+  {
+    "material": "Fade-Touched Ore",
+    "rarity": "Rare",
+    "merchants": {
+      "Mateo": [
+        [
+          "gold",
+          73,
+          1
+        ]
+      ],
+      "Wisp merchants": [
+        [
+          "Etheric Remnant",
+          5,
+          5
+        ]
+      ],
+      "Alis": [
+        [
+          "pure ore",
+          25,
+          2
+        ]
+      ],
+      "Brunella": [
+        [
+          "fade crystal",
+          5,
+          4
+        ],
+        [
+          "tears",
+          5,
+          4
+        ]
+      ],
+      "Weapons Dealer": [
+        [
+          "fade crystal",
+          5,
+          4
+        ],
+        [
+          "vhenadahl's tears",
+          5,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "material": "Vhenadahl's Tears",
+    "rarity": "Rare",
+    "merchants": {
+      "Wisp merchants": [
+        [
+          "Etheric Remnant",
+          5,
+          5
+        ]
+      ],
+      "Andreas": [
+        [
+          "fade-touched ore",
+          5,
+          3
+        ],
+        [
+          "fade-touched crystal",
+          5,
+          3
+        ],
+        [
+          "heartwood",
+          25,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "material": "Dragonfire Catalyst",
+    "rarity": "Legendary",
+    "merchants": {
+      "Alis": [
+        [
+          "Fade-Touched Ore",
+          25,
+          5
+        ]
+      ],
+      "Black Emporium (The Veilguard)": [
+        [
+          "Etheric Remnant",
+          5,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "material": "Fade-Touched Silk (Veilguard)",
+    "rarity": "Legendary",
+    "merchants": {}
+  },
+  {
+    "material": "Royal Elfroot (Veilguard)",
+    "rarity": "Legendary",
+    "merchants": {}
+  }
+]

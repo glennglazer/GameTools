@@ -1,0 +1,3018 @@
+{
+  "merchants": [
+    {
+      "name": "Amylia",
+      "region": "Arlathan Forest",
+      "location": "Veil Jumper Camp",
+      "prerequisite": "Complete In Entropy's Grasp"
+    },
+    {
+      "name": "Fletcher (The Veilguard)",
+      "region": "Treviso",
+      "location": "Cantori Diamond",
+      "prerequisite": "Complete Sea of Blood"
+    },
+    {
+      "name": "Lorelei",
+      "region": "Dock Town",
+      "location": "Safehouse",
+      "prerequisite": "Complete The Smuggled Relic Case"
+    },
+    {
+      "name": "Vorgoth",
+      "region": "Necropolis Halls",
+      "location": "Hollow Belfry",
+      "prerequisite": "Complete Where the Dead Must Go"
+    },
+    {
+      "name": "Mateo",
+      "region": "The Hall of Valor",
+      "location": "Lower Concourse",
+      "prerequisite": "Complete The Dragon Slayer"
+    },
+    {
+      "name": "Holden",
+      "region": "Hossberg Wetlands",
+      "location": "Lavendel",
+      "prerequisite": "Complete The Siege of Weisshaupt"
+    },
+    {
+      "name": "Fine Armorer",
+      "region": "General shops",
+      "location": "Grande Markets",
+      "prerequisite": "Complete Sea of Blood"
+    },
+    {
+      "name": "Novelty Sword Dealer",
+      "region": "General shops",
+      "location": "Grande Markets",
+      "prerequisite": "Complete Sea of Blood"
+    },
+    {
+      "name": "Trella",
+      "region": "General shops",
+      "location": "Heart and Central",
+      "prerequisite": "Begin Statuary, Fine Art, and Antaam, Part 1"
+    },
+    {
+      "name": "Hermelin",
+      "region": "General shops",
+      "location": "Urthemiel Venue",
+      "prerequisite": "Complete Shadows of Minrathous"
+    },
+    {
+      "name": "Alis",
+      "region": "General shops",
+      "location": "Central Market",
+      "prerequisite": "Begin The Smuggled Relic Case"
+    },
+    {
+      "name": "Marina",
+      "region": "General shops",
+      "location": "Central Market",
+      "prerequisite": "Begin The Smuggled Relic Case"
+    },
+    {
+      "name": "Keller",
+      "region": "General shops",
+      "location": "The Garden",
+      "prerequisite": "Begin The Smuggled Relic Case"
+    },
+    {
+      "name": "The Tailor",
+      "region": "General shops",
+      "location": "Enchanter's Corridor",
+      "prerequisite": "Complete Shadows of Minrathous"
+    },
+    {
+      "name": "The Mixologist",
+      "region": "General shops",
+      "location": "Cobbled Swan",
+      "prerequisite": "Complete The Cobbled Swan Case"
+    },
+    {
+      "name": "Adal",
+      "region": "General shops",
+      "location": "Grey Hold",
+      "prerequisite": "Begin Shades of the Blight; replaced by Holden after The Siege of Weisshaupt"
+    },
+    {
+      "name": "Andreas",
+      "region": "General shops",
+      "location": "Lavendel",
+      "prerequisite": "Begin Shades of the Blight"
+    },
+    {
+      "name": "Clara (The Veilguard)",
+      "region": "General shops",
+      "location": "Lavendel",
+      "prerequisite": "Begin Shades of the Blight"
+    },
+    {
+      "name": "Hansel",
+      "region": "General shops",
+      "location": "Lavendel",
+      "prerequisite": "Begin Shades of the Blight"
+    },
+    {
+      "name": "Leo",
+      "region": "General shops",
+      "location": "Lavendel",
+      "prerequisite": "Begin Shades of the Blight"
+    },
+    {
+      "name": "Ilona",
+      "region": "General shops",
+      "location": "Lavendel",
+      "prerequisite": "Complete The Siege of Weisshaupt"
+    },
+    {
+      "name": "Elf spirit merchant",
+      "region": "General shops",
+      "location": "Converged City",
+      "prerequisite": "Complete Sea of Blood or The Smuggled Relic Case"
+    },
+    {
+      "name": "Wisp merchants",
+      "region": "General shops",
+      "location": "Converged City",
+      "prerequisite": "Complete An Unfamiliar Sense"
+    },
+    {
+      "name": "Black Emporium (The Veilguard)",
+      "region": "Specialty shops",
+      "location": "Dock Town",
+      "prerequisite": "Complete The Cobbled Swan Case or Bloodbath, whichever is given as a main quest"
+    },
+    {
+      "name": "One Last Breath#Isabela's shop",
+      "region": "Specialty shops",
+      "location": "Dock Town",
+      "prerequisite": "Complete The Last Gambit"
+    }
+  ],
+  "shop_ranks": [
+    {
+      "merchant_name": "Amylia",
+      "faction": "Veil Jumpers",
+      "shop_rank": 2,
+      "allied_strength": 500,
+      "gold_cost": 500,
+      "primary_material": "50 Heartwood",
+      "secondary_material": null,
+      "rare_material": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "faction": "Veil Jumpers",
+      "shop_rank": 3,
+      "allied_strength": 1600,
+      "gold_cost": 1,
+      "primary_material": "60 Heartwood",
+      "secondary_material": "20 Flawless Crystals",
+      "rare_material": "5 Vhenadahl's Tears"
+    },
+    {
+      "merchant_name": "Amylia",
+      "faction": "Veil Jumpers",
+      "shop_rank": 4,
+      "allied_strength": 3200,
+      "gold_cost": 2,
+      "primary_material": "70 Heartwood",
+      "secondary_material": "50 Flawless Crystals",
+      "rare_material": "15 Vhenadahl's Tears"
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "faction": "Antivan Crows",
+      "shop_rank": 2,
+      "allied_strength": 500,
+      "gold_cost": 500,
+      "primary_material": "50 Heartwood",
+      "secondary_material": null,
+      "rare_material": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "faction": "Antivan Crows",
+      "shop_rank": 3,
+      "allied_strength": 1600,
+      "gold_cost": 1,
+      "primary_material": "60 Heartwood",
+      "secondary_material": "20 Imperial Weave",
+      "rare_material": "5 Vhenadahl's Tears"
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "faction": "Antivan Crows",
+      "shop_rank": 4,
+      "allied_strength": 3200,
+      "gold_cost": 2,
+      "primary_material": "70 Heartwood",
+      "secondary_material": "50 Imperial Weave",
+      "rare_material": "15 Vhenadahl's Tears"
+    },
+    {
+      "merchant_name": "Lorelei",
+      "faction": "Shadow Dragons",
+      "shop_rank": 2,
+      "allied_strength": 500,
+      "gold_cost": 500,
+      "primary_material": "50 Pure Ore",
+      "secondary_material": null,
+      "rare_material": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "faction": "Shadow Dragons",
+      "shop_rank": 3,
+      "allied_strength": 1600,
+      "gold_cost": 1,
+      "primary_material": "60 Pure Ore",
+      "secondary_material": "20 Imperial Weave",
+      "rare_material": "5 Fade-Touched Crystals"
+    },
+    {
+      "merchant_name": "Lorelei",
+      "faction": "Shadow Dragons",
+      "shop_rank": 4,
+      "allied_strength": 3200,
+      "gold_cost": 2,
+      "primary_material": "70 Pure Ore",
+      "secondary_material": "50 Imperial Weave",
+      "rare_material": "15 Fade-Touched Crystals"
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "faction": "Mourn Watch",
+      "shop_rank": 2,
+      "allied_strength": 500,
+      "gold_cost": 500,
+      "primary_material": "50 Heartwood",
+      "secondary_material": null,
+      "rare_material": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "faction": "Mourn Watch",
+      "shop_rank": 3,
+      "allied_strength": 1600,
+      "gold_cost": 1,
+      "primary_material": "60 Heartwood",
+      "secondary_material": "20 Imperial Weave",
+      "rare_material": "5 Fade-Touched Crystals"
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "faction": "Mourn Watch",
+      "shop_rank": 4,
+      "allied_strength": 3200,
+      "gold_cost": 2,
+      "primary_material": "70 Heartwood",
+      "secondary_material": "50 Imperial Weave",
+      "rare_material": "15 Fade-Touched Crystals"
+    },
+    {
+      "merchant_name": "Mateo",
+      "faction": "Lords of Fortune",
+      "shop_rank": 2,
+      "allied_strength": 500,
+      "gold_cost": 500,
+      "primary_material": "50 Pure Ore",
+      "secondary_material": null,
+      "rare_material": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "faction": "Lords of Fortune",
+      "shop_rank": 3,
+      "allied_strength": 1600,
+      "gold_cost": 1,
+      "primary_material": "60 Pure Ore",
+      "secondary_material": "20 Flawless Crystals",
+      "rare_material": "5 Fade-Touched Ore"
+    },
+    {
+      "merchant_name": "Mateo",
+      "faction": "Lords of Fortune",
+      "shop_rank": 4,
+      "allied_strength": 3200,
+      "gold_cost": 2,
+      "primary_material": "70 Pure Ore",
+      "secondary_material": "50 Flawless Crystals",
+      "rare_material": "15 Fade-Touched Ore"
+    },
+    {
+      "merchant_name": "Holden",
+      "faction": "Grey Wardens",
+      "shop_rank": 2,
+      "allied_strength": 500,
+      "gold_cost": 500,
+      "primary_material": "50 Pure Ore",
+      "secondary_material": null,
+      "rare_material": null
+    },
+    {
+      "merchant_name": "Holden",
+      "faction": "Grey Wardens",
+      "shop_rank": 3,
+      "allied_strength": 1600,
+      "gold_cost": 1,
+      "primary_material": "60 Pure Ore",
+      "secondary_material": "20 Flawless Crystals",
+      "rare_material": "5 Fade-Touched Ore"
+    },
+    {
+      "merchant_name": "Holden",
+      "faction": "Grey Wardens",
+      "shop_rank": 4,
+      "allied_strength": 3200,
+      "gold_cost": 2,
+      "primary_material": "70 Pure Ore",
+      "secondary_material": "50 Flawless Crystals",
+      "rare_material": "15 Fade-Touched Ore"
+    }
+  ],
+  "inventory": [
+    {
+      "merchant_name": "Amylia",
+      "name": "Concentration",
+      "category": "Weapons",
+      "type": "Longbow (weapon for Bellara)",
+      "amount_1": 250,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Mayhem",
+      "category": "Weapons",
+      "type": "Shortbow (weapon for Harding)",
+      "amount_1": 250,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Fade-Touched War Axe",
+      "category": "Weapons",
+      "type": "Great Axe (warrior)",
+      "amount_1": 1610,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Storm Needle",
+      "category": "Weapons",
+      "type": "Rapier (rogue)",
+      "amount_1": 1610,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Twist of the Veil",
+      "category": "Weapons",
+      "type": "Mageknife (mage)",
+      "amount_1": 1610,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Skirmisher's Round",
+      "category": "Weapons",
+      "type": "Targe (warrior)",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Veil's Edge",
+      "category": "Weapons",
+      "type": "Shortbow (rogue)",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Veilsong",
+      "category": "Weapons",
+      "type": "Arcane Orb (mage)",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Woodsong Cleaver",
+      "category": "Weapons",
+      "type": "Axe (warrior)",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Dauntless Greatbow",
+      "category": "Weapons",
+      "type": "Longbow (rogue)",
+      "amount_1": 700,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Wintersbreath (The Veilguard)",
+      "category": "Weapons",
+      "type": "Arcane Orb (mage)",
+      "amount_1": 700,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Sentinel's Glory",
+      "category": "Weapons",
+      "type": "Heater (warrior)",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Golden Grassblade",
+      "category": "Weapons",
+      "type": "Saber (rogue)",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Firebrand",
+      "category": "Weapons",
+      "type": "Elemental Orb (mage)",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Forest Guardian's Veil",
+      "category": "Armors",
+      "type": "Medium Helm",
+      "amount_1": 260,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Vitaar of the Veil",
+      "category": "Armors",
+      "type": "Medium Vitaar (qunari)",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Arlathan's Splendor",
+      "category": "Armors",
+      "type": "Medium armor (armor for Bellara)",
+      "amount_1": 210,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Crown of Leaves",
+      "category": "Armors",
+      "type": "Heavy Helm",
+      "amount_1": 550,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Asaaranda",
+      "category": "Armors",
+      "type": "Heavy Vitaar (qunari)",
+      "amount_1": 550,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Explorer's Suit",
+      "category": "Armors",
+      "type": "Heavy armor",
+      "amount_1": 650,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Tinkerer's Garb",
+      "category": "Armors",
+      "type": "Medium armor (background-restricted)",
+      "amount_1": 550,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Jumper's Deft Leathers",
+      "category": "Armors",
+      "type": "Light armor",
+      "amount_1": 450,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Time-tested Trappings",
+      "category": "Armors",
+      "type": "Medium armor",
+      "amount_1": 650,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Arlathan's Fall",
+      "category": "Armors",
+      "type": "Medium armor",
+      "amount_1": 5125,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Enlighted Helmet",
+      "category": "Armors",
+      "type": "Heavy Helm",
+      "amount_1": 800,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Katari-Handed",
+      "category": "Armors",
+      "type": "Heavy Vitaar (qunari)",
+      "amount_1": 800,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Utility Dress",
+      "category": "Armors",
+      "type": "Medium armor (armor for Bellara)",
+      "amount_1": 310,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Jumper's Binding",
+      "category": "Accessories",
+      "type": "Grenade belt",
+      "amount_1": 260,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Electrify",
+      "category": "Accessories",
+      "type": "Rune",
+      "amount_1": 425,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Igneous Fist",
+      "category": "Accessories",
+      "type": "Ring (warrior)",
+      "amount_1": 250,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Exacting Shard",
+      "category": "Accessories",
+      "type": "Ring (rogue)",
+      "amount_1": 250,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Thrumming Rock",
+      "category": "Accessories",
+      "type": "Ring (mage)",
+      "amount_1": 250,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Halla's Grace",
+      "category": "Accessories",
+      "type": "Amulet",
+      "amount_1": 370,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Calibration Crystal",
+      "category": "Accessories",
+      "type": "Trinket (for Bellara)",
+      "amount_1": 220,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Brass Root",
+      "category": "Accessories",
+      "type": "Ring",
+      "amount_1": 310,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Warping Wrap",
+      "category": "Accessories",
+      "type": "Utility belt",
+      "amount_1": 380,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Veil Quartz Sample",
+      "category": "Accessories",
+      "type": "Trinket (for Bellara)",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Codex entry: Pocket Frog",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 150,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Elven (Theme)",
+      "category": "Valuables and Collectibles",
+      "type": "Themes",
+      "amount_1": 500,
+      "currency_type_1": "gold",
+      "amount_2": 20,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Elven Frog Figurine",
+      "category": "Valuables and Collectibles",
+      "type": "Gift (for Bellara)",
+      "amount_1": 70,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Veil Jumper Banner: Halla",
+      "category": "Valuables and Collectibles",
+      "type": "Decor",
+      "amount_1": 80,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Veil Jumper Banner: Tiles",
+      "category": "Valuables and Collectibles",
+      "type": "Decor",
+      "amount_1": 110,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "Imperial Weave"
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Dragon's Bounty",
+      "category": "Valuables and Collectibles",
+      "type": "Rare Valuable",
+      "amount_1": 300,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Codex entry: Unwinding Box",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Codex entry: The First",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 450,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Codex entry: The Nature of Immortality of Nature of...",
+      "category": "Valuables and Collectibles",
+      "type": "Memento (if previously missed)",
+      "amount_1": 450,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Golden Tree Sculpture",
+      "category": "Valuables and Collectibles",
+      "type": "Decor",
+      "amount_1": 160,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Codex entry: Dreaming Crystal",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 700,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Hazard Suit (Arlathan)",
+      "category": "Appearance",
+      "type": "Appearance",
+      "amount_1": 250,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "Imperial Weave"
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Jumper's Jumper",
+      "category": "Appearance",
+      "type": "Appearance",
+      "amount_1": 250,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "Imperial Weave"
+    },
+    {
+      "merchant_name": "Amylia",
+      "name": "Hanal'ghilan (appearance)",
+      "category": "Appearance",
+      "type": "Appearance (warrior)",
+      "amount_1": 590,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "pure ore"
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Crowkeeper",
+      "category": "Weapons",
+      "type": "Dagger (weapon for Lucanis)",
+      "amount_1": 290,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Executioner's Blade",
+      "category": "Weapons",
+      "type": "Longsword",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Antivan Rapier",
+      "category": "Weapons",
+      "type": "Longsword (rogue)",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Spellcaster's Stiletto",
+      "category": "Weapons",
+      "type": "Mageknife (mage)",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Rialto",
+      "category": "Weapons",
+      "type": "Rapier (weapon for Lucanis)",
+      "amount_1": 370,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Gods' Foil",
+      "category": "Weapons",
+      "type": "Rapier (weapon for Lucanis)",
+      "amount_1": 370,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Twin-Edged Pick",
+      "category": "Weapons",
+      "type": "Axe (warrior)",
+      "amount_1": 750,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Bloodletter's Twinblade",
+      "category": "Weapons",
+      "type": "Longsword (rogue)",
+      "amount_1": 750,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Thorn of Misfortune",
+      "category": "Weapons",
+      "type": "Mageknife (mage)",
+      "amount_1": 750,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Trevisan Poignard",
+      "category": "Weapons",
+      "type": "Dagger (weapon for Lucanis)",
+      "amount_1": 460,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Skullcrusher (The Veilguard)",
+      "category": "Weapons",
+      "type": "Maul (warrior)",
+      "amount_1": 1100,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Reinforced Longbow (The Veilguard)",
+      "category": "Weapons",
+      "type": "Longbow (rogue)",
+      "amount_1": 1100,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Veilseeker",
+      "category": "Weapons",
+      "type": "Staff (mage)",
+      "amount_1": 1100,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "The Mage-Killer",
+      "category": "Armors",
+      "type": "Medium armor (for Lucanis)",
+      "amount_1": 240,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Wings of Antiva",
+      "category": "Armors",
+      "type": "Medium armor (for Lucanis)",
+      "amount_1": 260,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Crow's Bill",
+      "category": "Armors",
+      "type": "Light helm",
+      "amount_1": 225,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Karasten's Will",
+      "category": "Armors",
+      "type": "Light vitaar (qunari)",
+      "amount_1": 225,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Wanderer's Long Coat",
+      "category": "Armors",
+      "type": "Light armor",
+      "amount_1": 275,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Contoured Skirmish Jacket",
+      "category": "Armors",
+      "type": "Medium armor (background-restricted)",
+      "amount_1": 350,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Corvid Calling Mask",
+      "category": "Armors",
+      "type": "Medium helm",
+      "amount_1": 525,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Fell Plumage",
+      "category": "Armors",
+      "type": "Medium vitaar (qunari)",
+      "amount_1": 525,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Orchestrator's Long Coat",
+      "category": "Armors",
+      "type": "Light armor",
+      "amount_1": 325,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Plumage of the Mad Crow",
+      "category": "Armors",
+      "type": "Medium armor",
+      "amount_1": 3325,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Antivan Parade Helm",
+      "category": "Armors",
+      "type": "Heavy helm",
+      "amount_1": 500,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Stinging Blow",
+      "category": "Armors",
+      "type": "Heavy vitaar (qunari)",
+      "amount_1": 500,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Scourge",
+      "category": "Accessories",
+      "type": "Rune",
+      "amount_1": 450,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Twin Buckle Binding",
+      "category": "Accessories",
+      "type": "Utility belt",
+      "amount_1": 330,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Simple Oil and Stone",
+      "category": "Accessories",
+      "type": "Trinket (for Lucanis)",
+      "amount_1": 240,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Graven Opal",
+      "category": "Accessories",
+      "type": "Ring",
+      "amount_1": 310,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Crow's Bandolier",
+      "category": "Accessories",
+      "type": "Grenade belt",
+      "amount_1": 390,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Bleeding Corvus",
+      "category": "Accessories",
+      "type": "Ring",
+      "amount_1": 380,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Antivan Blade Kit",
+      "category": "Accessories",
+      "type": "Trinket (for Lucanis)",
+      "amount_1": 350,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Antivan Tea Set",
+      "category": "Valuables and Collectibles",
+      "type": "Gift (for Lucanis)",
+      "amount_1": 90,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Codex entry: Contract: The Next False Avatar",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 200,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Treviso Crow",
+      "category": "Valuables and Collectibles",
+      "type": "Decor",
+      "amount_1": 110,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "heartwood"
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Codex entry: Elven Cider Jug",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 450,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Crow Contract: Avatar",
+      "category": "Valuables and Collectibles",
+      "type": "Decor",
+      "amount_1": 130,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "heartwood"
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Antivan (Theme)",
+      "category": "Valuables and Collectibles",
+      "type": "Themes",
+      "amount_1": 700,
+      "currency_type_1": "gold",
+      "amount_2": 20,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "As Death Awaits",
+      "category": "Valuables and Collectibles",
+      "type": "Decor",
+      "amount_1": 200,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Codex entry: Contract: The Next Empire",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 850,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Hunting Plumage",
+      "category": "Appearance",
+      "type": "Appearance",
+      "amount_1": 140,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "Imperial Weave"
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Sable Doublet",
+      "category": "Appearance",
+      "type": "Appearance",
+      "amount_1": 160,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "Imperial Weave"
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "The Silent Caw",
+      "category": "Appearance",
+      "type": "Appearance (helm)",
+      "amount_1": 340,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "Imperial Weave"
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Tinge of Shadow",
+      "category": "Appearance",
+      "type": "Appearance (qunari)",
+      "amount_1": 340,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "Imperial Weave"
+    },
+    {
+      "merchant_name": "Fletcher (The Veilguard)",
+      "name": "Utility Cloak (Antiva)",
+      "category": "Appearance",
+      "type": "Appearance",
+      "amount_1": 190,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "Imperial Weave"
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Scepter of Shadows",
+      "category": "Weapons",
+      "type": "Scepter (weapon for Neve)",
+      "amount_1": 360,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Mercenary's Blade (The Veilguard)",
+      "category": "Weapons",
+      "type": "Saber (rogue)",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Thunderclap",
+      "category": "Weapons",
+      "type": "Arcane Orb (mage)",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Skirmisher's Shortbow",
+      "category": "Weapons",
+      "type": "Shortbow (rogue)",
+      "amount_1": 700,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Shockbranch",
+      "category": "Weapons",
+      "type": "Staff (mage)",
+      "amount_1": 700,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Anvil Breaker",
+      "category": "Weapons",
+      "type": "Maul (warrior)",
+      "amount_1": 700,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Cold Steel",
+      "category": "Weapons",
+      "type": "Longsword (rogue)",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Dragon's War Bow",
+      "category": "Weapons",
+      "type": "Longbow (rogue)",
+      "amount_1": 850,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Shadowbreath",
+      "category": "Weapons",
+      "type": "Staff (mage)",
+      "amount_1": 850,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "The Relentless Sleuth",
+      "category": "Armors",
+      "type": "Light armor (for Neve)",
+      "amount_1": 300,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Pennant of Resistance",
+      "category": "Armors",
+      "type": "Light vitaar (qunari)",
+      "amount_1": 200,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Quickstart Leathers",
+      "category": "Armors",
+      "type": "Light armor",
+      "amount_1": 250,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Deathblow Vitaar",
+      "category": "Armors",
+      "type": "Medium vitaar (qunari)",
+      "amount_1": 275,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Defiant Plate",
+      "category": "Armors",
+      "type": "Heavy armor",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Cursed Vitaar",
+      "category": "Armors",
+      "type": "Medium vitaar (qunari)",
+      "amount_1": 230,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "Imperial Weave"
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Brawler's Decorated Leathers",
+      "category": "Armors",
+      "type": "Medium armor",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Tevinter Knight",
+      "category": "Armors",
+      "type": "Light armor (mage)",
+      "amount_1": 3325,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Imperium's Resolve",
+      "category": "Armors",
+      "type": "Heavy armor (warrior)",
+      "amount_1": 3325,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Shadow's Hold",
+      "category": "Armors",
+      "type": "Medium armor (rogue)",
+      "amount_1": 3325,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Magister's Bargain",
+      "category": "Accessories",
+      "type": "Amulet",
+      "amount_1": 300,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Crystallize",
+      "category": "Accessories",
+      "type": "Rune",
+      "amount_1": 550,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Biting Thumb",
+      "category": "Accessories",
+      "type": "Ring",
+      "amount_1": 330,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Ornate Lockpicks",
+      "category": "Accessories",
+      "type": "Keepsake (for Neve)",
+      "amount_1": 280,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Bleeding Shard",
+      "category": "Accessories",
+      "type": "Ring",
+      "amount_1": 390,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Dragon's Brace",
+      "category": "Accessories",
+      "type": "Utility belt",
+      "amount_1": 490,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Shadow's Grasp",
+      "category": "Accessories",
+      "type": "Grenade belt",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Glacial Loop",
+      "category": "Accessories",
+      "type": "Ring",
+      "amount_1": 480,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Leatherbound Notebook",
+      "category": "Accessories",
+      "type": "Trinket (for Neve)",
+      "amount_1": 430,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Collected Evidence",
+      "category": "Valuables and Collectibles",
+      "type": "Gift (for Neve)",
+      "amount_1": 70,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Codex entry: Triumph We Will Not Allow",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 200,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Codex entry: Moon Gems",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 450,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Tevinter (Theme)",
+      "category": "Valuables and Collectibles",
+      "type": "Themes",
+      "amount_1": 700,
+      "currency_type_1": "gold",
+      "amount_2": 20,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Embrium Tincture",
+      "category": "Valuables and Collectibles",
+      "type": "Valuable",
+      "amount_1": 250,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Prophet of Light",
+      "category": "Valuables and Collectibles",
+      "type": "Decor",
+      "amount_1": 160,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Codex entry: The Dragon's Resolve",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 850,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Tunic Noir",
+      "category": "Appearance",
+      "type": "Appearance",
+      "amount_1": 200,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "Imperial Weave"
+    },
+    {
+      "merchant_name": "Lorelei",
+      "name": "Scrapper's Obscuring Textiles",
+      "category": "Appearance",
+      "type": "Appearance",
+      "amount_1": 470,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "Imperial Weave"
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "The Hermetic Pendulum",
+      "category": "Weapons",
+      "type": "Arcane Stave (weapon for Emmrich)",
+      "amount_1": 310,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Guard's Broadaxe",
+      "category": "Weapons",
+      "type": "Axe (warrior)",
+      "amount_1": 550,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Duelist's Blade",
+      "category": "Weapons",
+      "type": "Rapier (rogue)",
+      "amount_1": 550,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Timeworn Mageknife",
+      "category": "Weapon",
+      "type": "Spellblade (mage)",
+      "amount_1": 550,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Guardian of the Abyss",
+      "category": "Weapons",
+      "type": "Arcane Stave (weapon for Emmrich)",
+      "amount_1": 510,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Bandit's Bulwark",
+      "category": "Weapons",
+      "type": "Heater (warrior)",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Enchanted Longblade",
+      "category": "Weapons",
+      "type": "Saber (rogue)",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Fadelight",
+      "category": "Weapons",
+      "type": "Arcane Orb (mage)",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Gravenstone",
+      "category": "Weapons",
+      "type": "Targe (warrior)",
+      "amount_1": 6300,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Necropolis Defender",
+      "category": "Weapons",
+      "type": "Targe (warrior)",
+      "amount_1": 700,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Cryptwood Bow",
+      "category": "Weapons",
+      "type": "Shortbow (rogue)",
+      "amount_1": 1000,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Spiritcaller",
+      "category": "Weapons",
+      "type": "Arcane Stave (mage)",
+      "amount_1": 1100,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "The Bargain",
+      "category": "Weapons",
+      "type": "Elemental Stave (unique) (mage)",
+      "amount_1": 6300,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "The Boundless Scholar",
+      "category": "Armors",
+      "type": "Light armor (armor for Emmrich)",
+      "amount_1": 240,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Striking Misfortune",
+      "category": "Armors",
+      "type": "Light armor",
+      "amount_1": 325,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "The Iron Cast",
+      "category": "Armors",
+      "type": "Heavy armor",
+      "amount_1": 525,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Death Mask",
+      "category": "Armors",
+      "type": "Medium helm",
+      "amount_1": 325,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Anointed Ash",
+      "category": "Armors",
+      "type": "Medium vitaar (qunari)",
+      "amount_1": 325,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Preserved Gurn Hide",
+      "category": "Armors",
+      "type": "Light armor (armor for Emmrich)",
+      "amount_1": 380,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Smiling Visage",
+      "category": "Armors",
+      "type": "Light helm",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Paint of Parasites",
+      "category": "Armors",
+      "type": "Light vitaar (qunari)",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Researcher's Coat",
+      "category": "Armors",
+      "type": "Medium armor",
+      "amount_1": 625,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Sightless Skull",
+      "category": "Accessories",
+      "type": "Amulet",
+      "amount_1": 290,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Helping Hand",
+      "category": "Accessories",
+      "type": "Amulet",
+      "amount_1": 2690,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Watcher's Hold",
+      "category": "Accessories",
+      "type": "Grenade belt",
+      "amount_1": 240,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Diminish",
+      "category": "Accessories",
+      "type": "Rune",
+      "amount_1": 450,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Chittering Signet",
+      "category": "Accessories",
+      "type": "Trinket (for Emmrich)",
+      "amount_1": 240,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Paragon's Knuckle",
+      "category": "Accessories",
+      "type": "Ring",
+      "amount_1": 250,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Flawless Veil Quartz",
+      "category": "Accessories",
+      "type": "Trinket (for Emmrich)",
+      "amount_1": 350,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Deathworn Wraps",
+      "category": "Accessories",
+      "type": "Grenade belt",
+      "amount_1": 310,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Necrotic Jade",
+      "category": "Accessories",
+      "type": "Ring",
+      "amount_1": 310,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Haunted Statuette",
+      "category": "Valuables and Collectibles",
+      "type": "Gift (for Emmrich)",
+      "amount_1": 60,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Codex entry: Written-Over Artwork",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 200,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Nevarran (Theme)",
+      "category": "Valuables and Collectibles",
+      "type": "Themes",
+      "amount_1": 500,
+      "currency_type_1": "gold",
+      "amount_2": 20,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "The Soul's Journey",
+      "category": "Valuables and Collectibles",
+      "type": "Decor",
+      "amount_1": 80,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "heartwood"
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Codex entry: Geometric Artifact",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Amrita's Distillate",
+      "category": "Valuables and Collectibles",
+      "type": "Valuable",
+      "amount_1": 300,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Tribute to Death",
+      "category": "Valuables and Collectibles",
+      "type": "Decor",
+      "amount_1": 130,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Codex entry: Terrarium",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 850,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Piercing Gaze",
+      "category": "Appearance",
+      "type": "Appearance (warrior)",
+      "amount_1": 370,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "pure ore"
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Mortal Scrubs",
+      "category": "Appearance",
+      "type": "Appearance",
+      "amount_1": 250,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "imperial weave"
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Pale Drapery",
+      "category": "Appearance",
+      "type": "Appearance",
+      "amount_1": 290,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "imperial weave"
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Gorgon Warhammer",
+      "category": "Appearance",
+      "type": "Appearance (warrior)",
+      "amount_1": 480,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "pure ore"
+    },
+    {
+      "merchant_name": "Vorgoth",
+      "name": "Vestments of the Dead",
+      "category": "Appearance",
+      "type": "Appearance",
+      "amount_1": 360,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "imperial weave"
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Golden Locus",
+      "category": "Weapons",
+      "type": "Axe (weapon for Taash)",
+      "amount_1": 290,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Rivaini Thornback",
+      "category": "Weapons",
+      "type": "Targe (warrior)",
+      "amount_1": 300,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Seafarer's Cutlass",
+      "category": "Weapons",
+      "type": "Broadsword (rogue)",
+      "amount_1": 300,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Jade Cleaver",
+      "category": "Weapons",
+      "type": "Axe (weapon for Taash)",
+      "amount_1": 290,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Raider's Cleaver",
+      "category": "Weapons",
+      "type": "Axe (warrior)",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Proving Steel (broadsword)",
+      "category": "Weapons",
+      "type": "Broadsword (rogue)",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Flamebranch",
+      "category": "Weapons",
+      "type": "Elemental Stave (mage)",
+      "amount_1": 500,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Viridian Tusk",
+      "category": "Weapons",
+      "type": "Axe (weapon for Taash)",
+      "amount_1": 340,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Tusk of Glory",
+      "category": "Weapons",
+      "type": "Axe (weapon for Taash)",
+      "amount_1": 370,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Encrusted Whorl",
+      "category": "Weapons",
+      "type": "Heater (warrior)",
+      "amount_1": 350,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Keen with a Twist",
+      "category": "Weapons",
+      "type": "Saber (rogue)",
+      "amount_1": 350,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Sharpened Dragonbone",
+      "category": "Weapons",
+      "type": "Mageknife (mage)",
+      "amount_1": 450,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Proving Steel (longsword)",
+      "category": "Weapons",
+      "type": "Longsword (warrior)",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Rialto Sunsetter",
+      "category": "Weapons",
+      "type": "Longsword (rogue)",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Enchanted Athame",
+      "category": "Weapons",
+      "type": "Spellblade (mage)",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Fortune's Favor",
+      "category": "Armors",
+      "type": "Medium armor (for Taash)",
+      "amount_1": 240,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Golden Casque",
+      "category": "Armors",
+      "type": "Heavy helm",
+      "amount_1": 500,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Staggering Vitaar",
+      "category": "Armors",
+      "type": "Heavy vitaar (qunari)",
+      "amount_1": 500,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Casings of Fortune",
+      "category": "Armors",
+      "type": "Heavy armor",
+      "amount_1": 575,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Rivaini Panoply",
+      "category": "Armors",
+      "type": "Medium armor (background-restricted)",
+      "amount_1": 550,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Insightful Covering",
+      "category": "Armors",
+      "type": "Light helm",
+      "amount_1": 350,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Sign of Kont-aar",
+      "category": "Armors",
+      "type": "Light vitaar (qunari)",
+      "amount_1": 350,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Banded Mage Brim",
+      "category": "Armors",
+      "type": "Light helm",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Last Searcher",
+      "category": "Armors",
+      "type": "Light vitaar",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Extravagant Plate",
+      "category": "Armors",
+      "type": "Heavy armor",
+      "amount_1": 5200,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Trussed Finery",
+      "category": "Armors",
+      "type": "Medium armor (for Taash)",
+      "amount_1": 380,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Pierce",
+      "category": "Accessories",
+      "type": "Rune",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Golden Halla Sash",
+      "category": "Accessories",
+      "type": "Healing belt",
+      "amount_1": 300,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Numbing Herbs",
+      "category": "Accessories",
+      "type": "Trinket (for Taash)",
+      "amount_1": 240,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Twin Palladium",
+      "category": "Accessories",
+      "type": "Ring",
+      "amount_1": 260,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Hardbitten Belt",
+      "category": "Accessories",
+      "type": "Grenade belt",
+      "amount_1": 300,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Shimmering Sight Charm",
+      "category": "Accessories",
+      "type": "Amulet",
+      "amount_1": 360,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Arlathan Herbs",
+      "category": "Accessories",
+      "type": "Trinket (for Taash)",
+      "amount_1": 350,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Brass Bandage",
+      "category": "Accessories",
+      "type": "Ring",
+      "amount_1": 240,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Priceless Ancient Trinkets",
+      "category": "Valuables and Collectibles",
+      "type": "Gift (for Taash)",
+      "amount_1": 90,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Codex entry: Ordinary Pot",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 200,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Kirkwall Select 9:36",
+      "category": "Valuables and Collectibles",
+      "type": "Valuable",
+      "amount_1": 200,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Codex entry: Forbidden Dream",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 450,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Par Vollen Throne (Veilguard)",
+      "category": "Valuables and Collectibles",
+      "type": "Decor",
+      "amount_1": 200,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Codex entry: Bloodstained Journal",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 850,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Fortune Castoffs",
+      "category": "Appearance",
+      "type": "Appearance",
+      "amount_1": 160,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "imperial weave"
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Searcher's Kit (Aurum)",
+      "category": "Appearance",
+      "type": "Appearance",
+      "amount_1": 190,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "imperial weave"
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "Sting (The Veilguard)",
+      "category": "Appearance",
+      "type": "Appearance",
+      "amount_1": 300,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "pure ore"
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "The Deep",
+      "category": "Appearance",
+      "type": "Appearance (warrior)",
+      "amount_1": 300,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "pure ore"
+    },
+    {
+      "merchant_name": "Mateo",
+      "name": "The Invitation",
+      "category": "Appearance",
+      "type": "Appearance",
+      "amount_1": 460,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "imperial weave"
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Assan's Fury",
+      "category": "Weapons",
+      "type": "Heater (weapon for Davrin)",
+      "amount_1": 330,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Captain's Heater",
+      "category": "Weapons",
+      "type": "Heater (warrior)",
+      "amount_1": 300,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Griffon's Talon",
+      "category": "Weapons",
+      "type": "Longsword (weapon for Davrin)",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Winged Glaive",
+      "category": "Weapons",
+      "type": "Great Axe (warrior)",
+      "amount_1": 550,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Blight Killer",
+      "category": "Weapons",
+      "type": "Longsword (weapon for Davrin)",
+      "amount_1": 470,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Vigilant Greathammer",
+      "category": "Weapons",
+      "type": "Maul (warrior)",
+      "amount_1": 700,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Cutthroat's Sword",
+      "category": "Weapons",
+      "type": "Broadsword (rogue)",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Weisshaupt's Wail",
+      "category": "Weapons",
+      "type": "Broadsword (rogue)",
+      "amount_1": 450,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Trueflight Bow",
+      "category": "Weapons",
+      "type": "Longbow (rogue)",
+      "amount_1": 700,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Warden's Shell",
+      "category": "Weapons",
+      "type": "Heater (weapon for Davrin)",
+      "amount_1": 530,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Recruit's Simple Tunic",
+      "category": "Armors",
+      "type": "Light Armor",
+      "amount_1": 325,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Ensign's Helm",
+      "category": "Armors",
+      "type": "Medium Helm",
+      "amount_1": 325,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Blightmark",
+      "category": "Armors",
+      "type": "Medium Vitaar (Qunari)",
+      "amount_1": 325,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Champion's Brilliant Regalia",
+      "category": "Armors",
+      "type": "Heavy armor",
+      "amount_1": 525,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Crafter's Trappings",
+      "category": "Armors",
+      "type": "Heavy armor (armor for Davrin)",
+      "amount_1": 330,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Recruit's War Hat",
+      "category": "Armors",
+      "type": "Light Helm",
+      "amount_1": 275,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Vitaar of Vigilance",
+      "category": "Armors",
+      "type": "Medium Vitaar (Qunari)",
+      "amount_1": 275,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Reinforced Regiment Leathers",
+      "category": "Armors",
+      "type": "Medium armor (background-restricted)",
+      "amount_1": 425,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Garb of Kinship",
+      "category": "Armors",
+      "type": "Medium armor",
+      "amount_1": 525,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Frontline Plated Mail",
+      "category": "Armors",
+      "type": "Heavy armor",
+      "amount_1": 600,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Reinforced Regiment Leathers",
+      "category": "Armors",
+      "type": "Medium armor (background-restricted)",
+      "amount_1": 525,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Commander's Presence",
+      "category": "Armors",
+      "type": "Light armor (Unique armor)",
+      "amount_1": 4025,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "The Griffon's Tail",
+      "category": "Armors",
+      "type": "Heavy armor (armor for Davrin)",
+      "amount_1": 480,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Sharpened Hook Knife",
+      "category": "Accessories",
+      "type": "Trinket (for Davrin)",
+      "amount_1": 270,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Warden's Key",
+      "category": "Accessories",
+      "type": "Amulet",
+      "amount_1": 450,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Unburnable Band",
+      "category": "Accessories",
+      "type": "Ring",
+      "amount_1": 330,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Warden's Signet",
+      "category": "Accessories",
+      "type": "Ring",
+      "amount_1": 390,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Warden's Straps",
+      "category": "Accessories",
+      "type": "Grenade belt",
+      "amount_1": 490,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Creator's Chisel",
+      "category": "Accessories",
+      "type": "Trinket (for Davrin)",
+      "amount_1": 350,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Refresh",
+      "category": "Accessories",
+      "type": "Rune",
+      "amount_1": 800,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Pure Ore",
+      "category": "Materials",
+      "type": "Material",
+      "amount_1": 145,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Display on Ancient Griffons",
+      "category": "Valuables and Collectibles",
+      "type": "Gift (for Davrin)",
+      "amount_1": 90,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Warden Insignia",
+      "category": "Valuables and Collectibles",
+      "type": "Decor",
+      "amount_1": 110,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "heartwood"
+    },
+    {
+      "merchant_name": "Holden",
+      "name": ":Codex entry: In Peace, Vigilance",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 150,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Embrium Tincture",
+      "category": "Valuables and Collectibles",
+      "type": "Valuable",
+      "amount_1": 200,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Grey Warden Crest",
+      "category": "Valuables and Collectibles",
+      "type": "Decor",
+      "amount_1": 130,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "heartwood"
+    },
+    {
+      "merchant_name": "Holden",
+      "name": ":Codex entry: A Mysterious Andraste",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 400,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Grey Warden (Theme)",
+      "category": "Valuables and Collectibles",
+      "type": "Themes",
+      "amount_1": 700,
+      "currency_type_1": "gold",
+      "amount_2": 20,
+      "currency_type_2": "flawless crystal"
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "As Dawn Breaks",
+      "category": "Valuables and Collectibles",
+      "type": "Decor",
+      "amount_1": 200,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": ":Codex entry: Grey Warden Crest",
+      "category": "Valuables and Collectibles",
+      "type": "Memento",
+      "amount_1": 700,
+      "currency_type_1": "gold",
+      "amount_2": null,
+      "currency_type_2": null
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Commanding Mage's Outfit",
+      "category": "Appearance",
+      "type": "Appearance",
+      "amount_1": 200,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "imperial weave"
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Warden Fatigues",
+      "category": "Appearance",
+      "type": "Appearance",
+      "amount_1": 200,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "imperial weave"
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Guardian's Flatbow",
+      "category": "Appearance",
+      "type": "Appearance (rogue)",
+      "amount_1": 380,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "pure ore"
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Envy's Bite",
+      "category": "Appearance",
+      "type": "Appearance (mage)",
+      "amount_1": 470,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "pure ore"
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Nevarrite Maul",
+      "category": "Appearance",
+      "type": "Appearance (warrior)",
+      "amount_1": 380,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "pure ore"
+    },
+    {
+      "merchant_name": "Holden",
+      "name": "Tarnished Wing",
+      "category": "Appearance",
+      "type": "Appearance (warrior)",
+      "amount_1": 210,
+      "currency_type_1": "gold",
+      "amount_2": 10,
+      "currency_type_2": "imperial weave"
+    }
+  ]
+}

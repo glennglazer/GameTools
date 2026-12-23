@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Amylia",
+    "region": "Arlathan Forest",
+    "location": "Veil Jumper Camp",
+    "prerequisite": "Complete In Entropy's Grasp"
+  },
+  {
+    "name": "Fletcher (The Veilguard)",
+    "region": "Treviso",
+    "location": "Cantori Diamond",
+    "prerequisite": "Complete Sea of Blood"
+  },
+  {
+    "name": "Lorelei",
+    "region": "Dock Town",
+    "location": "Safehouse",
+    "prerequisite": "Complete The Smuggled Relic Case"
+  },
+  {
+    "name": "Vorgoth",
+    "region": "Necropolis Halls",
+    "location": "Hollow Belfry",
+    "prerequisite": "Complete Where the Dead Must Go"
+  },
+  {
+    "name": "Mateo",
+    "region": "The Hall of Valor",
+    "location": "Lower Concourse",
+    "prerequisite": "Complete The Dragon Slayer"
+  },
+  {
+    "name": "Holden",
+    "region": "Hossberg Wetlands",
+    "location": "Lavendel",
+    "prerequisite": "Complete The Siege of Weisshaupt"
+  },
+  {
+    "name": "Fine Armorer",
+    "region": "General shops",
+    "location": "Grande Markets",
+    "prerequisite": "Complete Sea of Blood"
+  },
+  {
+    "name": "Novelty Sword Dealer",
+    "region": "General shops",
+    "location": "Grande Markets",
+    "prerequisite": "Complete Sea of Blood"
+  },
+  {
+    "name": "Trella",
+    "region": "General shops",
+    "location": "Heart and Central",
+    "prerequisite": "Begin Statuary, Fine Art, and Antaam, Part 1"
+  },
+  {
+    "name": "Hermelin",
+    "region": "General shops",
+    "location": "Urthemiel Venue",
+    "prerequisite": "Complete Shadows of Minrathous"
+  },
+  {
+    "name": "Alis",
+    "region": "General shops",
+    "location": "Central Market",
+    "prerequisite": "Begin The Smuggled Relic Case"
+  },
+  {
+    "name": "Marina",
+    "region": "General shops",
+    "location": "Central Market",
+    "prerequisite": "Begin The Smuggled Relic Case"
+  },
+  {
+    "name": "Keller",
+    "region": "General shops",
+    "location": "The Garden",
+    "prerequisite": "Begin The Smuggled Relic Case"
+  },
+  {
+    "name": "The Tailor",
+    "region": "General shops",
+    "location": "Enchanter's Corridor",
+    "prerequisite": "Complete Shadows of Minrathous"
+  },
+  {
+    "name": "The Mixologist",
+    "region": "General shops",
+    "location": "Cobbled Swan",
+    "prerequisite": "Complete The Cobbled Swan Case"
+  },
+  {
+    "name": "Adal",
+    "region": "General shops",
+    "location": "Grey Hold",
+    "prerequisite": "Begin Shades of the Blight; replaced by Holden after The Siege of Weisshaupt"
+  },
+  {
+    "name": "Andreas",
+    "region": "General shops",
+    "location": "Lavendel",
+    "prerequisite": "Begin Shades of the Blight"
+  },
+  {
+    "name": "Clara (The Veilguard)",
+    "region": "General shops",
+    "location": "Lavendel",
+    "prerequisite": "Begin Shades of the Blight"
+  },
+  {
+    "name": "Hansel",
+    "region": "General shops",
+    "location": "Lavendel",
+    "prerequisite": "Begin Shades of the Blight"
+  },
+  {
+    "name": "Leo",
+    "region": "General shops",
+    "location": "Lavendel",
+    "prerequisite": "Begin Shades of the Blight"
+  },
+  {
+    "name": "Ilona",
+    "region": "General shops",
+    "location": "Lavendel",
+    "prerequisite": "Complete The Siege of Weisshaupt"
+  },
+  {
+    "name": "Elf spirit merchant",
+    "region": "General shops",
+    "location": "Converged City",
+    "prerequisite": "Complete Sea of Blood or The Smuggled Relic Case"
+  },
+  {
+    "name": "Wisp merchants",
+    "region": "General shops",
+    "location": "Converged City",
+    "prerequisite": "Complete An Unfamiliar Sense"
+  },
+  {
+    "name": "Black Emporium (The Veilguard)",
+    "region": "Specialty shops",
+    "location": "Dock Town",
+    "prerequisite": "Complete The Cobbled Swan Case or Bloodbath, whichever is given as a main quest"
+  },
+  {
+    "name": "One Last Breath#Isabela's shop",
+    "region": "Specialty shops",
+    "location": "Dock Town",
+    "prerequisite": "Complete The Last Gambit"
+  }
+]

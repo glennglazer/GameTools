@@ -1,0 +1,272 @@
+[
+  {
+    "name": "Absorb",
+    "active_ability": "You gain Resistant.",
+    "passive_ability": "+25% Resistant duration",
+    "location": "Dropped by a blighted warden during The Profane and the Lost"
+  },
+  {
+    "name": "Ascend",
+    "active_ability": "Your health drops to 1, and you cannot heal any higher for 10 seconds. You gain Enhanced Damage, Quickened, and Necrotic Weapons, and your Momentum is restored to its maximum.",
+    "passive_ability": "+10% damage",
+    "location": "Enemy drop during The Heart of the Titan"
+  },
+  {
+    "name": "Assail",
+    "active_ability": "Charged attacks deal 50% more damage and additional Stagger to enemies within 4 meters.",
+    "passive_ability": "+10% Charge attack damage",
+    "location": "Found in the Profane City Approach during The Profane and the Lost"
+  },
+  {
+    "name": "Besiege",
+    "active_ability": "Light and Heavy attacks are no longer penalized vs. Barrier for 20 seconds.",
+    "passive_ability": "+10% damage vs. Barrier",
+    "location": "Found in the Temple Courtyard in Dock Town"
+  },
+  {
+    "name": "Blast",
+    "active_ability": "Call down a fiery meteor that crushes and applies Burning to your target and nearby enemies.",
+    "passive_ability": "+10% Ability damage",
+    "location": "In a chest during A Cage for Gods"
+  },
+  {
+    "name": "Bombard",
+    "active_ability": "You enter Time Dilation for 10 seconds. You have infinite Arrows for the duration.",
+    "passive_ability": "+2 maximum Arrows",
+    "location": "Found in the Profane City Approach during The Profane and the Lost"
+  },
+  {
+    "name": "Consume",
+    "active_ability": "You use all of your current Mana to deal damage within 6 meters. The damage is proportional to the amount of Mana consumed.",
+    "passive_ability": "+50 maximum Mana",
+    "location": "Found in the Profane City Approach during The Profane and the Lost"
+  },
+  {
+    "name": "Crush",
+    "active_ability": "Light and Ranged attacks are no longer penalized vs. armor for 20 seconds.",
+    "passive_ability": "+10% damage vs. Armor",
+    "location": "Found in a chest in a saved Treviso during Bloodbath"
+  },
+  {
+    "name": "Crush",
+    "active_ability": "Light and Ranged attacks are no longer penalized vs. Armor for 20 seconds.",
+    "passive_ability": "+10% damage vs. Armor",
+    "location": "Found in a chest in a saved Treviso during Bloodbath"
+  },
+  {
+    "name": "Crystallize",
+    "active_ability": "All enemies within 10 meters are Frozen.",
+    "passive_ability": "10% Frozen duration",
+    "location": "Shadow Dragons Faction Shop: Rank 2"
+  },
+  {
+    "name": "Daze",
+    "active_ability": "Stagger all enemies within 6 meters.",
+    "passive_ability": "+10% Stagger",
+    "location": "Reward for defeating Construct during Blood of Arlathan"
+  },
+  {
+    "name": "Defy",
+    "active_ability": "You take no damage from your current target for 10 seconds.",
+    "passive_ability": "Take 10% less damage while at Low Health",
+    "location": "Found in the fade during House of the Dead"
+  },
+  {
+    "name": "Diminish",
+    "active_ability": "All enemies within 6 meters are Weakened.",
+    "passive_ability": "+10% Primer duration",
+    "location": "Mourn Watch Faction Shop: Rank 2"
+  },
+  {
+    "name": "Displace",
+    "active_ability": "All of your attacks have a very high change to disrupt enemies on hit for 10 seconds.",
+    "passive_ability": "+10% Stagger",
+    "location": "In a chest during A Cage for Gods"
+  },
+  {
+    "name": "Divert",
+    "active_ability": "Enemies disengage from you and attack your companions instead for 10 seconds. Does not affect some of the strongest boss enemies.",
+    "passive_ability": "+10% health",
+    "location": "Found in the Hossberg Wetlands during The Cauldron"
+  },
+  {
+    "name": "Dominate",
+    "active_ability": "All generated Momentum is converted to Ultimate for 10 seconds.",
+    "passive_ability": "+10% Ultimate generation",
+    "location": "In a chest in the Thread Market during or after The Cobbled Swan Case"
+  },
+  {
+    "name": "Electrify",
+    "active_ability": "All of your weapon attacks deal Electric damage for 20 seconds.",
+    "passive_ability": "10% Electricity damage",
+    "location": "Veil Jumpers Faction Shop: Rank 3"
+  },
+  {
+    "name": "Escalate",
+    "active_ability": "Your next Ability is greatly enhanced, dealing much higher damage or increasing its efficacy.",
+    "passive_ability": "+10% Ability damage",
+    "location": "In a chest in the Fallen Chantry during Bloodbath"
+  },
+  {
+    "name": "Flow",
+    "active_ability": "Gain maximum Adrenaline",
+    "passive_ability": "Adrenaline requires 2 fewer hits to acquire",
+    "location": "Found in a chest during Through the Shadows"
+  },
+  {
+    "name": "Fortify",
+    "active_ability": "You gain Invulnerable.",
+    "passive_ability": "+25% Invulnerable duration",
+    "location": "Chest in Dock Town's Catacombs"
+  },
+  {
+    "name": "Glaciate",
+    "active_ability": "All of your weapon attacks deal Cold damage for 20 seconds.",
+    "passive_ability": "+10% Cold damage",
+    "location": "Dropped by the Fabricator during Sea of Blood"
+  },
+  {
+    "name": "Hemorrhage",
+    "active_ability": "All of your weapon attacks apply Bleeding for 10 seconds.",
+    "passive_ability": "+10% Bleeding duration",
+    "location": "Found in the Hossberg Wetlands during and after The Cauldron"
+  },
+  {
+    "name": "Hunger",
+    "active_ability": "Your weapon attacks leech 25% of their damage for 10 seconds.",
+    "passive_ability": "+10% leech effectiveness",
+    "location": "The Black Emporium"
+  },
+  {
+    "name": "Innervate",
+    "active_ability": "All healing is converted to Momentum for 10 seconds.",
+    "passive_ability": "+10% incoming healing",
+    "location": "Found in Hezenkoss's Workshop during The Sacrifice of Souls."
+  },
+  {
+    "name": "Mend",
+    "active_ability": "Lose all [Momentum, Rage, Mana] and heal for an equivalent amount.",
+    "passive_ability": "+10% incoming healing",
+    "location": "Dropped by an enemy in the Great Hall during Through the Shadows"
+  },
+  {
+    "name": "Overflow",
+    "active_ability": "Your current Potion's additional effects are applied.",
+    "passive_ability": "+1 maximum Potions",
+    "location": "Enemy drop during Where the Dead Must Go"
+  },
+  {
+    "name": "Pierce",
+    "active_ability": "Your damage gains +100% Penetration for 10 seconds.",
+    "passive_ability": "+10% Penetration",
+    "location": "Lords of Fortune Faction Shop: Rank 1"
+  },
+  {
+    "name": "Rampart",
+    "active_ability": "Protect yourself from enemies foolish enough to attack.Enemies who hit you with a melee attack take damage and very high Stagger.",
+    "passive_ability": "+10% Defense",
+    "location": "In a chest during A Cage for Gods"
+  },
+  {
+    "name": "Ravage",
+    "active_ability": "Deal 50% more damage vs. health for 20 seconds.",
+    "passive_ability": "+10% damage vs. health",
+    "location": "In a chest during A Slow Poison"
+  },
+  {
+    "name": "Redouble",
+    "active_ability": "Instantly gain 100% of your Momentum.",
+    "passive_ability": "+10% Ability damage",
+    "location": "Chest on Cave Floor during Lair of the Dragon King quest"
+  },
+  {
+    "name": "Refresh",
+    "active_ability": "The durations of all applied Advantages are reset.",
+    "passive_ability": "+10% Advantage duration",
+    "location": "Grey Wardens Faction Shop"
+  },
+  {
+    "name": "Regroup",
+    "active_ability": "All of your companions' Ability cooldowns are refreshed.",
+    "passive_ability": "+10% companion Ability damage",
+    "location": "The Black Emporium"
+  },
+  {
+    "name": "Repulse",
+    "active_ability": "All enemies within 6 meters are Knocked Down.",
+    "passive_ability": "+10% all Resistances while at High Health",
+    "location": "Dropped from a shade in Isana Negat during the quest The Heart of the Titan"
+  },
+  {
+    "name": "Scorch",
+    "active_ability": "All of your weapon attacks deal Fire damage for 20 seconds.",
+    "passive_ability": "+10% Fire damage",
+    "location": "Enemy drop during The Dragon Slayer"
+  },
+  {
+    "name": "Scourge",
+    "active_ability": "All of your weapon attacks deal Necrotic damage for 20 seconds.",
+    "passive_ability": "+10% Necrotic damage",
+    "location": "Antivan Crows Faction Shop: Rank 2"
+  },
+  {
+    "name": "Shatter",
+    "active_ability": "Ranged attacks break through enemies' guard for 10 seconds.",
+    "passive_ability": "+10% Ranged attack damage",
+    "location": "Chest in Necropolis Halls' Lost Watcher's Wing"
+  },
+  {
+    "name": "Storm",
+    "active_ability": "Throw down a flask of bottled lightning that explodes, unleashing a storm of pain on nearby enemies. Deals damage in a large area upon impact, while creating an aura that deals Electric damage and applies Shocked to nearby enemies.",
+    "passive_ability": "+10% Weakpoint damage",
+    "location": "In a chest during A Cage for Gods"
+  },
+  {
+    "name": "Surge",
+    "active_ability": "Mana regeneration is tripled for 10 seconds.",
+    "passive_ability": "+10% Mana regeneration",
+    "location": "Found in a chest during Through the Shadows"
+  },
+  {
+    "name": "The Greater Salvation of Felassan",
+    "active_ability": "Gain Quickened, Enhanced Damage, Resistant, Deflect, Flaming/Necrotic/Shocking Weapons, and Immovable.",
+    "passive_ability": "+50% Detonation damage",
+    "location": "Given by Morrigan in the Safe House at the end of One Last Breath"
+  },
+  {
+    "name": "The Lesser Salvation of Felassan",
+    "active_ability": "Gain Quickened, Enhanced Damage, Resistant, and Immovable.",
+    "passive_ability": "+25% Detonation damage",
+    "location": "Scripted to be given by Morrigan in the Safe House at the end of One Last Breath, but not obtainable without mods"
+  },
+  {
+    "name": "The Ultimate Salvation of Felassan",
+    "active_ability": "Gain Quickened, Enhanced Damage, Resistant, Deflect, Flaming/Necrotic/Shocking Weapons, Immovable, and Invulnerable.",
+    "passive_ability": "+75% Detonation damage",
+    "location": "Given by Morrigan in the Safe House at the end of One Last Breath"
+  },
+  {
+    "name": "Toss",
+    "active_ability": "Shield Toss cooldown is nearly instant for the next 10 seconds.",
+    "passive_ability": "+1 additional Shield Toss bounces",
+    "location": "Found in a chest during Through the Shadows"
+  },
+  {
+    "name": "Upend",
+    "active_ability": "All of your defensive Resistances become offensive damage bonuses for the same type for 10 seconds.",
+    "passive_ability": "+5% all Resistances",
+    "location": "Acquired after completing On Blighted Wings or On Deadly Wings"
+  },
+  {
+    "name": "Vivify",
+    "active_ability": "Your Ability cooldowns are refreshed, and your next ability is free",
+    "passive_ability": "+10% Mana/Momentum/Rage Generation",
+    "location": "Found during The Siege of Weisshaupt in a chest in the Front Gate Wall area"
+  },
+  {
+    "name": "Withstand",
+    "active_ability": "You gain Immovable.",
+    "passive_ability": "+25% Immovable duration",
+    "location": "Found in the Deep Roads during The Waiting Stone"
+  }
+]

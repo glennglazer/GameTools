@@ -1,0 +1,42 @@
+[
+  {
+    "rank": "Rank 1",
+    "caretaker_power_needed": 0
+  },
+  {
+    "rank": "Rank 2",
+    "caretaker_power_needed": 250
+  },
+  {
+    "rank": "Rank 3",
+    "caretaker_power_needed": 750
+  },
+  {
+    "rank": "Rank 4",
+    "caretaker_power_needed": 1250
+  },
+  {
+    "rank": "Rank 5",
+    "caretaker_power_needed": 2000
+  },
+  {
+    "rank": "Rank 6",
+    "caretaker_power_needed": 2750
+  },
+  {
+    "rank": "Rank 7",
+    "caretaker_power_needed": 4000
+  },
+  {
+    "rank": "Rank 8",
+    "caretaker_power_needed": 6000
+  },
+  {
+    "rank": "Rank 9",
+    "caretaker_power_needed": 9000
+  },
+  {
+    "rank": "Rank 10",
+    "caretaker_power_needed": 12000
+  }
+]

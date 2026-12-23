@@ -1,0 +1,1908 @@
+[
+  {
+    "name": "Calibration Crystal",
+    "type": "Trinket",
+    "owner": "Bellara",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+1 Revival Charges",
+      "Effect 2": "Reviving reduces Ballara's cooldowns by 50%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Veil Jumpers Faction Shop: Rank 3",
+      "Small chest in Arlathan Forest's Riverside Ruins"
+    ]
+  },
+  {
+    "name": "Focusing Contraption",
+    "type": "Keepsake",
+    "owner": "Bellara",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "24% Increased Healing",
+      "Effect 2": "Bellara's Ability cooldowns are reduced by 10%",
+      "Effect 3": "Your other companion's cooldowns are reduced by 10 seconds whenever Bellara's Abilities defeat an enemy",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "Humming Curiosity",
+    "type": "Trinket",
+    "owner": "Bellara",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "The first instance of damage from Shocked deals +200% Electric damage",
+      "Effect 2": "+25% Shocked duration",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Arlathan Forest's Ancient Aqueduct",
+      "Chest during Echoes of the Past"
+    ]
+  },
+  {
+    "name": "Jumper's Compass",
+    "type": "Keepsake",
+    "owner": "Bellara",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "36% Increased Healing",
+      "Effect 2": "Your Critical Ability hits apply Shocked",
+      "Effect 3": "Apply Shocked to all nearby enemies when your Critical Ability hits defeat an enemy",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "Sunspoked Spectrometer",
+    "type": "Keepsake",
+    "owner": "Bellara",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "42% Increased Healing",
+      "Effect 2": "+25% Critical damage per stack of Shocked on an enemy",
+      "Effect 3": "+2 Shocked stacks",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "Veil Quartz Sample",
+    "type": "Trinket",
+    "owner": "Bellara",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "When Bellara applies Shocked, apply Chilled instead",
+      "Effect 2": "Also apply Shocked if the target is at maximum Chilled stacks",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Veil Jumpers Faction Shop: Rank 4",
+      "Enemy drop during The Demon's Bargain"
+    ]
+  },
+  {
+    "name": "Creator's Chisel",
+    "type": "Trinket",
+    "owner": "Davrin",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+1 Revival Charges",
+      "Effect 2": "Reviving reduces Davrin's cooldowns by 50%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Grey Wardens faction shop",
+      "Chest in Hossberg Wetlands' Lost Village"
+    ]
+  },
+  {
+    "name": "Sharpened Hook Knife",
+    "type": "Trinket",
+    "owner": "Davrin",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+25% damage vs. Taunted enemies",
+      "Effect 2": "+25% Taunt duration",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Arlathan Forest's Tainted Woods",
+      "Adal (before The Siege of Weisshaupt) otherwise Grey Wardens Faction Shop"
+    ]
+  },
+  {
+    "name": "Worn Whittler",
+    "type": "Trinket",
+    "owner": "Davrin",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Davrin's Weapon damage is converted to Fire damage",
+      "Effect 2": "Davrin deals +25% damage vs. Burning enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest during A Warden's Best Friend",
+      "Chest in Rivain Coast's Lava Caves"
+    ]
+  },
+  {
+    "name": "Chittering Signet",
+    "type": "Trinket",
+    "owner": "Emmrich",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Applying Weakened also applies Vulnerability to Necrotic damage",
+      "Effect 2": "The Necrotic Resistance reduction is doubled vs. Demons and Undead",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Necropolis Halls' Spectral Court",
+      "Mourn Watch Faction Shop: Rank 2"
+    ]
+  },
+  {
+    "name": "Crested Focus",
+    "type": "Keepsake",
+    "owner": "Emmrich",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "35% Increased Healing",
+      "Effect 2": "Your Critical Ability hits leech a portion of damage",
+      "Effect 3": "Heal an additional 10% of your maximum health when your Critical Ability hits defeat an enemy",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "Crowned Focus",
+    "type": "Keepsake",
+    "owner": "Emmrich",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "30% Increased Healing",
+      "Effect 2": "Your Critical Ability hits apply Necrosis",
+      "Effect 3": "Apply Necrosis to all nearby enemies when your Critical Ability hits defeat an enemy",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "Flawless Veil Quartz",
+    "type": "Trinket",
+    "owner": "Emmrich",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Gain Enhanced Damage when you reach Low Health (30-second cooldown)",
+      "Effect 2": "You heal for 250 when Enhanced Damage ends",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Mourn Watch Faction Shop: Rank 3"
+    ]
+  },
+  {
+    "name": "Metal-Plated Focus",
+    "type": "Keepsake",
+    "owner": "Emmrich",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "22% Increased Healing",
+      "Effect 2": "Emmrich's Ability cooldowns are reduced by 10%",
+      "Effect 3": "Your other companion's cooldowns are reduced by 10 seconds whenever Emmrich's Abilities defeat an enemy",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "Mournful Band",
+    "type": "Trinket",
+    "owner": "Emmrich",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+1 Revival Charges",
+      "Effect 2": "Reviving reduces Emmrich's cooldowns by 50%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest during The Waiting Stone",
+      "Chest during House of the Dead"
+    ]
+  },
+  {
+    "name": "Bianca's Bolt",
+    "type": "Trinket",
+    "owner": "Lace",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+1 Revival Charges",
+      "Effect 2": "Reviving reduces Harding's cooldowns by 50%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in the Crossroads' Converged City",
+      "The Mixologist in Dock Town"
+    ]
+  },
+  {
+    "name": "Dwarven Key",
+    "type": "Trinket",
+    "owner": "Lace",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Every time you use a potion, you have a 10% chance to gain it back",
+      "Effect 2": "+1 maximum Potions",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest during The Labs Below",
+      "Chest in Rivain Coast's Clifftops"
+    ]
+  },
+  {
+    "name": "Letters of Inquiry",
+    "type": "Keepsake",
+    "owner": "Lace",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "42% Increased Healing",
+      "Effect 2": "Harding's Abilities also apply Bleeding",
+      "Effect 3": "Harding deals +50% damage vs. Bleeding enemies",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "Orlesian Sovereign",
+    "type": "Trinket",
+    "owner": "Lace",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Gain Precision the first time Harding uses an Ability during each encounter",
+      "Effect 2": "Precision now also grants +25% Penetration for its Critical hit",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in The Crossroads Mountainside Eluvians",
+      "The Black Emporium"
+    ]
+  },
+  {
+    "name": "Secrets and Memories",
+    "type": "Keepsake",
+    "owner": "Lace",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "18% Increased Healing",
+      "Effect 2": "+20% Critical damage",
+      "Effect 3": "Critical hits vs. Bleeding enemies add 1 stack of Bleeding",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "Wax-Sealed Papers",
+    "type": "Keepsake",
+    "owner": "Lace",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "31% Increased Healing",
+      "Effect 2": "Harding's Weapon attacks are Critical while you have Precision",
+      "Effect 3": "Your Precision duration is increased by +50%",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "Antivan Blade Kit",
+    "type": "Trinket",
+    "owner": "Lucanis",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Each Affliction on an enemy also reduces their Defense by 10%",
+      "Effect 2": "Each Affliction reduces their Resistances by the same amount",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Antivan Crows Faction Shop: Rank 4",
+      "Chest during A Murder of Crows"
+    ]
+  },
+  {
+    "name": "Fine Oil and Whetstone",
+    "type": "Trinket",
+    "owner": "Lucanis",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Lucanis deals an additional 200 Physical damage each time he applies a stack of Bleeding",
+      "Effect 2": "+25% Bleeding duration",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Lava Caves during The Treasure of Sharksmouth Mountain quest"
+    ]
+  },
+  {
+    "name": "Simple Oil and Stone",
+    "type": "Trinket",
+    "owner": "Lucanis",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+1 Revival Charges",
+      "Effect 2": "Reviving reduces Lucanis's cooldowns by 50%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Antivan Crows Faction Shop: Rank 2",
+      "Chest in Treviso's Drowned District"
+    ]
+  },
+  {
+    "name": "Exhaustive Notes",
+    "type": "Trinket",
+    "owner": "Neve",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+50% Frozen duration",
+      "Effect 2": "Enemies have -25% to all their Resistances while Frozen",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Quest reward for completing The Smuggled Relic Case",
+      "Quest reward for completing A Study of Dock Town"
+    ]
+  },
+  {
+    "name": "Leatherbound Notebook",
+    "type": "Trinket",
+    "owner": "Neve",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "When Neve applies Chilled, apply Shocked instead",
+      "Effect 2": "Also applied Chilled if the target is at maximum Shocked stacks",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Shadow Dragons Faction Shop: Rank 4",
+      "Found in a chest near the beach during the quest A Clear Mind"
+    ]
+  },
+  {
+    "name": "New Casebook",
+    "type": "Trinket",
+    "owner": "Neve",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+1 Revival Charges",
+      "Effect 2": "Reviving reduces Neve's cooldowns by 50%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Dock Town's Dockside Jail",
+      "Chest in Rivain Coast's Tide Flats"
+    ]
+  },
+  {
+    "name": "Old News Clipping",
+    "type": "Keepsake",
+    "owner": "Neve",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+15% Critical damage",
+      "Effect 2": "Neve's Ability cooldowns are reduced by 10%",
+      "Effect 3": "Your other companion's cooldowns are reduced by 10 seconds whenever Neve's Abilities defeat an enemy",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "Ornate Lockpicks",
+    "type": "Keepsake",
+    "owner": "Neve",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "28% Increased Healing",
+      "Effect 2": "Your Critical Ability hits apply Chilled",
+      "Effect 3": "When you kill an enemy with a Critical Ability, apply Chilled to all nearby enemies",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "Wicked Calling Card",
+    "type": "Keepsake",
+    "owner": "Neve",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "32% Increased Healing",
+      "Effect 2": "The entire party's Chilled applications instead deal 300 Cold damage",
+      "Effect 3": "This Cold damage is increased by 300% against Frozen enemies",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "A Pale Reflection",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+20% damage vs. enemies with Low Health",
+      "Effect 2": "Standard enemies are now always considered to have Low Health (does not affect boss enemies)",
+      "Effect 3": "Defeating an enemy grants 5% Ultimate",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in the Crossroads' Nest of the Ancients"
+    ]
+  },
+  {
+    "name": "All-Mother's Copse",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "<b>Warrior:</b> +20% Smash Ability damage \n <b>Rogue:</b> +20% Tool Ability damage \n <b>Mage:</b> +20% Blast Ability damage",
+      "Effect 2": "<b>Warrior:</b> +25% Armor damage from Smash Abilities \n <b>Rogue:</b> +25% Tool Ability damage vs. enemies with Low Health \n <b>Mage:</b> +25% Blast Ability damage vs. Barrier",
+      "Effect 3": "<b>Warrior:</b> Gain 25 Rage when using a Smash Ability vs. an enemy with Armor or Barrier \n <b>Rogue:</b> Gain 25 Momentum on a Critical hit with a Tool Ability \n <b>Mage:</b> Gain 25 Mana when a Blast Ability deals Critical Damage",
+      "Effect 4": "<b>Warrior:</b> Smash Abilities gain added damage from Flaming Weapons \n <b>Rogue:</b> Tool Abilities gain added damage from Necrotic Weapons \n <b>Mage:</b> Blast Abilities gain added damage from Shocking Weapons"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Defeat champion in Arlathan Forest",
+      "Defeat champion in Dock Town",
+      "Defeat champion in Treviso",
+      "Defeat champion in Hossberg Wetlands"
+    ]
+  },
+  {
+    "name": "Amaranthine Loop",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+25% Stagger",
+      "Effect 2": "+25% Staggered duration",
+      "Effect 3": "+25% Takedown damage",
+      "Effect 4": "Takedowns are now considered lethal at +10% higher health remaining"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Crystal Merchant in Treviso",
+      "Wisp merchant for the Antivan Crows",
+      "Chest in Treviso's Streets of Coin Financials district",
+      "Chest in Treviso's Drowned District",
+      "Chest in Treviso's Grande Market"
+    ]
+  },
+  {
+    "name": "Andraste's Will",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+50% Burning duration",
+      "Effect 2": "+1 maximum Burning stacks",
+      "Effect 3": "All Afflictions that you apply are applied as Burning instead",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "Band of Smoke",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+15% Cold damage",
+      "Effect 2": "+25% Cold Resistance",
+      "Effect 3": "+20% Cold Ability damage to health",
+      "Effect 4": "50% of all your other damage type bonuses contribute to your Cold damage bonus"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Nilo in Dock Town",
+      "Small chest during Shadows of Minrathous",
+      "Chest during The Soul of a City",
+      "The Black Emporium"
+    ]
+  },
+  {
+    "name": "Biting Thumb",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+10% Weapon Damage",
+      "Effect 2": "+10% Final, Agile, and Charged attack damage",
+      "Effect 3": "+25% Armor and Barrier damage with weapons",
+      "Effect 4": "+15% weapon Critical and Weakpoint damage"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Dock Town's Razikale Walk area",
+      "Shadow Dragons Faction Shop: Rank 2",
+      "Wisp merchant for the Shadow Dragons",
+      "Small chest in Razikale Walk, in a small locked room",
+      "Reward for completing Cornered in the Catacombs",
+      "Chest during The Soul of a City"
+    ]
+  },
+  {
+    "name": "Bleeding Corvus",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+15% Physical damage",
+      "Effect 2": "+15% Physical Resistance",
+      "Effect 3": "+20% Physical Ability damage vs. Armor",
+      "Effect 4": "Reflect 20% of any damage taken back to your target while Resistant is active"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Antivan Crows Faction Shop: Rank 4 (or wisp merchant)",
+      "Elf spirit merchant in the Crossroads",
+      "Chest during Bloodbath",
+      "Chest during A Murder of Crows (if Treviso was saved)"
+    ]
+  },
+  {
+    "name": "Bleeding Shard",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+20% Bleeding damage",
+      "Effect 2": "+20% damage vs. Bleeding enemies",
+      "Effect 3": "+25% Bleeding duration",
+      "Effect 4": "+1 maximum Bleeding stacks"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Shadow Dragons Faction Shop: Rank 3",
+      "Enemy drop during Shadows of Minrathous",
+      "Small chest in Dock Town's Andraste's Watch area",
+      "Reward for completing The Snake Nest Deal",
+      "Chest during The Eternal Hymn"
+    ]
+  },
+  {
+    "name": "Brass Bandage",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+100 health",
+      "Effect 2": "+15% health",
+      "Effect 3": "+20% damage while at Low Health",
+      "Effect 4": "Deal up to 50% bonus damage based on your missing health"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Drusilia in Dock Town",
+      "Lords of Fortune Faction Shop: Rank 4",
+      "Chest in Arlathan Forest's Tattered Bridge area",
+      "Chest during A Murder of Crows"
+    ]
+  },
+  {
+    "name": "Brass Root",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+20% Shocked damage",
+      "Effect 2": "+20% damage vs. Shocked enemies",
+      "Effect 3": "+25% Shocked duration",
+      "Effect 4": "+1 maximum Shocked stacks"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Veil Jumpers Faction Shop: Rank 4",
+      "Wisp merchant in the Crossroads",
+      "Chest in The Crossroads' Heights of Athim",
+      "Chest in Arlathan Forest's Hidden Grove"
+    ]
+  },
+  {
+    "name": "Call of the Hall",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+50% Takedown damage",
+      "Effect 2": "+50% Stagger",
+      "Effect 3": "Gain a random Advantage on Takedown",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "Crookytail's Crest",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Unique",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "While Flaming Weapons is active, Charged attacks deal Fire damage in an area around the target but remove Flaming Weapons",
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Rivain Coast's Warden Castle/part of The Warden Vault"
+    ]
+  },
+  {
+    "name": "Crow's Bandolier",
+    "type": "Belt",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Applies Bleeding to nearby enemies on Potion use\n+36% radius of Potion effect (at +10 legendary)",
+      "Effect 2": "+10% Physical damage",
+      "Effect 3": "Deals 150 Physical damage in an area on Potion use",
+      "Effect 4": "Applies an additional Bleeding stack on use"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Antivan Crows Faction Shop: Rank 3",
+      "Apothecary in Treviso (or Crispin in Dock Town)",
+      "Chest in The Hall of Valor's Hall Entryway",
+      "Chest in Hossberg Wetlands' Swamp Road",
+      "Ilona in Hossberg Wetlands"
+    ]
+  },
+  {
+    "name": "Crow's Perch Medallion",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+20% Strike Ability damage",
+      "Effect 2": "+25% health damage from Strike Abilities",
+      "Effect 3": "Gain 25 Momentum on Critical hits with Strike Abilities",
+      "Effect 4": "Gain Immovable when you Stagger an enemy with a Strike Ability"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Antivan Crows Faction Shop: Rank 2",
+      "Chest in Treviso's Streets of Coin Financials district",
+      "Solve the puzzle in Dellamorte Estates courtyard in Treviso",
+      "Chest in Treviso's Grande Market",
+      "The Black Emporium"
+    ]
+  },
+  {
+    "name": "Deathworn Wraps",
+    "type": "Belt",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Applies Siphoned to nearby enemies on Potion use\n+31% radius of Potion effect (at +10 legendarh)",
+      "Effect 2": "+30% Siphoned duration",
+      "Effect 3": "+30% leech during Siphoned",
+      "Effect 4": "Heal 100 on kills with the Siphoned effect"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Apothecary in Treviso",
+      "Mourn Watch Faction Shop: Rank 3",
+      "Chest in Necropolis Halls' Cascades",
+      "Ilona in the Hossberg Wetlands"
+    ]
+  },
+  {
+    "name": "Dragon's Brace",
+    "type": "Belt",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Grants Rejuvenation on Potion use\n+36% duration of Potion effect (at +10 legendary)",
+      "Effect 2": "+25 Defense",
+      "Effect 3": "+50% healing",
+      "Effect 4": "When Rejuvenation ends, gain 250 health"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Shadow Dragons Faction Shop: Rank 3",
+      "Chest in Dock Town's Catacombs",
+      "Ilona in the Hossberg Wetlands",
+      "Chest in Rivain Coast's Cave Floor",
+      "Chest during The Returned Cultist Case"
+    ]
+  },
+  {
+    "name": "Essence Vortex",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Abilities now cost +50 Momentum to activate",
+      "Effect 2": "+30% Ability damage",
+      "Effect 3": "Using an Ability now heals you for 1 health per Momentum spent",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "Exacting Shard",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+25% Necrotic Weapons duration",
+      "Effect 2": "+15% Necrotic Weapons damage",
+      "Effect 3": "+25% Necrotic Ability damage while Necrotic Weapons is active",
+      "Effect 4": "Defeating an enemy while Necrotic Weapons is active applies Necrosis with your next melee attack"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Veil Jumpers faction shop: rank 3",
+      "Chest in Arlathan Forest's Riverside Ruins",
+      "Chest during Blood of Arlathan",
+      "Chest during Through the Shadows"
+    ]
+  },
+  {
+    "name": "Focus of the Veil",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+15% Electric damage",
+      "Effect 2": "+25% Electric Resistance",
+      "Effect 3": "+20% Electric Ability damage vs. Barrier",
+      "Effect 4": "50% of all your other damage type bonuses contribute to your Electric damage bonus"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Crossroads' Elvhenan's Haven",
+      "Chest during Blood of Arlathan",
+      "Chest during The Forest of Spirits",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Glacial Loop",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+20% Chilled damage",
+      "Effect 2": "+20% damage vs. Chilled enemies",
+      "Effect 3": "+25% Chilled duration",
+      "Effect 4": "+1 maximum Chilled stacks"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Shadow Dragons Faction Shop: Rank 4",
+      "Chest in The Crossroads' Heights of Athim",
+      "Chest during The Sacrifice of Souls",
+      "The Black Emporium"
+    ]
+  },
+  {
+    "name": "Glacial Talus",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+6 Mana on kill",
+      "Effect 2": "+15% Mana generation",
+      "Effect 3": "+50 maximum Mana",
+      "Effect 4": "Damage increases with your current Mana"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Rivain Coast's Winding Shoreline",
+      "Lords of Fortune Faction Shop: Rank 2",
+      "Chest in Hossberg Wetlands' Swamp Road",
+      "Chest during The Sacrifice of Souls"
+    ]
+  },
+  {
+    "name": "Glorious Ultimatum",
+    "type": "Belt",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+25% Ultimate charge rate",
+      "Effect 2": "Using a Potion no longer grants health",
+      "Effect 3": "Using a Potion now grants 35% Ultimate",
+      "Effect 4": "Whenever you activate your Ultimate, heal to full"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Rivain Coast's Winding Shoreline (Dead Men Tell Some Tales)"
+    ]
+  },
+  {
+    "name": "Golden Halla Sash",
+    "type": "Belt",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Grants Invulnerable on Potion use",
+      "Effect 2": "+100 health",
+      "Effect 3": "Grants Deflect on Potion use",
+      "Effect 4": "+50% Invulnerable duration"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Treviso's Crow's Road Rooftops",
+      "Lords of Fortune Faction Shop: Rank 1",
+      "Ilona in the Hossberg Wetlands",
+      "The Black Emporium"
+    ]
+  },
+  {
+    "name": "Graven Opal",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+20% Ranged attack damage",
+      "Effect 2": "+15% Weakpoint damage",
+      "Effect 3": "+25% Ranged attack damage vs. Barrier",
+      "Effect 4": "On Weakpoint hit, gain 10 [Momentum, Mana, Rage]"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest during Sea of Blood",
+      "Antivan Crows Faction Shop: Rank 3 (or Wisp merchant for the Antivan Crows)",
+      "Chest in Treviso's Heart and Central",
+      "Chest during Through the Shadows"
+    ]
+  },
+  {
+    "name": "Grey Emblem",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+25% Precision duration",
+      "Effect 2": "+10% Precision effectiveness",
+      "Effect 3": "Gain Precision on enemy defeat",
+      "Effect 4": "Precision can now be triggered by Ability damage"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Treviso's Streets of Coin Financials",
+      "Chest during The Siege of Weisshaupt",
+      "Chest in the Hossberg Wetlands' Castle Grounds"
+    ]
+  },
+  {
+    "name": "Halla's Grace",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+20% Quickened duration",
+      "Effect 2": "+10% Quickened effectiveness",
+      "Effect 3": "Gain Quickened after every fifth Ability used",
+      "Effect 4": "Ability costs are reduced while Quickened is active"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest during Sea of Blood",
+      "Veil Jumpers Faction Shop: Rank 3",
+      "The Black Emporium",
+      "Chest during Blood of Arlathan"
+    ]
+  },
+  {
+    "name": "Hardbitten Belt",
+    "type": "Belt",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Applies high Stagger in an area on Potion use.\n+46% radius of Potion effect  (at +10 legendary)",
+      "Effect 2": "+25% Takedown damage",
+      "Effect 3": "Also highly likely to disrupt nearby enemies",
+      "Effect 4": "+50% Staggered duration"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Rivain Coast's Warden Castle",
+      "Lords of Fortune Faction Shop: Rank 2",
+      "Chest in Treviso's Crow's Road Rooftops",
+      "Enemy drop during The Profane and the Lost"
+    ]
+  },
+  {
+    "name": "Heart of Andraste",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+20% Enhanced Damage duration",
+      "Effect 2": "+10% Enhanced Damage effectiveness",
+      "Effect 3": "Gain Enhanced Damage on Takedown",
+      "Effect 4": "Enhanced Damage also increases your companion's damage"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in the Crossroads' Converged City",
+      "Chest in the Crossroads' Elvhenan's Haven",
+      "Chest in Rivain Coast",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Helping Hand",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "You always have maximum Arrows",
+      "Effect 2": "Your Ranged attacks can no longer deal Weakpoint damange",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Mourn Watch Faction Shop: Rank 4"
+    ]
+  },
+  {
+    "name": "Igneous Fist",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+25% Flaming Weapons duration",
+      "Effect 2": "+15% Flaming Weapons damage",
+      "Effect 3": "+25% Fire Ability damage while Flaming Weapons is active",
+      "Effect 4": "Defeating an enemy while Flaming Weapons is active applies Burning with your next melee attack"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Veil Jumpers faction shop: rank 3",
+      "Chest in Arlathan Forest's Riverside Ruins",
+      "Chest during Blood of Arlathan",
+      "Chest during Through the Shadows"
+    ]
+  },
+  {
+    "name": "Jenny's Belt",
+    "type": "Belt",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Using a Potion applies Bees! to nearby enemies",
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Solve the puzzle in Dellamorte Estates courtyard in Treviso"
+    ]
+  },
+  {
+    "name": "Jumper's Binding",
+    "type": "Belt",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Applies Shocked to nearby enemies on Potion use\n+36% radius of Potion effect (at +10 legendary)",
+      "Effect 2": "+15% Electric damage",
+      "Effect 3": "Deals 150 Electric damage in an area on Potion use",
+      "Effect 4": "Applies an additional Shocked stack on use"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Veil Jumpers Faction Shop: Rank 2",
+      "Chest in Hossberg Wetlands' Gaspin Manor",
+      "Ilona in the Hossberg Wetlands",
+      "Chest during The Heart of the Titan"
+    ]
+  },
+  {
+    "name": "Light of Starkhaven",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "When at maximum Mana, gain a +25% Weapon damage",
+      "Effect 2": "When at 50 Mana or lower, gain +25% Weapon damage",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in the Hossberg Wetlands' Solitude's Edge"
+    ]
+  },
+  {
+    "name": "Magister's Bargain",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+20% Duration Ability damage",
+      "Effect 2": "+25% Stagger from Duration Abilities",
+      "Effect 3": "Gain 25 Momentum on kills with Duration Abilities",
+      "Effect 4": "Gain health and Ultimate when using a Duration Ability while at least 2 Advantages are active"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Arlathan Forest's Ancient Aqueduct area",
+      "Shadow Dragons Faction Shop: Rank 1",
+      "Wisp merchant for the Shadow Dragons",
+      "Chest in Dock Town's Anvallenim tunnels",
+      "Reward for completing A Hidden Hoard",
+      "Chest during The Soul of a City"
+    ]
+  },
+  {
+    "name": "Maw of the Black City",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Your Ability damage is always a Critical hit",
+      "Effect 2": "Using an Ability consumes 20% of your maximum health as Physical damage",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in The Crossroads' Heights of Athim"
+    ]
+  },
+  {
+    "name": "Miner's Talisman",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+20% Area Ability damage",
+      "Effect 2": "+25% Armor damage from Area Abilities",
+      "Effect 3": "Gain 25 Momentum when an Area Ability hits 2 or more enemies",
+      "Effect 4": "Apply high Stagger when breaking an enemy's Armor or Barrier with an Area Ability"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Crystal Merchant in Treviso",
+      "Wisp merchant for the Antivan Crows",
+      "Chest in Arlathan Forest's Tainted Woods",
+      "Black Emporium",
+      "Chest during The Heart of the Titan"
+    ]
+  },
+  {
+    "name": "Necrotic Jade",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+20% Necrosis damage",
+      "Effect 2": "+20% damage vs. enemies suffering from Necrosis",
+      "Effect 3": "+25% Necrosis duration",
+      "Effect 4": "+1 maximum Necrosis stacks"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Necropolis Halls' Cascades",
+      "Mourn Watch Faction Shop: Rank 4",
+      "Chest in Necropolis Halls' Memorial Gardens"
+    ]
+  },
+  {
+    "name": "Paragon's Knuckle",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+30 Defense",
+      "Effect 2": "+10% Defense",
+      "Effect 3": "+20% Resistances while at Low Health",
+      "Effect 4": "You can take up to only 25% of your maximum health as damage from a single hit"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Treviso's Heart and Central area",
+      "Mourn Watch Faction Shop: Rank 3",
+      "Enemy drop during The Dragon Slayer"
+    ]
+  },
+  {
+    "name": "Precious Decay",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+15% Necrotic damage",
+      "Effect 2": "+25% Necrotic Resistance",
+      "Effect 3": "+20% Necrotic Ability damage vs. health",
+      "Effect 4": "50% of all of your other damage type bonuses contribute to your Necrotic damage bonus"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Necropolis Halls' Vault of the Beloved",
+      "Chest in Necropolis Halls' Memorial Gardens",
+      "The Black Emporium"
+    ]
+  },
+  {
+    "name": "Reinforced Binding",
+    "type": "Belt",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Grants Resistant on Potion use",
+      "Effect 2": "+10% Resistances",
+      "Effect 3": "Grants Immovable on Potion use",
+      "Effect 4": "+25% Advantage duration"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Enemy drop during A Warden's Best Friend",
+      "Adal (before The Siege of Weisshaupt) otherwise Grey Wardens Faction Shop: Rank 1",
+      "Chest in Hossberg Wetlands' Sheltered Glade",
+      "Enemy drop during Bloodbath"
+    ]
+  },
+  {
+    "name": "Serpent's Kiss",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "While Necrotic Weapons is active, Charged attacks deal Necrotic damage in an area around the target but remove Necrotic Weapons",
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "Shadow's Grasp",
+    "type": "Belt",
+    "owner": "Rook",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Applies Chilled to nearby enemies on Potion use\n+36% radius of Potion effect (at +10 legendary)",
+      "Effect 2": "+15% Cold damage",
+      "Effect 3": "Deals 150 Cold damage in an area on Potion use",
+      "Effect 4": "Applies an additional Chilled stack on use"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Shadow Dragons Faction Shop: Rank 4",
+      "Chest in Dock Town's Thread Storehouse",
+      "Ilona in Lavendel village in the Hossberg Wetlands",
+      "The Black Emporium"
+    ]
+  },
+  {
+    "name": "Shard of the Void",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "While Shocking Weapons is active, Charged attacks deal Electric damage in an area around the target but remove Shocking Weapons",
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Warden Vault in Rivain Coast"
+    ]
+  },
+  {
+    "name": "Shimmering Sight Charm",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+25% Rally Party duration",
+      "Effect 2": "+10% Rally Party effectiveness",
+      "Effect 3": "Gain Rally Party on Detonation",
+      "Effect 4": "Companion Detonation damage increased while Rally Party is active"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Lords of Fortune Faction Shop: Rank 3",
+      "Chest in Rivain Coast's Castle Bailey",
+      "Chest in Dock Town's Tidarion Tower",
+      "Chest during Through the Shadows"
+    ]
+  },
+  {
+    "name": "Sightless Skull",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+20% Control Ability damage",
+      "Effect 2": "+25% Stagger from Control Abilities",
+      "Effect 3": "Gain 1 Momentum per 50 Stagger dealt by Control Abilities",
+      "Effect 4": "Gain Precision when you Stagger an enemy with a Control Ability"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Necropolis Halls' Cascades",
+      "Mourn Watch Faction Shop: Rank 1",
+      "Enemy drop in the Crossroads' Heights of Athim"
+    ]
+  },
+  {
+    "name": "The Burden",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+20% damage while at Low Health",
+      "Effect 2": "Low Health triggers 10% earlier",
+      "Effect 3": "Your health cannot go above 70%",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in the Crossroads' Converged City"
+    ]
+  },
+  {
+    "name": "The Last Resort",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Each time you use an Ability that hits an enemy, gain +20% damage and -20% to your Resistances.\nThis bonus is reset if you Defend or Dodge.",
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": []
+  },
+  {
+    "name": "Thrumming Rock",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+25% Shocking Weapons duration",
+      "Effect 2": "+15% Shocking Weapons damage",
+      "Effect 3": "+25% Electric Ability damage while Shocking Weapons is active",
+      "Effect 4": "Defeating an enemy while Shocking Weapons is active applies Shocked with your next melee attack"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Veil Jumpers faction shop: rank 3",
+      "Chest in Arlathan Forest's Riverside Ruins",
+      "Chest during Blood of Arlathan",
+      "Chest during Through the Shadows"
+    ]
+  },
+  {
+    "name": "Tincture Kit",
+    "type": "Belt",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+20% healing received",
+      "Effect 2": "+1 Revival Charges",
+      "Effect 3": "-30% duration of companion healing cooldowns",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest during Sea of Blood",
+      "Chest in Dock Town's The Warrens district",
+      "Chest in The Crossroads' Heights of Athim",
+      "Chest in Hossberg Wetlands' Flooded Farmlands"
+    ]
+  },
+  {
+    "name": "Token of True Flight",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+20% Projectile Ability damage",
+      "Effect 2": "+25% Barrier damage from Projectile Abilities",
+      "Effect 3": "Gain 25 Momentum with Projectile Abilities that hit an enemy over 15 meters away",
+      "Effect 4": "When a Projectile Ability deals a Critical hit, 50% of your Weakpoint damage is added"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Nilo in Dock Town",
+      "Chest during Sea of Blood",
+      "Chest in Dock Town's Andraste's Watch area",
+      "Chest in Necropolis Halls' Chamber of the Unforged"
+    ]
+  },
+  {
+    "name": "Twin Buckle Binding",
+    "type": "Belt",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Grants Quickened on Potion use\n+31% duration of Potion effect (at +10 legendary)",
+      "Effect 2": "+10% Ability damage",
+      "Effect 3": "Grants Enhanced Damage on Potion use.",
+      "Effect 4": "Heal for 100 upon using any Ability while Quickened."
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest during Sea of Blood",
+      "Antivan Crows Faction Shop: Rank 2",
+      "Apothecary in Treviso (or Crispin in Dock Town)",
+      "Chest during Bloodbath",
+      "Ilona in the Hossberg Wetlands"
+    ]
+  },
+  {
+    "name": "Twin Palladium",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+4 [Momentum, Rage] on kill",
+      "Effect 2": "+15% [Momentum, Rage] generation",
+      "Effect 3": "+50 maximum [Momentum, Rage]",
+      "Effect 4": "Damage increases with your current [Momentum, Rage]"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest in Rivain Coast's Winding Shoreline",
+      "Lords of Fortune Faction Shop: Rank 2",
+      "Chest in Hossberg Wetlands' Swamp Road",
+      "Chest during The Sacrifice of Souls"
+    ]
+  },
+  {
+    "name": "Unburnable Band",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+20% Burning damage",
+      "Effect 2": "+20% damage vs. Burning enemies",
+      "Effect 3": "+25% Burning duration",
+      "Effect 4": "+1 maximum Burning stacks"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest during The Waiting Stone",
+      "Grey Wardens Faction Shop Holden",
+      "Chest in Hossberg Wetlands' Old Crossroads",
+      "Chest in Rivain Coast's Ravine Descent"
+    ]
+  },
+  {
+    "name": "Unyielding Stone",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+300% Immovable duration",
+      "Effect 2": "You cannot Dodge while Immovable is active",
+      "Effect 3": "Grants Immovable at start of combat",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest during Kataranda the Stormrider"
+    ]
+  },
+  {
+    "name": "Warden&#39;s Signet",
+    "type": "Ring",
+    "owner": "Rook",
+    "base_rarity": "Epic",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+15% Fire damage",
+      "Effect 2": "+25% Fire Resistance",
+      "Effect 3": "+20% Fire Ability damage against Armor",
+      "Effect 4": "50% of all your other damage type bonuses contribute to your Fire damage bonus"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Grey Wardens faction shop: rank 3",
+      "Chest during"
+    ]
+  },
+  {
+    "name": "Warden's Key",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+10% Resistant duration",
+      "Effect 2": "+10% Resistant effectiveness",
+      "Effect 3": "Gain Resistant when you reach Low Health",
+      "Effect 4": "Reflect 10% of any damage taken back to your target"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Grey Wardens Faction Shop/Adal",
+      "Chest in Hossberg Wetlands' Solitude Edge",
+      "Chest in Rivain Coast's Castle Bailey",
+      "Chest during The Profane and the Lost"
+    ]
+  },
+  {
+    "name": "Warden's Straps",
+    "type": "Belt",
+    "owner": "Rook",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Applies Burning to nearby enemies on Potion use\n+28% radius of Potion effect",
+      "Effect 2": "+15% Fire damage",
+      "Effect 3": "Deals 150 Fire damage on an area on Potion use",
+      "Effect 4": "Applies an additional Burning stack on use"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest during The Siege of Weisshaupt",
+      "Grey Wardens faction shop: rank 3",
+      "Ilona in the Hossberg Wetlands"
+    ]
+  },
+  {
+    "name": "Warping Wrap",
+    "type": "Belt",
+    "owner": "Rook",
+    "base_rarity": "Uncommon",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Grants Time Dilation on Potion use",
+      "Effect 2": "+15% Momentum generation",
+      "Effect 3": "Grants Precision on Potion use",
+      "Effect 4": "Time Dilation effect is increased by 20%"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Veil Jumpers Faction Shop: Rank 4",
+      "Chest in Dock Town's Catacombs",
+      "Ilona in the Hossberg Wetlands",
+      "The Black Emporium"
+    ]
+  },
+  {
+    "name": "Watcher's Hold",
+    "type": "Belt",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "Applies Necrosis to nearby enemies on Potion use\n+36% radius of Potion effect (at +10 legendary)",
+      "Effect 2": "+15% Necrotic damage",
+      "Effect 3": "Deals 150 Necrotic damage in an area on Potion use",
+      "Effect 4": "Applies an additional Necrosis stack on use"
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Apothecary in Treviso (or Crispin in Dock Town)",
+      "Mourn Watch Faction Shop: Rank 1",
+      "Enemy drop during Hauntings: Deadly Playtime",
+      "Chest during Through the Shadows"
+    ]
+  },
+  {
+    "name": "Wings of Retribution",
+    "type": "Amulet",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+3 Deflect maximum stacks",
+      "Effect 2": "Deflect now absorbs only 40% of the damage",
+      "Effect 3": "Gain Deflect on Perfect Defense",
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest during The Waiting Stone"
+    ]
+  },
+  {
+    "name": "Worn Sash",
+    "type": "Belt",
+    "owner": "Rook",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Given at the start of the game"
+    ]
+  },
+  {
+    "name": "Arlathan Herbs",
+    "type": "Trinket",
+    "owner": "Taash",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+1 Revival Charges",
+      "Effect 2": "Reviving reduces Taash's cooldowns by 50%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Lords of Fortune Faction Shop: Rank 4",
+      "Chest during Slaying the Fangscorcher"
+    ]
+  },
+  {
+    "name": "Numbing Herbs",
+    "type": "Trinket",
+    "owner": "Taash",
+    "base_rarity": "Common",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "All of Taash's Abilities apply Burning",
+      "Effect 2": "Burning applied by Taash reduces enemy Defense by -15% per stack",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Lords of Fortune Faction Shop: Rank 2",
+      "Chest during House of the Dead"
+    ]
+  },
+  {
+    "name": "Soothing Spices",
+    "type": "Trinket",
+    "owner": "Taash",
+    "base_rarity": "Rare",
+    "maximum_healing": null,
+    "all_effects": {
+      "Effect 1": "+25% Burning damage",
+      "Effect 2": "Taash receives 50% of your Burning damage bonuses",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "mage_effects": null,
+    "rogue_effects": null,
+    "warrior_effects": null,
+    "acquisition": [
+      "Chest during The Demon's Bargain",
+      "Chest during The Returned Cultist Case"
+    ]
+  }
+]

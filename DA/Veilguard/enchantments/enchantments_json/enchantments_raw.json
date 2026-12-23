@@ -1,0 +1,1093 @@
+{
+  "object_enchantments": [
+    {
+      "enchantment": "+25% Stagger",
+      "shop_rank": 3,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+10% Weapon Damage",
+      "shop_rank": 3,
+      "pool": "Rook",
+      "notes": "Universal"
+    },
+    {
+      "enchantment": "+20% Barrier Damage",
+      "shop_rank": 3,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Armor Damage",
+      "shop_rank": 3,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+25 Added Physical Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+40 Added Cold Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+40 Added Fire Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+40 Added Electric Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+40 Added Necrotic Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Agile Attack Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Final Attack Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+15% Charged Attack Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Damage at Low Health",
+      "shop_rank": 8,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+15% Damage at High Health",
+      "shop_rank": 8,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+25% Shield Toss Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": "Warrior Shield Only"
+    },
+    {
+      "enchantment": "+1 Shield Toss Bounces",
+      "shop_rank": 8,
+      "pool": "Rook",
+      "notes": "Warrior Shield Only"
+    },
+    {
+      "enchantment": "+15% Charged Bow Attack Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": "Rogue Bow Only"
+    },
+    {
+      "enchantment": "+20% Hipfire Damage",
+      "shop_rank": 8,
+      "pool": "Rook",
+      "notes": "Rogue Bow Only"
+    },
+    {
+      "enchantment": "+25% Staff Energy Generation",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": "Mage Staff Only"
+    },
+    {
+      "enchantment": "+1 Light Staff Projectile Count",
+      "shop_rank": 8,
+      "pool": "Rook",
+      "notes": "Mage Staff Final Attack Only"
+    },
+    {
+      "enchantment": "+20% Ranged Attack Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": "Mage Staff Only, Universal"
+    },
+    {
+      "enchantment": "+20% Fire Resistance",
+      "shop_rank": 3,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Cold Resistance",
+      "shop_rank": 3,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Electric Resistance",
+      "shop_rank": 3,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Necrotic Resistance",
+      "shop_rank": 3,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+10% Physical Resistance",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+10% Ultimate Generation",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Healing Received",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Advantage Duration",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+30 Defense",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+250 Health",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+10% Defense",
+      "shop_rank": 8,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+10% Health",
+      "shop_rank": 8,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+25% Primer Duration",
+      "shop_rank": 8,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+15% Affliction Duration",
+      "shop_rank": 8,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+15% Critical Damage",
+      "shop_rank": 4,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+15% Weakpoint Damage",
+      "shop_rank": 4,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Armor Damage",
+      "shop_rank": 4,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Barrier Damage",
+      "shop_rank": 4,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+25% Ultimate Damage",
+      "shop_rank": 4,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+25% Detonation Damage",
+      "shop_rank": 4,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Bleeding Damage",
+      "shop_rank": 7,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Shocked Damage",
+      "shop_rank": 7,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Chilled Damage",
+      "shop_rank": 7,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Necrosis Damage",
+      "shop_rank": 7,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Burning Damage",
+      "shop_rank": 7,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+10% Health Damage",
+      "shop_rank": 7,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+1 Max Potions",
+      "shop_rank": 7,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+1 Max Necrosis Stacks",
+      "shop_rank": 9,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+1 Max Bleeding Stacks",
+      "shop_rank": 9,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+1 Max Shocked Stacks",
+      "shop_rank": 9,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+1 Max Revives",
+      "shop_rank": 9,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+25% Rage/Momentum/Mana Generation",
+      "shop_rank": 4,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+25% Smash/Tool/Blast Ability Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+25% Control Ability Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+25% Strike Ability Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+25% Area Ability Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+25% Control Ability Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+25% Projectile Ability Damage",
+      "shop_rank": 6,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "+50 Max Rage/Momentum/Mana",
+      "shop_rank": 9,
+      "pool": "Rook",
+      "notes": null
+    },
+    {
+      "enchantment": "Apply Chilled on Ability Critical",
+      "shop_rank": 9,
+      "pool": "Rook",
+      "notes": "Warrior Only"
+    },
+    {
+      "enchantment": "Apply Shocked on Ability Critical",
+      "shop_rank": 9,
+      "pool": "Rook",
+      "notes": "Warrior Only"
+    },
+    {
+      "enchantment": "+2 Max Arrows",
+      "shop_rank": 4,
+      "pool": "Rook",
+      "notes": "Rogue Only"
+    },
+    {
+      "enchantment": "+25% Arrow Regeneration",
+      "shop_rank": 4,
+      "pool": "Rook",
+      "notes": "Rogue Only"
+    },
+    {
+      "enchantment": "+25% Mana Regeneration",
+      "shop_rank": 4,
+      "pool": "Rook",
+      "notes": "Mage Only"
+    },
+    {
+      "enchantment": "Apply Bleeding on Ability Critical",
+      "shop_rank": 9,
+      "pool": "Rook",
+      "notes": "Mage Only"
+    },
+    {
+      "enchantment": "+30 Added Physical Damage",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "+40 Added Fire Damage",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "+40 Added Necrotic Damage",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "+40 Added Electric Damage",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "+40 Added Cold Damage",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "+15% Ability Damage",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "+15% Critical Damage",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Attack My Target Applies Bleeding (30 second cooldown)",
+      "shop_rank": 7,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Attack My Target Applies Burning (30 second cooldown)",
+      "shop_rank": 7,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Attack My Target Applies Shocked (30 second cooldown)",
+      "shop_rank": 7,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Attack My Target Applies Chilled (30 second cooldown)",
+      "shop_rank": 7,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Attack My Target Applies Necrosis (30 second cooldown)",
+      "shop_rank": 7,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Apply Chilled on Barrier Break",
+      "shop_rank": 7,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Apply Shocked on Barrier Break",
+      "shop_rank": 7,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Apply Burning on Armor Break",
+      "shop_rank": 7,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Apply Bleeding on Armor Break",
+      "shop_rank": 7,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Apply Necrosis on Armor Break",
+      "shop_rank": 7,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Gain Invulnerable on Barrier Break",
+      "shop_rank": 7,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Gain Deflect on Armor Break",
+      "shop_rank": 7,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Stagger",
+      "shop_rank": 7,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Gain Rally Party on Killing Fade-Touched Enemies",
+      "shop_rank": 9,
+      "pool": "Companions",
+      "notes": "Bellara Only"
+    },
+    {
+      "enchantment": "Gain Rally Party on Killing Darkspawn Enemies",
+      "shop_rank": 9,
+      "pool": "Companions",
+      "notes": "Davrin Only"
+    },
+    {
+      "enchantment": "Gain Rally Party on Killing Demon or Undead Enemies",
+      "shop_rank": 9,
+      "pool": "Companions",
+      "notes": "Emmrich Only"
+    },
+    {
+      "enchantment": "Gain Rally Party on Killing Venatori Enemies",
+      "shop_rank": 9,
+      "pool": "Companions",
+      "notes": "Neve Only"
+    },
+    {
+      "enchantment": "Gain Rally Party on Killing Antaam Enemies",
+      "shop_rank": 9,
+      "pool": "Companions",
+      "notes": "Taash Only"
+    },
+    {
+      "enchantment": "+25% Armor Damage",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "+1 Maximum Stack of Bleeding",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "+1 Maximum Stack of Burning",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "+1 Maximum Stack of Chilled",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "+1 Maximum Stack of Shocked",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "+1 Maximum Stack of Necrosis",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Affliction Damage",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "+20% Affliction Duration",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "+25% Detonation Damage",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "-10% Cooldown Duration",
+      "shop_rank": 5,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Ability Critical Hits Reduce Cooldowns by 10%",
+      "shop_rank": 7,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Detonations Reduce Cooldowns by 20%",
+      "shop_rank": 7,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Detonations Remove Bleeding and Deal Physical Damage in an Area",
+      "shop_rank": 10,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Detonations Remove Burning and Deal Fire Damage in an Area",
+      "shop_rank": 10,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Detonations Remove Chilled and Deal Cold Damage in an Area",
+      "shop_rank": 10,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Detonations Remove Shocked and Deal Electricity Damage in an Area",
+      "shop_rank": 10,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Detonations Remove Necrosis and Deal Necrotic Damage in an Area",
+      "shop_rank": 10,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Reduce Cooldowns by 20% When Gaining Rally Party",
+      "shop_rank": 10,
+      "pool": "Companions",
+      "notes": null
+    },
+    {
+      "enchantment": "Overwhelmed Reduces Defense by 30",
+      "shop_rank": 10,
+      "pool": "Companions",
+      "notes": "Davrin and Taash Only"
+    },
+    {
+      "enchantment": "Weakened Reduces Defense by 30",
+      "shop_rank": 10,
+      "pool": "Companions",
+      "notes": "Bellara, Emmrich and Neve Only"
+    },
+    {
+      "enchantment": "Sundered Reduces Defense by 30",
+      "shop_rank": 10,
+      "pool": "Companions",
+      "notes": "Harding and Lucanis Only"
+    }
+  ],
+  "ability_enchantments": [
+    {
+      "ability_name": "Universal",
+      "shop_rank": 5,
+      "enchantment": "+25% Ability Critical Damage"
+    },
+    {
+      "ability_name": "Universal",
+      "shop_rank": 5,
+      "enchantment": "+25% Ability Stagger"
+    },
+    {
+      "ability_name": "Universal",
+      "shop_rank": 5,
+      "enchantment": "+50% Ability Armor Damage"
+    },
+    {
+      "ability_name": "Universal",
+      "shop_rank": 5,
+      "enchantment": "+50% Ability Barrier Damage"
+    },
+    {
+      "ability_name": "Universal",
+      "shop_rank": 7,
+      "enchantment": "-15% Cooldown Duration"
+    },
+    {
+      "ability_name": "Universal",
+      "shop_rank": 10,
+      "enchantment": "+25% Ability Damage at Low Health"
+    },
+    {
+      "ability_name": "Universal",
+      "shop_rank": 10,
+      "enchantment": "+25% Ability Damage vs Low Health"
+    },
+    {
+      "ability_name": "Driving Kick",
+      "shop_rank": 5,
+      "enchantment": "Range +2m"
+    },
+    {
+      "ability_name": "Titan Stomp",
+      "shop_rank": 5,
+      "enchantment": "+75% Stagger"
+    },
+    {
+      "ability_name": "Titan Stomp",
+      "shop_rank": 7,
+      "enchantment": "Up to 50% Bonus Ability Damage Based on Distance"
+    },
+    {
+      "ability_name": "Groundbreaker",
+      "shop_rank": 7,
+      "enchantment": "+75% Damage vs Armor"
+    },
+    {
+      "ability_name": "Groundbreaker",
+      "shop_rank": 10,
+      "enchantment": "+20% Range"
+    },
+    {
+      "ability_name": "Bloody Advance",
+      "shop_rank": 7,
+      "enchantment": "+1 Lances"
+    },
+    {
+      "ability_name": "Bloody Advance",
+      "shop_rank": 10,
+      "enchantment": "+50% Explosion Radius"
+    },
+    {
+      "ability_name": "Spectral Bulwark",
+      "shop_rank": 5,
+      "enchantment": "+50% Radius"
+    },
+    {
+      "ability_name": "Spectral Bulwark",
+      "shop_rank": 7,
+      "enchantment": "+1 Bounces/Deflection"
+    },
+    {
+      "ability_name": "Deadly Ground",
+      "shop_rank": 7,
+      "enchantment": "+75% Ability Damage vs Armor"
+    },
+    {
+      "ability_name": "Deadly Ground",
+      "shop_rank": 10,
+      "enchantment": "Gain Resistant Inside Radius"
+    },
+    {
+      "ability_name": "Whirlwind",
+      "shop_rank": 7,
+      "enchantment": "+15% Damage Each Second"
+    },
+    {
+      "ability_name": "Whirlwind",
+      "shop_rank": 10,
+      "enchantment": "+2 Second Duration"
+    },
+    {
+      "ability_name": "Fury of the Forge",
+      "shop_rank": 5,
+      "enchantment": "+1 Sword Dropped"
+    },
+    {
+      "ability_name": "Fury of the Forge",
+      "shop_rank": 7,
+      "enchantment": "+25% Burning Damage"
+    },
+    {
+      "ability_name": "Cleaving Strike",
+      "shop_rank": 7,
+      "enchantment": "+75% Critical Damage"
+    },
+    {
+      "ability_name": "Cleaving Strike",
+      "shop_rank": 10,
+      "enchantment": "+20% Radius"
+    },
+    {
+      "ability_name": "Grappling Spear",
+      "shop_rank": 7,
+      "enchantment": "+100% Weakpoint Damage"
+    },
+    {
+      "ability_name": "Grappling Spear",
+      "shop_rank": 10,
+      "enchantment": "Gain Deflected Impacts on Hit"
+    },
+    {
+      "ability_name": "Reaper",
+      "shop_rank": 7,
+      "enchantment": "Range +2 Meters"
+    },
+    {
+      "ability_name": "Reaper",
+      "shop_rank": 10,
+      "enchantment": "+50% Damage vs Low Health"
+    },
+    {
+      "ability_name": "Heroic Leap",
+      "shop_rank": 7,
+      "enchantment": "+50% Radius"
+    },
+    {
+      "ability_name": "Heroic Leap",
+      "shop_rank": 10,
+      "enchantment": "+75% Critical Damage"
+    },
+    {
+      "ability_name": "Blight Bane",
+      "shop_rank": 7,
+      "enchantment": "Gain Resistant on Hit"
+    },
+    {
+      "ability_name": "Blight Bane",
+      "shop_rank": 10,
+      "enchantment": "+2 Clusters"
+    },
+    {
+      "ability_name": "Static Strikes",
+      "shop_rank": 7,
+      "enchantment": "50% Weapon Damage Applied to Ability"
+    },
+    {
+      "ability_name": "Pilfer",
+      "shop_rank": 5,
+      "enchantment": "+25% Healing Effectiveness"
+    },
+    {
+      "ability_name": "Pilfer",
+      "shop_rank": 7,
+      "enchantment": "+50 Ultimate on Hit"
+    },
+    {
+      "ability_name": "Lightning Flask",
+      "shop_rank": 7,
+      "enchantment": "+10% Damage per Hit"
+    },
+    {
+      "ability_name": "Lightning Flask",
+      "shop_rank": 10,
+      "enchantment": "Radius +2m"
+    },
+    {
+      "ability_name": "Explosive Trap",
+      "shop_rank": 7,
+      "enchantment": "-25% Cooldown Duration"
+    },
+    {
+      "ability_name": "Explosive Trap",
+      "shop_rank": 10,
+      "enchantment": "+15 Momentum on Hit"
+    },
+    {
+      "ability_name": "Rain of Decay",
+      "shop_rank": 5,
+      "enchantment": "200% First Hit Damage"
+    },
+    {
+      "ability_name": "Rain of Decay",
+      "shop_rank": 7,
+      "enchantment": "+50% Duration"
+    },
+    {
+      "ability_name": "Reeling Bolt",
+      "shop_rank": 7,
+      "enchantment": "+50% Stagger"
+    },
+    {
+      "ability_name": "Reeling Bolt",
+      "shop_rank": 10,
+      "enchantment": "+50% Radius"
+    },
+    {
+      "ability_name": "Lightning Quiver",
+      "shop_rank": 7,
+      "enchantment": "+75% Critical Damage"
+    },
+    {
+      "ability_name": "Lightning Quiver",
+      "shop_rank": 10,
+      "enchantment": "Apply Shocked on Hit"
+    },
+    {
+      "ability_name": "Hurricane of Blades",
+      "shop_rank": 5,
+      "enchantment": "+50% Final Hit Damage"
+    },
+    {
+      "ability_name": "Hurricane of Blades",
+      "shop_rank": 7,
+      "enchantment": "+3 Hits"
+    },
+    {
+      "ability_name": "Explosive Daggers",
+      "shop_rank": 7,
+      "enchantment": "+50% Stagger"
+    },
+    {
+      "ability_name": "Explosive Daggers",
+      "shop_rank": 10,
+      "enchantment": "Applies Bleeding on Hit"
+    },
+    {
+      "ability_name": "Toxic Dash",
+      "shop_rank": 7,
+      "enchantment": "+75% Critical Damage"
+    },
+    {
+      "ability_name": "Toxic Dash",
+      "shop_rank": 10,
+      "enchantment": "Applies Necrosis on Hit"
+    },
+    {
+      "ability_name": "A Thousand Cuts",
+      "shop_rank": 7,
+      "enchantment": "Gain Invulnerable on Use"
+    },
+    {
+      "ability_name": "A Thousand Cuts",
+      "shop_rank": 10,
+      "enchantment": "+50% Damage on 3rd Hit"
+    },
+    {
+      "ability_name": "Fortune's Turret",
+      "shop_rank": 7,
+      "enchantment": "Gain Resistant on Use"
+    },
+    {
+      "ability_name": "Fortune's Turret",
+      "shop_rank": 10,
+      "enchantment": "+40% Attack Speed"
+    },
+    {
+      "ability_name": "Storm's Path",
+      "shop_rank": 7,
+      "enchantment": "+50% Stagger"
+    },
+    {
+      "ability_name": "Storm's Path",
+      "shop_rank": 10,
+      "enchantment": "Applies Shocked on Hit"
+    },
+    {
+      "ability_name": "Arcane Shot",
+      "shop_rank": 5,
+      "enchantment": "+75% Damage vs Armor"
+    },
+    {
+      "ability_name": "Arcane Shot",
+      "shop_rank": 7,
+      "enchantment": "+50% Damage"
+    },
+    {
+      "ability_name": "Frost Nova",
+      "shop_rank": 5,
+      "enchantment": "+75% Stagger"
+    },
+    {
+      "ability_name": "Frost Nova",
+      "shop_rank": 7,
+      "enchantment": "Apply Chilled on Hit"
+    },
+    {
+      "ability_name": "Ice Blast",
+      "shop_rank": 7,
+      "enchantment": "+75% Critical Damage"
+    },
+    {
+      "ability_name": "Ice Blast",
+      "shop_rank": 10,
+      "enchantment": "Radius +2m"
+    },
+    {
+      "ability_name": "Dark Squall",
+      "shop_rank": 7,
+      "enchantment": "+75% Critical Damage"
+    },
+    {
+      "ability_name": "Dark Squall",
+      "shop_rank": 10,
+      "enchantment": "Radius +2m"
+    },
+    {
+      "ability_name": "Chain Lightning",
+      "shop_rank": 5,
+      "enchantment": "+75% Damage vs Barrier"
+    },
+    {
+      "ability_name": "Chain Lightning",
+      "shop_rank": 7,
+      "enchantment": "+2 Added Chains"
+    },
+    {
+      "ability_name": "Tempest",
+      "shop_rank": 7,
+      "enchantment": "+75% Damage vs Barrier"
+    },
+    {
+      "ability_name": "Tempest",
+      "shop_rank": 10,
+      "enchantment": "Radius +2m"
+    },
+    {
+      "ability_name": "Storm Surge",
+      "shop_rank": 7,
+      "enchantment": "Apply Shocked on Hit"
+    },
+    {
+      "ability_name": "Storm Surge",
+      "shop_rank": 10,
+      "enchantment": "Gain Shocking Weapons on Hit"
+    },
+    {
+      "ability_name": "Wall of Fire",
+      "shop_rank": 5,
+      "enchantment": "Gain Deflected Impacts on Cast"
+    },
+    {
+      "ability_name": "Wall of Fire",
+      "shop_rank": 7,
+      "enchantment": "Range +2m"
+    },
+    {
+      "ability_name": "Meteor",
+      "shop_rank": 7,
+      "enchantment": "+75% Damage vs Armor"
+    },
+    {
+      "ability_name": "Meteor",
+      "shop_rank": 10,
+      "enchantment": "+50% Damage"
+    },
+    {
+      "ability_name": "Corrupted Ground",
+      "shop_rank": 7,
+      "enchantment": "+50% Necrotic Resistance Inside Radius"
+    },
+    {
+      "ability_name": "Corrupted Ground",
+      "shop_rank": 10,
+      "enchantment": "+10% Life Leech"
+    },
+    {
+      "ability_name": "Entropic Sphere",
+      "shop_rank": 7,
+      "enchantment": "+100% Radius Growth"
+    },
+    {
+      "ability_name": "Entropic Sphere",
+      "shop_rank": 10,
+      "enchantment": "Gain Quickened on Cast"
+    },
+    {
+      "ability_name": "Void Blade",
+      "shop_rank": 7,
+      "enchantment": "+75% Damage while Shocking Weapons"
+    },
+    {
+      "ability_name": "Void Blade",
+      "shop_rank": 10,
+      "enchantment": "Range +2m"
+    },
+    {
+      "ability_name": "Spirit Bomb",
+      "shop_rank": 7,
+      "enchantment": "+50% Damage"
+    },
+    {
+      "ability_name": "Spirit Bomb",
+      "shop_rank": 10,
+      "enchantment": "+10% Leech"
+    }
+  ]
+}

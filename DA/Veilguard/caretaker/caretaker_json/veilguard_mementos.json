@@ -1,0 +1,917 @@
+[
+  {
+    "name": "A Fool and His Skull",
+    "location": "Can be purchased from either the Nutrition Specialist in Treviso or the Rag Picker in Dock Town for",
+    "power": 100
+  },
+  {
+    "name": "A Mysterious Andraste",
+    "location": "Can be purchased from the Holden: Rank 3 for",
+    "power": 50
+  },
+  {
+    "name": "A Small Painted Box",
+    "location": "Found on top a pile of white sacks in the Upper Inner Cells area in the Ossuary during the quest Sea of Blood",
+    "power": 50
+  },
+  {
+    "name": "Ammazzacaffè",
+    "location": "Found on a table in The Blood Vault area of the Ossuary during Sea of Blood",
+    "power": 50
+  },
+  {
+    "name": "Ancient Illustration",
+    "location": "Found in the second eastern alcove of the Vault of the Beloved in the Necropolis Halls",
+    "power": 50
+  },
+  {
+    "name": "Anderfel's Azure",
+    "location": "Found on the western ramparts at the Castle Gates, Hossberg Wetlands up the ladder accessed by a wisp, near a chest",
+    "power": 50
+  },
+  {
+    "name": "Andraste, Bride of the Maker",
+    "location": "Can be purchased from Andreas in Lavendel, Hossberg Wetlands for",
+    "power": 50
+  },
+  {
+    "name": "Antivan Sprig",
+    "location": "Found beside the Market Master in the Grande Markets, Treviso",
+    "power": 50
+  },
+  {
+    "name": "Arcane Astrolabe",
+    "location": "Found under breakable crates in the Enchanted Courtyard during Slaying the Fangscorcher",
+    "power": 50
+  },
+  {
+    "name": "Artist's Palette",
+    "location": "Found under The Garden at the end of Out of Tune in Dock Town",
+    "power": 50
+  },
+  {
+    "name": "Beyond the Veil",
+    "location": "Found in a cave in the Waterfront Glades area of Arlathan Forest unlocked during How to Train a Griffon",
+    "power": 50
+  },
+  {
+    "name": "Blackened Amulet",
+    "location": "Found on a stone bench in Isana Negat during The Heart of the Titan",
+    "power": 50
+  },
+  {
+    "name": "Blade of Warden Janos",
+    "location": "Found atop a barrel near the chest in the Profane War Room during The Profane and the Lost",
+    "power": 50
+  },
+  {
+    "name": "Bloodstained Journal",
+    "location": "Can be purchased from the Mateo: Rank 4 for",
+    "power": 50
+  },
+  {
+    "name": "Blue Buttons",
+    "location": "Found in Oskar's cabin during The Cabin in the Blight",
+    "power": 50
+  },
+  {
+    "name": "\"Bones Beneath the Creek,\" Chorus",
+    "location": "Found in the north-eastern most house in Lavendel (Leo's hut) in the Hossberg Wetlands",
+    "power": 50
+  },
+  {
+    "name": "\"Bones Beneath the Creek,\" Verse 1",
+    "location": "Found in the easternmost house in the Flooded Farmlands, Hossberg Wetlands",
+    "power": 50
+  },
+  {
+    "name": "\"Bones Beneath the Creek,\" Verse 2",
+    "location": "Found in the eastern Lost Village area near the treasure chest in the Hossberg Wetlands, only accessible after beginning Lives Spared",
+    "power": 50
+  },
+  {
+    "name": "\"Bones Beneath the Creek,\" Verse 3",
+    "location": "Found on a pillar on the southern dias in the Sheltered Glade, Hossberg Wetlands",
+    "power": 50
+  },
+  {
+    "name": "Call of the Carnival",
+    "location": "Obtainable from Mistress Trella (after she is freed in Statuary, Fine Art, and Antaam, Part 1) for",
+    "power": 50
+  },
+  {
+    "name": "Casteless",
+    "location": "Found on the eastern side of the Lyrium Sanctum during The Waiting Stone",
+    "power": 50
+  },
+  {
+    "name": "Chasind Effigy",
+    "location": "Found in the northern most room of the covered walkway, accessed by blowing up an explosive barrel, in the Memorial Gardens area of the Necropolis Halls",
+    "power": 50
+  },
+  {
+    "name": "Contract: The Next Blight",
+    "location": "Found on a table in the lounge of the Cantori Diamond in Treviso",
+    "power": 50
+  },
+  {
+    "name": "Contract: The Next Empire",
+    "location": "• Can be purchased from the Fletcher (The Veilguard): Rank 4 for <br> • Can be purchased from the Wisp merchants#Faction shop substitute (southwest stall) in The Crossroads for",
+    "power": 200
+  },
+  {
+    "name": "Contract: The Next False Avatar",
+    "location": "Can be purchased from the Fletcher (The Veilguard): Rank 1 for",
+    "power": 200
+  },
+  {
+    "name": "Contract: The Next March",
+    "location": "Found on the table behind Andarateia Cantori and Viago de Riva in the Cantori Diamond in Treviso",
+    "power": 50
+  },
+  {
+    "name": "Council of Spirits",
+    "location": "Can be purchased from the Peddler merchant in Treviso's Grande Markets for .",
+    "power": 100
+  },
+  {
+    "name": "Crookytail and Garahel",
+    "location": "• Found on the second floor of the house in the Library - Front Steps area during The Siege of Weisshaupt <br> • Found in the Castle Grounds, Hossberg Wetlands, on the upper floor of the Warden museum",
+    "power": 50
+  },
+  {
+    "name": "Daisy Fun-Time Lemon Gin",
+    "location": "Found on a rooftop in Grande Markets in Treviso, area can be accessed by climbing through a broken wall on the north of the courtyard in front of the cafe",
+    "power": 50
+  },
+  {
+    "name": "Dense Tome",
+    "location": "Found in the Path of Sighs, Necropolis Halls during the Unwelcome Guests side quest",
+    "power": 50
+  },
+  {
+    "name": "Dew of the Dales",
+    "location": "Found on the dock at the south end of the Antaam camp in The Drowned District, Treviso",
+    "power": 50
+  },
+  {
+    "name": "Dragon's Blood (Veilguard)",
+    "location": "Found in the eastern alcove of the Chamber of the Unforged, Necropolis Halls",
+    "power": 50
+  },
+  {
+    "name": "Dragon's Tear",
+    "location": "Found on Beacon Island, The Crossroads after completing The Heart of Corruption",
+    "power": 50
+  },
+  {
+    "name": "Dream-Inspired Statue",
+    "location": "Found among rubble in a Thread Market alcove in Dock Town during The Cobbled Swan Case",
+    "power": 50
+  },
+  {
+    "name": "Dreaming Crystal",
+    "location": "Can be purchased from the Amylia: Rank 4 for",
+    "power": 200
+  },
+  {
+    "name": "Elven Cider Jug",
+    "location": "• Fletcher (The Veilguard): Rank 3 for <br> • Wisp merchants#Faction shop substitute (southwest stall) in The Crossroads for",
+    "power": 100
+  },
+  {
+    "name": "Eternal Wail",
+    "location": "Found in the Warden Castle area of the Rivain Coast in the room opened by a wisp, requires Taash to access wisp",
+    "power": 50
+  },
+  {
+    "name": "Fang of the Fifth",
+    "location": "Found by the ladder at the end of the Blighted Streets during The Siege of Weisshaupt",
+    "power": 50
+  },
+  {
+    "name": "Fang of the First",
+    "location": "Found in an alcove unlocked by removing blight boils in the second part of the Library - West Wing during The Siege of Weisshaupt",
+    "power": 50
+  },
+  {
+    "name": "Fang of the Fourth",
+    "location": "Found by a chest behind a breakable plank wall in the Bell Tower Ruins during The Siege of Weisshaupt",
+    "power": 50
+  },
+  {
+    "name": "Fang of the Second",
+    "location": "• Found on a Warden corpse by the blight boils on the First Wall during The Siege of Weisshaupt <br> • Found in a hallway in The Cauldron, Hossberg Wetlands",
+    "power": 50
+  },
+  {
+    "name": "Fang of the Third",
+    "location": "• Found on a Warden corpse at the base of a statue by the doors in the Outer Wall Courtyard, during The Siege of Weisshaupt <br> • Holden: Rank 3",
+    "power": 50
+  },
+  {
+    "name": "Field Notes of First Days",
+    "location": "Found on a wall at the Cliffside Boardwalk, Arlathan Forest, during Through the Shadows",
+    "power": 50
+  },
+  {
+    "name": "Field Notes of Last Days",
+    "location": "Found in the Ancient Aqueduct area, Arlathan Forest, unlocked during How to Train a Griffon",
+    "power": 50
+  },
+  {
+    "name": "Field Notes of New Days",
+    "location": "Found behind the special chest on the island in the Forest Mire area of Arlathan Forest",
+    "power": 50
+  },
+  {
+    "name": "Folk Art Rocking Griffon",
+    "location": "Found in the south-western area of level 2 in the Dellamorte Estates during A Murder of Crows (The Veilguard)",
+    "power": 50
+  },
+  {
+    "name": "Forbidden Dream",
+    "location": "Can be purchased from the Mateo: Rank 3 for",
+    "power": 50
+  },
+  {
+    "name": "Free Marches Guardian",
+    "location": "Found in the upper floor of the Castle Bailey area of the Rivain Coast, requires Taash to access",
+    "power": 50
+  },
+  {
+    "name": "Geometric Artifact",
+    "location": "Can be purchased from the Vorgoth: Rank 3 for",
+    "power": 100
+  },
+  {
+    "name": "Gilded Cage",
+    "location": "Found in the Chamber of the Unforged in the Hollow Belfry, Lower area of the Necropolis Halls",
+    "power": 50
+  },
+  {
+    "name": "Grace of the Halla",
+    "location": "Found in the Cliffside Pass, Arlathan Forest, area unlocked during A Friend in Need",
+    "power": 50
+  },
+  {
+    "name": "Grappaling Hook",
+    "location": "Found on the south-west Crow's Road Rooftops (outdoor area of the Cantori Diamond) in Treviso",
+    "power": 50
+  },
+  {
+    "name": "Grey Warden Crest",
+    "location": "Can be purchased from the Holden: Rank 4 for",
+    "power": 200
+  },
+  {
+    "name": "Halla's Resolve",
+    "location": "Can be purchased from the Qunari merchant (Treviso) in Treviso's Grande Markets for",
+    "power": 100
+  },
+  {
+    "name": "Havard, Aegis of the Faith",
+    "location": "Can be purchased from Andreas in Lavendel, Hossberg Wetlands for",
+    "power": 50
+  },
+  {
+    "name": "Hazards, Persistent",
+    "location": "Found in the cave-in uncovered in the Waterfront Glades of Arlathan Forest during The Plight of the Veil Jumpers",
+    "power": 50
+  },
+  {
+    "name": "Hazards, Tomorrow",
+    "location": "Found on a table in the Nameless Building, Arlathan Forest",
+    "power": 50
+  },
+  {
+    "name": "Hessarian, Sword of Mercy",
+    "location": "Found behind a magic barrier along with a treasure chest in the Cavernous Tunnel, Hossberg Wetlands",
+    "power": 50
+  },
+  {
+    "name": "Horse Figurine",
+    "location": "Found on a platform on level 3, Lava Caves, Rivain Coast",
+    "power": 50
+  },
+  {
+    "name": "Impossible Map",
+    "location": "Found in the Hollow Belfry, Lower area of the Necropolis Halls during Restless Spirits",
+    "power": 50
+  },
+  {
+    "name": "In Peace, Vigilance",
+    "location": "Can be purchased from the Holden: Rank 2 for",
+    "power": 50
+  },
+  {
+    "name": "In War, Victory",
+    "location": "Found in the treasure room unlocked during The Treasure of Sharksmouth Mountain",
+    "power": 50
+  },
+  {
+    "name": "Kal-Sharok Abides",
+    "location": "Found due west after entering the Kal-Sharok Outpost in the Deep Roads during The Waiting Stone",
+    "power": 50
+  },
+  {
+    "name": "Lifeless Candlehop",
+    "location": "Found at the southern end of the covered walkway on a bench in the Memorial Gardens, Necropolis Halls",
+    "power": 50
+  },
+  {
+    "name": "Lost Sketchbook: Dragons",
+    "location": "Found on the upper platform in the eastern room of Gaspin Manor in the Hossberg Wetlands",
+    "power": 50
+  },
+  {
+    "name": "Lost Sketchbook: Horns",
+    "location": "• Found in a side room in the Training Grounds during A Warden's Best Friend <br> • Can be purchased from the Holden: Rank 3 for",
+    "power": 50
+  },
+  {
+    "name": "Lost Sketchbook: Nugs",
+    "location": "Found against a wall in a cell in the Darkspawn Dungeons, Deep Roads, during The Profane and the Lost",
+    "power": 50
+  },
+  {
+    "name": "Lost Sketchbook: Wings",
+    "location": "• Found in the Abandoned Construction Site below the bridge during A Warden's Best Friend <br> • Can be purchased from the Holden: Rank 3",
+    "power": 50
+  },
+  {
+    "name": "Lucky Anvil",
+    "location": "Found in the upper south-eastern outcrop of Kal-Sharok Outpost in the Deep Roads during The Waiting Stone",
+    "power": 50
+  },
+  {
+    "name": "Maferath's Embrace",
+    "location": "• Found at the end of the zipline in Bloodbath (quest) <br> • Found outside the Fallen Chantry in Treviso during Bloodbath <br> • Wisp merchants#Faction shop substitute (southwest stall) in The Crossroads for",
+    "power": 50
+  },
+  {
+    "name": "Maferath, the Betrayer",
+    "location": "Found south of the blighted tree in the Blighted Grove, Hossberg Wetlands",
+    "power": 50
+  },
+  {
+    "name": "Many-Limbed Statue",
+    "location": "Found in a locked room by the Temple of Andraste in Dock Town, accessed by jumping",
+    "power": 50
+  },
+  {
+    "name": "Mask of the First House",
+    "location": "Found in the south-western area of level 2 on a chess table in the Dellamorte Estates during A Murder of Crows (The Veilguard)",
+    "power": 50
+  },
+  {
+    "name": "Mask of the Last Talon",
+    "location": "Found on a table behind a couch in the northernmost room of level 1 in the Dellamorte Estates during A Murder of Crows",
+    "power": 50
+  },
+  {
+    "name": "Mask of Torrenti, Blight-Ender",
+    "location": "Found on a table against the western wall in the southern end of central room, level 1, of the Dellamorte Estates during A Murder of Crows",
+    "power": 50
+  },
+  {
+    "name": "Memento Mori",
+    "location": "Found in the room with two treasure chests in the Path of Sighs, Necropolis Halls",
+    "power": 50
+  },
+  {
+    "name": "Miner Key",
+    "location": "• Found in the Lyrium Cavern in the Deep Roads during the quest The Heart of the Titan <br> • Obtainable from Xenon the Antiquarian at the Black Emporium (The Veilguard) in Dock Town",
+    "power": 50
+  },
+  {
+    "name": "Miniature Tree",
+    "location": "Found in the Cascades, in a room containing a chest in the Necropolis Halls, the area becomes accessible after completing Walking the Graves",
+    "power": 50
+  },
+  {
+    "name": "Moon Gems",
+    "location": "Can be purchased from the Lorelei: Rank 3 for",
+    "power": 100
+  },
+  {
+    "name": "Mysterious Gem",
+    "location": "• Found in the hidden upstairs area of the Sanctum Halls, accessed by shooting a locked ladder during Blood of Arlathan <br> • Obtainable from Xenon the Antiquarian at the Black Emporium (The Veilguard) in Dock Town for",
+    "power": 50
+  },
+  {
+    "name": "Mythal's Grace",
+    "location": "Found in the Nest of the Ancients, The Crossroads, at the base of the path leading out of the arena",
+    "power": 200
+  },
+  {
+    "name": "News Scroll",
+    "location": "Found on the east side of The Cobbled Swan in Dock Town",
+    "power": 50
+  },
+  {
+    "name": "One Moment of Victory",
+    "location": "Found in the Safehouse, Dock Town after collecting all candlehop",
+    "power": 50
+  },
+  {
+    "name": "Open Book",
+    "location": "Unobtainable without mods",
+    "power": 50
+  },
+  {
+    "name": "Ordinary Pot",
+    "location": "Can be purchased from the Mateo: Rank 2 for",
+    "power": 50
+  },
+  {
+    "name": "Organ Jar",
+    "location": "Found in the room with a chest, unlocked by completing the meditation bell puzzle in the Memorial Gardens, Necropolis Halls",
+    "power": 50
+  },
+  {
+    "name": "Orlesian Masterwork Linen",
+    "location": "Found on the eastern side of the Dellamorte Cellar during A Murder of Crows (The Veilguard)",
+    "power": 50
+  },
+  {
+    "name": "Ornate Bottle",
+    "location": "Can be purchased from Keller at The Garden in Dock Town for",
+    "power": 50
+  },
+  {
+    "name": "Pall of the Unknown Magister",
+    "location": "• Found in the Anvallenim, Dock Town, behind breakable planks <br> • Obtainable from Xenon the Antiquarian in the Black Emporium (The Veilguard)",
+    "power": 100
+  },
+  {
+    "name": "Paragon Metez: The Champion",
+    "location": "• Found in the upper western area of the Reclamation Site: Halde Vaskar in the Deep Roads during The Waiting Stone <br> • Obtainable from Xenon the Antiquarian at the Black Emporium (The Veilguard) in Dock Town for",
+    "power": 50
+  },
+  {
+    "name": "Paragon Metez: The Reborn",
+    "location": "Found in the upper area accessed by stairs on the western side of the Lyrium Sanctum during The Waiting Stone",
+    "power": 50
+  },
+  {
+    "name": "Paragon Terez: The Guardian",
+    "location": "Can be purchased from Wisp merchants#Northeast stall in the Converged City, The Crossroads for",
+    "power": 50
+  },
+  {
+    "name": "Petrified Dragon's Egg",
+    "location": "Found in the vault of the Warden Castle on the Rivain Coast during The Warden Vault side quest",
+    "power": 50
+  },
+  {
+    "name": "Pillars of Kal-Sharok: Blood",
+    "location": "Can be purchased from Xenon the Antiquarian at The Black_Emporium_(The_Veilguard) in Dock Town for",
+    "power": 50
+  },
+  {
+    "name": "Pillars of Kal-Sharok: Memory",
+    "location": "Can be purchased from Xenon the Antiquarian at The Black Emporium in Dock Town for",
+    "power": 50
+  },
+  {
+    "name": "Pillars of Kal-Sharok: Stone",
+    "location": "Can be purchased from the Peddler merchant in Treviso's Grande Markets for",
+    "power": 100
+  },
+  {
+    "name": "Pillars of Kal-Sharok: Voice",
+    "location": "Can be purchased from either the Nutrition Specialist in Treviso or the Rag Picker in Dock Town for",
+    "power": 100
+  },
+  {
+    "name": "Pocket Frog",
+    "location": "Can be purchased from the Amylia: Rank 1 for",
+    "power": 50
+  },
+  {
+    "name": "Promise of Glory",
+    "location": "Found at an abandoned campsite in the Jagged Ruins, Arlathan Forest",
+    "power": 50
+  },
+  {
+    "name": "Public Warning",
+    "location": "• Found in the north-east alcove in the Path of Sighs, Necropolis Halls <br> • Found in the Grand Foyer of Blackthorne Manor during House of the Dead",
+    "power": 50
+  },
+  {
+    "name": "Pungent Perfume",
+    "location": "Can be purchased from the Peddler merchant in Treviso's Grande Markets for",
+    "power": 100
+  },
+  {
+    "name": "Qun on the Rocks",
+    "location": "Found against the wall just west of the half-submerged fast travel point in The Drowned District, Treviso",
+    "power": 50
+  },
+  {
+    "name": "Qunari Cup",
+    "location": "Found in the treasure room at the end of Dead Men Tell Some Tales",
+    "power": 50
+  },
+  {
+    "name": "Qunari Knife",
+    "location": "Found in the Lava Flows area during Taash's first personal quest, Fire on the Sands",
+    "power": 50
+  },
+  {
+    "name": "Qunari Mallet",
+    "location": "Found in the ruined house in the center of level 4, Cliff Climb, Rivain Coast",
+    "power": 50
+  },
+  {
+    "name": "Qunari Worked Pillar",
+    "location": "Found in the alcove, level 2, Cliff Climb, Rivain Coast",
+    "power": 50
+  },
+  {
+    "name": "Records of the Altus",
+    "location": "• Found in a room at the west of the Arcane Bridge during The Returned Cultist Case <br> • Obtainable from Xenon the Antiquarian at the Black Emporium (The Veilguard) in Dock Town",
+    "power": 50
+  },
+  {
+    "name": "Relief: Craft",
+    "location": "Found in a chest in the Blood Vault of the Ossuary during Sea of Blood.",
+    "power": 50
+  },
+  {
+    "name": "Relief: Labor",
+    "location": "Unobtainable without mods.",
+    "power": 50
+  },
+  {
+    "name": "Relief: Power",
+    "location": "Unobtainable without mods.",
+    "power": 50
+  },
+  {
+    "name": "Relief: Wealth",
+    "location": "Found in a chest in the Wharf Crossing South area of Dock Town.",
+    "power": 50
+  },
+  {
+    "name": "Remnant of Failure",
+    "location": "Found by heading south-west from the treasure chest during A Cage for Gods",
+    "power": 200
+  },
+  {
+    "name": "Remnant of Parting",
+    "location": "Found by heading east then south from the starting point during A Cage for Gods",
+    "power": 200
+  },
+  {
+    "name": "Remnant of Reflection",
+    "location": "Found by heading north-east from the treasure chest during A Cage for Gods",
+    "power": 200
+  },
+  {
+    "name": "Rider Figurine",
+    "location": "Found in a tower on level 4 of the Lava Caves, Rivain Coast",
+    "power": 50
+  },
+  {
+    "name": "Ring of the Warden Royal",
+    "location": "Found beside a treasure chest in the small room at Gaspin Manor, Hossberg Wetlands behind a breakable plank wall",
+    "power": 50
+  },
+  {
+    "name": "Ring of the Warden Survivor",
+    "location": "Found in the 'room' north-east of the Grey Hold fast travel point in the Hossberg Wetlands",
+    "power": 50
+  },
+  {
+    "name": "Ring of the Warden Thief",
+    "location": "FFound on a Warden corpse at the base of the large blight boil by the ballista on the Front Gate Wall during The Siege of Weisshaupt",
+    "power": 50
+  },
+  {
+    "name": "Scroll of Eternal Victory",
+    "location": "• Found in a storage area in the Undercity, Dock Town during The Soul of a City <br> • Wisp merchants#Faction shop substitute (southwest stall) in The Crossroads for",
+    "power": 50
+  },
+  {
+    "name": "Seal of House Laskar",
+    "location": "Can be purchased from the Crystal Merchant in Treviso's Grande Markets for",
+    "power": 200
+  },
+  {
+    "name": "Shifting Map",
+    "location": "Found in the Temple of Andraste, Dock Town by the chest in the lower courtyard, behind the magic barrier. The area requires Taash, Neve Gallus, and Lucanis Dellamorte's skills to access",
+    "power": 50
+  },
+  {
+    "name": "Sign of Shaper's Respite",
+    "location": "Found on a balcony, level 2, in the Heart and Central district of Treviso, passed through during A Slow Poison",
+    "power": 50
+  },
+  {
+    "name": "Silver Spoon",
+    "location": "Found in the Spectral Court, Necropolis Halls in the stone coffin opened by completing the brazier lighting puzzle for a wisp",
+    "power": 50
+  },
+  {
+    "name": "Strange Painting",
+    "location": "Found in the Cascades, Necropolis Halls in the room accessed via wisp",
+    "power": 50
+  },
+  {
+    "name": "Tears for the Griffons",
+    "location": "Found in the Warden camp in the Catacombs, Dock Town",
+    "power": 50
+  },
+  {
+    "name": "Templar's Ritual Kit",
+    "location": "Found in boat wreckage on the beach of the Winding Shoreline in the Rivain Coast",
+    "power": 50
+  },
+  {
+    "name": "Terrarium",
+    "location": "Can be purchased from the Vorgoth: Rank 4 for",
+    "power": 200
+  },
+  {
+    "name": "The Book of Ashes",
+    "location": "• Found in the north-west corner of the Swamp Road by the zipline, Hossberg Wetlands <br> • Found among books in the south-west alcove in the Library - Main Hall, during The Siege of Weisshaupt",
+    "power": 50
+  },
+  {
+    "name": "The Bull of Minrathous",
+    "location": "Found in Tidarion Tower, Dock Town",
+    "power": 50
+  },
+  {
+    "name": "The Cost of Harmony",
+    "location": "Found on the wall of the ruin in the Shadowy Grove, Arlathan Forest",
+    "power": 50
+  },
+  {
+    "name": "The Days of Death",
+    "location": "Found by a chest hidden behind a wall that can be blown up in the Reconstructed Ruins during Unwanted Guests",
+    "power": 50
+  },
+  {
+    "name": "The Desolation of Kal-Sharok",
+    "location": "• Found in the Summit Pathway, Isana Negat during The Eternal Hymn <br> • Obtainable from Xenon the Antiquarian at the Black Emporium (The Veilguard) in Dock Town for",
+    "power": 50
+  },
+  {
+    "name": "The Dragon's Decoy",
+    "location": "Found on a table in the High Security area in the Ossuary during the quest Sea of Blood",
+    "power": 50
+  },
+  {
+    "name": "The Dragon's Resolve",
+    "location": "• Can be purchased from the Lorelei: Rank 4 for <br> • Wisp merchants#Faction shop substitute (southwest stall) in The Crossroads for",
+    "power": 200
+  },
+  {
+    "name": "The Fallen Protector",
+    "location": "• Found on the balcony before the arena in the Nest of the Ancients, The Crossroads <br> • Found in the Stronghold Approach, Tearstone Island",
+    "power": 100
+  },
+  {
+    "name": "The Father of Retribution",
+    "location": "• Found behind a waterfall in Elvhenan's Haven, The Crossroads in the area unlocked by Gate of Parched Hopes <br> • Found in the Stronghold, Tearstone Island",
+    "power": 100
+  },
+  {
+    "name": "The Favored Bear",
+    "location": "Found in the Cliffside Boardwalk, Arlathan Forest during Through the Shadows",
+    "power": 50
+  },
+  {
+    "name": "The First",
+    "location": "Can be purchased from the Amylia: Rank 3 for",
+    "power": 200
+  },
+  {
+    "name": "The Hand Left",
+    "location": "Found in the Burnt Village treasure room during Slaying the Fangscorcher",
+    "power": 50
+  },
+  {
+    "name": "The Hand Right",
+    "location": "Found near the fast-travel beacon at Mystical Tower, Arlathan Forest",
+    "power": 50
+  },
+  {
+    "name": "The Heartstrings",
+    "location": "Found by the bed in the eastern bedroom, level 2, in the Dellamorte Estates during A Murder of Crows (The Veilguard)",
+    "power": 50
+  },
+  {
+    "name": "The Lady of Fortune",
+    "location": "Found on Beacon Island, The Crossroads in the area unlocked by completing The Heart of Corruption",
+    "power": 100
+  },
+  {
+    "name": "The Living Empire",
+    "location": "• Found beside the chest in the Deep Woods during Slaying the Fangscorcher <br> • Amylia",
+    "power": 50
+  },
+  {
+    "name": "The Long Night",
+    "location": "Found under a cart in the lower southern area of the Heights of Athim in The Crossroads",
+    "power": 100
+  },
+  {
+    "name": "The Mask of All Talons",
+    "location": "Found on a table under a large painting in the north end of the central room on level 1 in the Dellamorte Estates during A Murder of Crows (The Veilguard)",
+    "power": 50
+  },
+  {
+    "name": "The Master of Craft",
+    "location": "Found in the chamber where the revenant is battled in the Heights of Athim, The Crossroads",
+    "power": 100
+  },
+  {
+    "name": "The Means of Antiva",
+    "location": "• Found in a room under breakable containers at the far southern end of the Streets of Coin Financials, Treviso <br> • Wisp merchants#Faction shop substitute (southwest stall) in The Crossroads for",
+    "power": 50
+  },
+  {
+    "name": "The Mother of Halla",
+    "location": "Found on the south-west side path just before the stairs where Solas and Tarasahl first speak during the quest The Labs Below",
+    "power": 100
+  },
+  {
+    "name": "The Nature of Immortality of Nature of...",
+    "location": "• Found on the upper floor of the Artifact Vault in Arlathan Forest during Echoes of the Past <br> • Amylia: Rank 3 for",
+    "power": 50
+  },
+  {
+    "name": "The Northern Everywhere",
+    "location": "Found west of the fireplace in the Dellamorte Cellar during A Murder of Crows (The Veilguard)",
+    "power": 50
+  },
+  {
+    "name": "The Offer of Honor",
+    "location": "• Found on a raised platform with chimneys in the Streets of Coin Financials, Treviso during Bloodbath (quest) <br> • Wisp merchants#Faction shop substitute (southwest stall) in The Crossroads for",
+    "power": 50
+  },
+  {
+    "name": "The Ogre's Defeat",
+    "location": "Found on a desk in the Dark Water Gatehouse at Profane Weisshaupt in the Deep Roads during The Profane and the Lost",
+    "power": 50
+  },
+  {
+    "name": "The Privy's That Way",
+    "location": "Can be purchased from the Elf spirit merchant in the Converged City, The Crossroads for",
+    "power": 100
+  },
+  {
+    "name": "The Ravens of Antiva",
+    "location": "• Found in the Streets of Coin Financials, Treviso, level 2, by the special chest <br> • Wisp merchants#Faction shop substitute (southwest stall) in The Crossroads for",
+    "power": 50
+  },
+  {
+    "name": "The Shadow of Our Dragon",
+    "location": "Found on a ledge accessible with the Davrin's ability in Glandivalis Square, Dock Town",
+    "power": 50
+  },
+  {
+    "name": "The Shadow's Chance",
+    "location": "Found in the Chamber of the Unforged in the Hollow Belfry, Lower area of the Necropolis Halls",
+    "power": 50
+  },
+  {
+    "name": "The Silent Toad",
+    "location": "• Found near a pool of blood in the Waterworks, Dock Town during The Soul of a City <br> • Obtainable from the Wisp merchants#Faction shop substitute (southwest stall) in The Crossroads for",
+    "power": 50
+  },
+  {
+    "name": "The Taken Attuned",
+    "location": "Can be purchased from Drusilia in the Enchanter's Corridor, Dock Town for",
+    "power": 100
+  },
+  {
+    "name": "The Trickster Wolf",
+    "location": "Found in Elvhenan's Haven, The Crossroads by the ladder in the western area unlocked by completing the Gate of Faded Glories",
+    "power": 100
+  },
+  {
+    "name": "The Unspoken",
+    "location": "Found in the room with General Rathera in the Converged City, The Crossroads, accessible after completing Gate of Deep Sorrows quest",
+    "power": 100
+  },
+  {
+    "name": "The Veil Jumper's Puzzle",
+    "location": "Can be purchased from the Wisp merchants#Southeast stall in The Crossroads for",
+    "power": 50
+  },
+  {
+    "name": "The Way of Peace",
+    "location": "Found in a locked cell, accessed by smashing a red crystal after unlocking the Gate of Lost Ages in the Converged City in The Crossroads",
+    "power": 100
+  },
+  {
+    "name": "The Writ of Antivan Will",
+    "location": "Found in the south-east corner of the Fallen Chantry courtyard in Treviso during Bloodbath (quest)",
+    "power": 50
+  },
+  {
+    "name": "Thread Payment Records",
+    "location": "Found atop wooden trunks at Len's Cache in Dock Town during The Cobbled Swan Case",
+    "power": 50
+  },
+  {
+    "name": "Toothed Ornament",
+    "location": "Can be purchased from Xenon the Antiquarian at The Black_Emporium_(The_Veilguard) in Dock Town for",
+    "power": 200
+  },
+  {
+    "name": "Triumph We Will Not Allow",
+    "location": "• Can be purchased from the Lorelei: Rank 2 for <br> • Wisp merchants#Faction shop substitute (southwest stall) in The Crossroads",
+    "power": 100
+  },
+  {
+    "name": "Tyrdda Bright-Axe",
+    "location": "Found in the cave unlocked by the brazier puzzle in the Tide Flats, Rivain Coast",
+    "power": 50
+  },
+  {
+    "name": "Unseen",
+    "location": "Found in the area with camp beds in south-eastern outcrop of Kal-Sharok Outpost in the Deep Roads during The Waiting Stone",
+    "power": 50
+  },
+  {
+    "name": "Unwinding Box",
+    "location": "Can be purchased from the Amylia: Rank 3 for",
+    "power": 200
+  },
+  {
+    "name": "Veil Jumper Decorative Artifice",
+    "location": "Found in the southern central area of the Balcony Path by Mihlora's satchel during The Demon's Bargain",
+    "power": 50
+  },
+  {
+    "name": "Vial of the Vile",
+    "location": "• Found near a darkspawn corpse in the Streets of Coin Financials, Treviso <br> • Found on the rooftops of the Streets of Coin Financials in Treviso underneath two large breakable crates before the room where Aquila is found during Bloodbath (quest)",
+    "power": 50
+  },
+  {
+    "name": "Vibrant Quill",
+    "location": "Found in the room with a treasure chest in the Vault of the Beloved in the Necropolis Halls",
+    "power": 50
+  },
+  {
+    "name": "Vint-6 the Common Red",
+    "location": "Found beside the chest on the west edge of The Drowned District, Treviso",
+    "power": 50
+  },
+  {
+    "name": "Viper's Breath",
+    "location": "Found on the south-west Crow's Road Rooftops (outdoor area of the Cantori Diamond) in Treviso",
+    "power": 50
+  },
+  {
+    "name": "Voluminous Notes",
+    "location": "Found on a ledge in the Cascades in the Necropolis Halls",
+    "power": 50
+  },
+  {
+    "name": "Warden Improvisation",
+    "location": "Found next to a brazier in the Lavendel Barricade area of the Hossberg Wetlands slightly north-east from the exit to Lavendel",
+    "power": 50
+  },
+  {
+    "name": "Well-Loved Book",
+    "location": "• Can be purchased from Drusilia in the Enchanter's Corridor, Dock Town for <br> • Wisp merchants in The Crossroads",
+    "power": 100
+  },
+  {
+    "name": "Well-Loved Dye Bowl",
+    "location": "Found in the area due south of the Fen'Harel altar in the Lost Village, Hossberg Wetlands",
+    "power": 50
+  },
+  {
+    "name": "Well-Spun Thread",
+    "location": "Found in the western cabin in the Flooded Farmland, Hossberg Wetlands",
+    "power": 50
+  },
+  {
+    "name": "With First Hands",
+    "location": "Can be purchased from from Mistress Trella (after she is freed in Statuary, Fine Art, and Antaam, Part 1) for",
+    "power": 50
+  },
+  {
+    "name": "The Writ of Free Commerce",
+    "location": "Found just outside the room with a treasure chest in The Drowned District, Treviso",
+    "power": 50
+  },
+  {
+    "name": "The Writ of Freedom",
+    "location": "Found in Smuggler's Docks outside The Garden in Dock Town; requires Davrin's ability to destroy chains on ladder to access platform",
+    "power": 50
+  },
+  {
+    "name": "Written-Over Artwork",
+    "location": "Can be purchased from the Vorgoth: Rank 1 for",
+    "power": 50
+  }
+]

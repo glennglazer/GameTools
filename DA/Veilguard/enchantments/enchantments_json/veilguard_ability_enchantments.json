@@ -1,0 +1,242 @@
+[
+  {
+    "ability_name": "Universal",
+    "enchantment_1": "+25% Ability Critical Damage",
+    "enchantment_2": "+25% Ability Stagger",
+    "shop_rank": 5
+  },
+  {
+    "ability_name": "Driving Kick",
+    "enchantment_1": "Range +2m",
+    "enchantment_2": null,
+    "shop_rank": 5
+  },
+  {
+    "ability_name": "Titan Stomp",
+    "enchantment_1": "+75% Stagger",
+    "enchantment_2": "Up to 50% Bonus Ability Damage Based on Distance",
+    "shop_rank": 5
+  },
+  {
+    "ability_name": "Groundbreaker",
+    "enchantment_1": "+75% Damage vs Armor",
+    "enchantment_2": "+20% Range",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Bloody Advance",
+    "enchantment_1": "+1 Lances",
+    "enchantment_2": "+50% Explosion Radius",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Spectral Bulwark",
+    "enchantment_1": "+50% Radius",
+    "enchantment_2": "+1 Bounces/Deflection",
+    "shop_rank": 5
+  },
+  {
+    "ability_name": "Deadly Ground",
+    "enchantment_1": "+75% Ability Damage vs Armor",
+    "enchantment_2": "Gain Resistant Inside Radius",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Whirlwind",
+    "enchantment_1": "+15% Damage Each Second",
+    "enchantment_2": "+2 Second Duration",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Fury of the Forge",
+    "enchantment_1": "+1 Sword Dropped",
+    "enchantment_2": "+25% Burning Damage",
+    "shop_rank": 5
+  },
+  {
+    "ability_name": "Cleaving Strike",
+    "enchantment_1": "+75% Critical Damage",
+    "enchantment_2": "+20% Radius",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Grappling Spear",
+    "enchantment_1": "+100% Weakpoint Damage",
+    "enchantment_2": "Gain Deflected Impacts on Hit",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Reaper",
+    "enchantment_1": "Range +2 Meters",
+    "enchantment_2": "+50% Damage vs Low Health",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Heroic Leap",
+    "enchantment_1": "+50% Radius",
+    "enchantment_2": "+75% Critical Damage",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Blight Bane",
+    "enchantment_1": "Gain Resistant on Hit",
+    "enchantment_2": "+2 Clusters",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Static Strikes",
+    "enchantment_1": "50% Weapon Damage Applied to Ability",
+    "enchantment_2": null,
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Pilfer",
+    "enchantment_1": "+25% Healing Effectiveness",
+    "enchantment_2": "+50 Ultimate on Hit",
+    "shop_rank": 5
+  },
+  {
+    "ability_name": "Lightning Flask",
+    "enchantment_1": "+10% Damage per Hit",
+    "enchantment_2": "Radius +2m",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Explosive Trap",
+    "enchantment_1": "-25% Cooldown Duration",
+    "enchantment_2": "+15 Momentum on Hit",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Rain of Decay",
+    "enchantment_1": "200% First Hit Damage",
+    "enchantment_2": "+50% Duration",
+    "shop_rank": 5
+  },
+  {
+    "ability_name": "Reeling Bolt",
+    "enchantment_1": "+50% Stagger",
+    "enchantment_2": "+50% Radius",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Lightning Quiver",
+    "enchantment_1": "+75% Critical Damage",
+    "enchantment_2": "Apply Shocked on Hit",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Hurricane of Blades",
+    "enchantment_1": "+50% Final Hit Damage",
+    "enchantment_2": "+3 Hits",
+    "shop_rank": 5
+  },
+  {
+    "ability_name": "Explosive Daggers",
+    "enchantment_1": "+50% Stagger",
+    "enchantment_2": "Applies Bleeding on Hit",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Toxic Dash",
+    "enchantment_1": "+75% Critical Damage",
+    "enchantment_2": "Applies Necrosis on Hit",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "A Thousand Cuts",
+    "enchantment_1": "Gain Invulnerable on Use",
+    "enchantment_2": "+50% Damage on 3rd Hit",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Fortune's Turret",
+    "enchantment_1": "Gain Resistant on Use",
+    "enchantment_2": "+40% Attack Speed",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Storm's Path",
+    "enchantment_1": "+50% Stagger",
+    "enchantment_2": "Applies Shocked on Hit",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Arcane Shot",
+    "enchantment_1": "+75% Damage vs Armor",
+    "enchantment_2": "+50% Damage",
+    "shop_rank": 5
+  },
+  {
+    "ability_name": "Frost Nova",
+    "enchantment_1": "+75% Stagger",
+    "enchantment_2": "Apply Chilled on Hit",
+    "shop_rank": 5
+  },
+  {
+    "ability_name": "Ice Blast",
+    "enchantment_1": "+75% Critical Damage",
+    "enchantment_2": "Radius +2m",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Dark Squall",
+    "enchantment_1": "+75% Critical Damage",
+    "enchantment_2": "Radius +2m",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Chain Lightning",
+    "enchantment_1": "+75% Damage vs Barrier",
+    "enchantment_2": "+2 Added Chains",
+    "shop_rank": 5
+  },
+  {
+    "ability_name": "Tempest",
+    "enchantment_1": "+75% Damage vs Barrier",
+    "enchantment_2": "Radius +2m",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Storm Surge",
+    "enchantment_1": "Apply Shocked on Hit",
+    "enchantment_2": "Gain Shocking Weapons on Hit",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Wall of Fire",
+    "enchantment_1": "Gain Deflected Impacts on Cast",
+    "enchantment_2": "Range +2m",
+    "shop_rank": 5
+  },
+  {
+    "ability_name": "Meteor",
+    "enchantment_1": "+75% Damage vs Armor",
+    "enchantment_2": "+50% Damage",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Corrupted Ground",
+    "enchantment_1": "+50% Necrotic Resistance Inside Radius",
+    "enchantment_2": "+10% Life Leech",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Entropic Sphere",
+    "enchantment_1": "+100% Radius Growth",
+    "enchantment_2": "Gain Quickened on Cast",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Void Blade",
+    "enchantment_1": "+75% Damage while Shocking Weapons",
+    "enchantment_2": "Range +2m",
+    "shop_rank": 7
+  },
+  {
+    "ability_name": "Spirit Bomb",
+    "enchantment_1": "+50% Damage",
+    "enchantment_2": "+10% Leech",
+    "shop_rank": 7
+  }
+]

@@ -1,0 +1,3510 @@
+[
+  {
+    "name": "Bronze Branch",
+    "type": "Longbow",
+    "owner": "Bellara",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 62.9,
+    "damage_per_rarity": 7.55,
+    "damage_per_level": 8.16,
+    "maximum_damage": 175.0,
+    "stagger_start": 70.0,
+    "stagger_per_rarity": 10.5,
+    "stagger_per_level": 14.0,
+    "maximum_stagger": 252.0,
+    "effects": {
+      "Effect 1": "Attack My Target applies Shocked vs. Fade-Touched enemies (30-second cooldown)",
+      "Effect 2": "The entire party deals +25% damage vs. Fade-Touched enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Starting equipment",
+      "Chest in Arlathan Forest's Jagged Ruins area"
+    ]
+  },
+  {
+    "name": "Concentration",
+    "type": "Longbow",
+    "owner": "Bellara",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 85.85,
+    "damage_per_rarity": 10.3,
+    "damage_per_level": 5.86,
+    "maximum_damage": 186.0,
+    "stagger_start": 40.0,
+    "stagger_per_rarity": 6.0,
+    "stagger_per_level": 8.0,
+    "maximum_stagger": 144.0,
+    "effects": {
+      "Effect 1": "Attack My Target applies Vulnerability to Electric damage (30-second cooldown)",
+      "Effect 2": "Electric Vulnerability is now 25% more effective",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Veil Jumpers Faction Shop: Rank 1"
+    ]
+  },
+  {
+    "name": "Storm",
+    "type": "Longbow",
+    "owner": "Bellara",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 86.7,
+    "damage_per_rarity": 10.4,
+    "damage_per_level": 5.78,
+    "maximum_damage": 187.0,
+    "stagger_start": 65.0,
+    "stagger_per_rarity": 9.75,
+    "stagger_per_level": 13.0,
+    "maximum_stagger": 234.0,
+    "effects": {
+      "Effect 1": "Attack My Target deals +50% Barrier damage",
+      "Effect 2": "Deals as burst of Electric damage to all nearby enemies if this attack breaks its target's Barrier",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest during In Entropy's Grasp",
+      "Chest during The Forest of Spirits"
+    ]
+  },
+  {
+    "name": "Veil Piercer",
+    "type": "Longbow",
+    "owner": "Bellara",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 77.35,
+    "damage_per_rarity": 9.28,
+    "damage_per_level": 6.71,
+    "maximum_damage": 182.0,
+    "stagger_start": 83.0,
+    "stagger_per_rarity": 12.45,
+    "stagger_per_level": 16.6,
+    "maximum_stagger": 299.0,
+    "effects": {
+      "Effect 1": "Attack My Target deals 50 Electric damage to nearby enemies (30 second cooldown)",
+      "Effect 2": "Apply Shocked to enemies hit by this burst if it hit 3 or more enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Novelty Sword Dealer in Treviso",
+      "Enemy drop during The Plight of the Veil Jumpers"
+    ]
+  },
+  {
+    "name": "Assan's Fury",
+    "type": "Heater",
+    "owner": "Davrin",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 60.0,
+    "damage_per_rarity": 7.2,
+    "damage_per_level": 15.0,
+    "maximum_damage": 239.0,
+    "stagger_start": 107.0,
+    "stagger_per_rarity": 16.05,
+    "stagger_per_level": 21.4,
+    "maximum_stagger": 386.0,
+    "effects": {
+      "Effect 1": "Also gain [Flaming, Shocking, Necrotic] Weapons whenever you gain Rally Party",
+      "Effect 2": "Your [Flaming, Shocking, Necrotic] Weapons damage and duration are increased by +25%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Adal (before The Siege of Weisshaupt) otherwise Grey Wardens Faction Shop: Rank 1"
+    ]
+  },
+  {
+    "name": "Blight Killer",
+    "type": "Longsword",
+    "owner": "Davrin",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 86.0,
+    "damage_per_rarity": 10.32,
+    "damage_per_level": 11.4,
+    "maximum_damage": 242.0,
+    "stagger_start": 83.0,
+    "stagger_per_rarity": 12.45,
+    "stagger_per_level": 16.6,
+    "maximum_stagger": 299.0,
+    "effects": {
+      "Effect 1": "Attack My Target applies Vulnerability to Fire damage (30-second cooldown)",
+      "Effect 2": "Vulnerability to Fire damage is increased by +25%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Enemy drop during A Warden's Best Friend",
+      "Grey Wardens Faction Shop: Rank 3"
+    ]
+  },
+  {
+    "name": "Grey Edge",
+    "type": "Longsword",
+    "owner": "Davrin",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 76.0,
+    "damage_per_rarity": 9.12,
+    "damage_per_level": 12.4,
+    "maximum_damage": 237.0,
+    "stagger_start": 70.0,
+    "stagger_per_rarity": 10.5,
+    "stagger_per_level": 14.0,
+    "maximum_stagger": 252.0,
+    "effects": {
+      "Effect 1": "Attack My Target applies Burning vs. Darkspawn (30-second cooldown)",
+      "Effect 2": "The entire party deals +25% damage vs. Darkspawn",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Starting equipment",
+      "Clara in the Hossberg Wetlands."
+    ]
+  },
+  {
+    "name": "Griffon's Talon",
+    "type": "Longsword",
+    "owner": "Davrin",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 96.0,
+    "damage_per_rarity": 11.52,
+    "damage_per_level": 10.4,
+    "maximum_damage": 247.0,
+    "stagger_start": 77.0,
+    "stagger_per_rarity": 11.55,
+    "stagger_per_level": 15.4,
+    "maximum_stagger": 278.0,
+    "effects": {
+      "Effect 1": "Attack My Target deals +50% Armor damage",
+      "Effect 2": "Deal 250 Fire damage to all nearby enemies if this attack breaks its target's Armor",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Grey Wardens Faction Shop Holden",
+      "Chest in Hossberg Wetlands' Gaspin Manor"
+    ]
+  },
+  {
+    "name": "Reforged Bulwark",
+    "type": "Heater",
+    "owner": "Davrin",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 55.0,
+    "damage_per_rarity": 6.6,
+    "damage_per_level": 15.5,
+    "maximum_damage": 237.0,
+    "stagger_start": 100.0,
+    "stagger_per_rarity": 15.0,
+    "stagger_per_level": 20.0,
+    "maximum_stagger": 360.0,
+    "effects": {
+      "Effect 1": "Attack My Target applies Taunted: does not affect some of the strongest boss enemies",
+      "Effect 2": "Davrin deals +50% Stagger vs. Taunted enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Starting equipment",
+      "Chest during The Profane and the Lost"
+    ]
+  },
+  {
+    "name": "Warden's Shell",
+    "type": "Heater",
+    "owner": "Davrin",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 59.0,
+    "damage_per_rarity": 7.08,
+    "damage_per_level": 15.1,
+    "maximum_damage": 239.0,
+    "stagger_start": 124.0,
+    "stagger_per_rarity": 18.6,
+    "stagger_per_level": 24.8,
+    "maximum_stagger": 447.0,
+    "effects": {
+      "Effect 1": "+25% Stagger",
+      "Effect 2": "Whenever an enemy becomes Staggered, you heal for 2% of your health",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Grey Wardens faction shop: Rank 4",
+      "Chest in Hossberg Wetlands' Castle Gates"
+    ]
+  },
+  {
+    "name": "Winged Wall",
+    "type": "Heater",
+    "owner": "Davrin",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 76.0,
+    "damage_per_rarity": 9.12,
+    "damage_per_level": 13.4,
+    "maximum_damage": 247.0,
+    "stagger_start": 97.0,
+    "stagger_per_rarity": 14.55,
+    "stagger_per_level": 19.4,
+    "maximum_stagger": 350.0,
+    "effects": {
+      "Effect 1": "+25% damage vs. Overwhelmed enemies",
+      "Effect 2": "Staggering an Overwhelmed enemy applies Overwhelmed to another nearby enemy",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Clara in the Hossberg Wetlands",
+      "Chest in Hossberg Wetlands' Solitude's Edge"
+    ]
+  },
+  {
+    "name": "Death's Beacon",
+    "type": "Arcane Stave",
+    "owner": "Emmrich",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 139.7,
+    "damage_per_rarity": 10.7,
+    "damage_per_level": 11.3,
+    "maximum_damage": 275.0,
+    "stagger_start": 67.0,
+    "stagger_per_rarity": 10.05,
+    "stagger_per_level": 13.4,
+    "maximum_stagger": 242.0,
+    "effects": {
+      "Effect 1": "Attack My Target applies Necrosis vs. Demons and Undead (30-second cooldown)",
+      "Effect 2": "The entire party deals +25% damage vs. Demons and Undead",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Starting equipment for Emmrich",
+      "Chest during The Sacrifice of Souls"
+    ]
+  },
+  {
+    "name": "Guardian of the Abyss",
+    "type": "Arcane Stave",
+    "owner": "Emmrich",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 207.9,
+    "damage_per_rarity": 16.9,
+    "damage_per_level": 5.1,
+    "maximum_damage": 293.0,
+    "stagger_start": 64.0,
+    "stagger_per_rarity": 9.6,
+    "stagger_per_level": 12.8,
+    "maximum_stagger": 231.0,
+    "effects": {
+      "Effect 1": "Attack My Target deals +50% damage vs. health",
+      "Effect 2": "You heal for 5% of your maximum health when Attack My Target brings enemies to Low Health",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest reward for completing Where the Dead Must Go",
+      "Mourn Watch Faction Shop: Rank 3"
+    ]
+  },
+  {
+    "name": "The Dying Wish",
+    "type": "Arcane Stave",
+    "owner": "Emmrich",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 166.1,
+    "damage_per_rarity": 13.1,
+    "damage_per_level": 8.9,
+    "maximum_damage": 282.0,
+    "stagger_start": 80.0,
+    "stagger_per_rarity": 12.0,
+    "stagger_per_level": 16.0,
+    "maximum_stagger": 288.0,
+    "effects": {
+      "Effect 1": "Attack My Target deals 100 Necrotic damage to nearby enemies (30-second cooldown)",
+      "Effect 2": "Apply Necrosis on hit if Attack My Target damaged 3 or more enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest in Necropolis Halls' Chamber of the Unforged",
+      "Chest in Necropolis Halls' Hollow Belfry, Upper section"
+    ]
+  },
+  {
+    "name": "The Hermetic Pendulum",
+    "type": "Arcane Stave",
+    "owner": "Emmrich",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 134.2,
+    "damage_per_rarity": 10.2,
+    "damage_per_level": 11.8,
+    "maximum_damage": 273.0,
+    "stagger_start": 91.0,
+    "stagger_per_rarity": 13.65,
+    "stagger_per_level": 18.2,
+    "maximum_stagger": 328.0,
+    "effects": {
+      "Effect 1": "Attack My Target applies Vulnerability to Necrotic damage (30-second cooldown)",
+      "Effect 2": "Vulnerability to Necrotic damage is increased by 50%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Mourn Watch Faction Shop: Rank 1",
+      "Chest during House of the Dead"
+    ]
+  },
+  {
+    "name": "Mayhem",
+    "type": "Shortbow",
+    "owner": "Lace",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 129.2,
+    "damage_per_rarity": 15.5,
+    "damage_per_level": 4.25,
+    "maximum_damage": 234.0,
+    "stagger_start": 78.0,
+    "stagger_per_rarity": 11.7,
+    "stagger_per_level": 15.6,
+    "maximum_stagger": 281.0,
+    "effects": {
+      "Effect 1": "Attack My Target deals +300% damage the first time it is used during an encounter",
+      "Effect 2": "This attack is also as likely as possible to disrupt the target",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Veil Jumpers Faction Shop: Rank 1",
+      "Chest during Through the Shadows"
+    ]
+  },
+  {
+    "name": "Mayhem in Gold",
+    "type": "Shortbow",
+    "owner": "Lace",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 90.5,
+    "damage_per_rarity": 10.91,
+    "damage_per_level": 5.35,
+    "maximum_damage": 189.0,
+    "stagger_start": 82.0,
+    "stagger_per_rarity": 12.3,
+    "stagger_per_level": 16.4,
+    "maximum_stagger": 296.0,
+    "effects": {
+      "Effect 1": "Attack My Target deals +50% Stagger",
+      "Effect 2": "Staggering an enemy with this attack grants Harding's next Ability +25% damage",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest during The Waiting Stone",
+      "Andreas in the Hossberg Wetlands"
+    ]
+  },
+  {
+    "name": "My Regards",
+    "type": "Shortbow",
+    "owner": "Lace",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 119.85,
+    "damage_per_rarity": 14.38,
+    "damage_per_level": 4.25,
+    "maximum_damage": 220.0,
+    "stagger_start": 46.0,
+    "stagger_per_rarity": 6.9,
+    "stagger_per_level": 9.2,
+    "maximum_stagger": 166.0,
+    "effects": {
+      "Effect 1": "Attack My Target deals +300% damage vs. Staggered enemies",
+      "Effect 2": "+25% Staggered duration",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Quest reward for completing The Singing Blade",
+      "Chest in Necropolis Halls' Chamber of the Unforged",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Old Reliable",
+    "type": "Shortbow",
+    "owner": "Lace",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 80.75,
+    "damage_per_rarity": 9.69,
+    "damage_per_level": 6.37,
+    "maximum_damage": 184.0,
+    "stagger_start": 33.0,
+    "stagger_per_rarity": 4.95,
+    "stagger_per_level": 6.6,
+    "maximum_stagger": 119.0,
+    "effects": {
+      "Effect 1": "Attack My Target deals +50% damage vs. health.",
+      "Effect 2": "The entire party deals +25% Ranged damage",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest during The Heart of the Titan"
+    ]
+  },
+  {
+    "name": "Balanced Epee",
+    "type": "Rapier",
+    "owner": "Lucanis",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 142.0,
+    "damage_per_rarity": 14.2,
+    "damage_per_level": 5.0,
+    "maximum_damage": 249.0,
+    "stagger_start": 57.0,
+    "stagger_per_rarity": 8.55,
+    "stagger_per_level": 11.4,
+    "maximum_stagger": 206.0,
+    "effects": {
+      "Effect 1": "Attack My Target applies Bleeding vs. Mages",
+      "Effect 2": "The entire party deals +25% damage vs. Mages",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Starting equipment for Lucanis",
+      "Chest during A Murder of Crows"
+    ]
+  },
+  {
+    "name": "Butcher's Screw",
+    "type": "Rapier",
+    "owner": "Lucanis",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 154.0,
+    "damage_per_rarity": 15.4,
+    "damage_per_level": 5.0,
+    "maximum_damage": 266.0,
+    "stagger_start": 61.0,
+    "stagger_per_rarity": 9.15,
+    "stagger_per_level": 12.2,
+    "maximum_stagger": 220.0,
+    "effects": {
+      "Effect 1": "Attack My Target applies Vulnerability to Necrotic damage",
+      "Effect 2": "Vulnerability to Necrotic damage is increased by 50%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest in Treviso's Drowned District",
+      "Chest during A Murder of Crows"
+    ]
+  },
+  {
+    "name": "Crowkeeper",
+    "type": "Dagger",
+    "owner": "Lucanis",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 151.0,
+    "damage_per_rarity": 15.1,
+    "damage_per_level": 5.0,
+    "maximum_damage": 262.0,
+    "stagger_start": 59.0,
+    "stagger_per_rarity": 8.85,
+    "stagger_per_level": 11.8,
+    "maximum_stagger": 213.0,
+    "effects": {
+      "Effect 1": "With Lucanis in the party, your Critical Ability hits apply Bleeding",
+      "Effect 2": "If the enemy is at maximum Bleeding stacks, they are also afflicted with Necrosis",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Antivan Crows Faction Shop: Rank 1",
+      "Reward for completing Coffee with the Crows"
+    ]
+  },
+  {
+    "name": "Gods' Foil",
+    "type": "Rapier",
+    "owner": "Lucanis",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 138.0,
+    "damage_per_rarity": 13.8,
+    "damage_per_level": 5.0,
+    "maximum_damage": 244.0,
+    "stagger_start": 78.0,
+    "stagger_per_rarity": 11.7,
+    "stagger_per_level": 15.6,
+    "maximum_stagger": 281.0,
+    "effects": {
+      "Effect 1": "Attack My Target has +50% Penetration",
+      "Effect 2": "Enemies already Afflicted with Bleeding gain another stack",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest during Sea of Blood",
+      "Antivan Crows Faction Shop: Rank 3"
+    ]
+  },
+  {
+    "name": "Rialto",
+    "type": "Rapier",
+    "owner": "Lucanis",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 168.0,
+    "damage_per_rarity": 16.8,
+    "damage_per_level": 5.0,
+    "maximum_damage": 286.0,
+    "stagger_start": 41.0,
+    "stagger_per_rarity": 6.15,
+    "stagger_per_level": 8.2,
+    "maximum_stagger": 148.0,
+    "effects": {
+      "Effect 1": "Attack My Target deals +100% damage vs. enemies at High Health",
+      "Effect 2": "Lucanis deals +100% damage from any source if the target has not been injured yet",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Antivan Crows Faction Shop: Rank 3",
+      "Chest in Treviso's Drowned District"
+    ]
+  },
+  {
+    "name": "Slender Dagger",
+    "type": "Dagger",
+    "owner": "Lucanis",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 114.0,
+    "damage_per_rarity": 11.4,
+    "damage_per_level": 5.6,
+    "maximum_damage": 216.0,
+    "stagger_start": 66.0,
+    "stagger_per_rarity": 9.9,
+    "stagger_per_level": 13.2,
+    "maximum_stagger": 238.0,
+    "effects": {
+      "Effect 1": "Lucanis's Ability cooldowns are reduced by 10%",
+      "Effect 2": "Your other companion's cooldowns are reduced by 10 seconds whenever Lucanis's Abilities defeat an enemy",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Starting equipment for Lucanis",
+      "Novelty Sword Dealer in Treviso"
+    ]
+  },
+  {
+    "name": "Trevisan Poignard",
+    "type": "Dagger",
+    "owner": "Lucanis",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 202.0,
+    "damage_per_rarity": 20.2,
+    "damage_per_level": 5.0,
+    "maximum_damage": 333.0,
+    "stagger_start": 48.0,
+    "stagger_per_rarity": 7.2,
+    "stagger_per_level": 9.6,
+    "maximum_stagger": 173.0,
+    "effects": {
+      "Effect 1": "Using Lucanis's Abilities grants you +10% Ultimate",
+      "Effect 2": "Using Lucanis's Abilities increases your Ultimate damage by 50% for 5 seconds",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Antivan Crows Faction Shop: Rank 4",
+      "Chest in The Crossroads Elvhenan's Haven"
+    ]
+  },
+  {
+    "name": "Scepter of Shadows",
+    "type": "Scepter",
+    "owner": "Neve",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 110.0,
+    "damage_per_rarity": 11.0,
+    "damage_per_level": 4.0,
+    "maximum_damage": 194.0,
+    "stagger_start": 30.0,
+    "stagger_per_rarity": 4.5,
+    "stagger_per_level": 6.0,
+    "maximum_stagger": 108.0,
+    "effects": {
+      "Effect 1": "Attack My Target deals +50% Barrier damage",
+      "Effect 2": "Deals 200 Cold damage to all nearby enemies if this attack breaks its target's Barrier",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Shadow Dragons Faction Shop: Rank 1",
+      "Chest in Dock Town's Central Market"
+    ]
+  },
+  {
+    "name": "Serpent's Tail",
+    "type": "Scepter",
+    "owner": "Neve",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 94.0,
+    "damage_per_rarity": 9.4,
+    "damage_per_level": 5.6,
+    "maximum_damage": 188.0,
+    "stagger_start": 65.0,
+    "stagger_per_rarity": 9.75,
+    "stagger_per_level": 13.0,
+    "maximum_stagger": 224.0,
+    "effects": {
+      "Effect 1": "Attack My Target deals 50 Cold damage to nearby enemies",
+      "Effect 2": "Apply Chilled to enemies hit by this burst if it hit 3 or more enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest during The Waiting Stone",
+      "Quest reward for completing The Local Hero or The Returned Cultist Case"
+    ]
+  },
+  {
+    "name": "Snake's Eye",
+    "type": "Scepter",
+    "owner": "Neve",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 73.0,
+    "damage_per_rarity": 7.3,
+    "damage_per_level": 7.7,
+    "maximum_damage": 180.0,
+    "stagger_start": 40.0,
+    "stagger_per_rarity": 6.0,
+    "stagger_per_level": 80.0,
+    "maximum_stagger": 144.0,
+    "effects": {
+      "Effect 1": "Attack My Target applies Chilled vs. Venatori enemies",
+      "Effect 2": "The entire party deals +25% damage vs. Venatori enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Starting equipment for Neve",
+      "Chest in Dock Town's Abandoned Meats Shop"
+    ]
+  },
+  {
+    "name": "Winged Locus",
+    "type": "Scepter",
+    "owner": "Neve",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 154.0,
+    "damage_per_rarity": 15.4,
+    "damage_per_level": 4.0,
+    "maximum_damage": 256.0,
+    "stagger_start": 58.0,
+    "stagger_per_rarity": 8.7,
+    "stagger_per_level": 11.6,
+    "maximum_stagger": 209.0,
+    "effects": {
+      "Effect 1": "Attack My Target makes targets Vulnerable to Cold damage",
+      "Effect 2": "Vulnerability to Cold damage is increased by +25%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest below Dock Town's Razikale's Walk",
+      "Chest in Dock Town's Back Alley"
+    ]
+  },
+  {
+    "name": "Acolyte's Staff",
+    "type": "Arcane Stave",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 40.0,
+    "damage_per_rarity": null,
+    "damage_per_level": 12.0,
+    "maximum_damage": 160.0,
+    "stagger_start": 10.0,
+    "stagger_per_rarity": null,
+    "stagger_per_level": 2.0,
+    "maximum_stagger": 30.0,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Given at the start of the game"
+    ]
+  },
+  {
+    "name": "Andruil's Chord",
+    "type": "Longbow",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 179.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Antivan Rapier",
+    "type": "Longsword",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 96.05,
+    "damage_per_rarity": 9.61,
+    "damage_per_level": 4.84,
+    "maximum_damage": 183.0,
+    "stagger_start": 107.0,
+    "stagger_per_rarity": 16.05,
+    "stagger_per_level": 21.4,
+    "maximum_stagger": 386.0,
+    "effects": {
+      "Effect 1": "+15% Necrotic Resistance",
+      "Effect 2": "+15% Necrotic damage",
+      "Effect 3": "Critical hits apply Necrosis if not already applied",
+      "Effect 4": "Whenever Necrosis is applied to a target, instead of an affliction deal 100 Necrotic damage in an area around them"
+    },
+    "acquisition": [
+      "Antivan Crows Faction Shop: Rank 2",
+      "Chest in Treviso's Streets of Coin Financials",
+      "Chest during A Slow Poison",
+      "Chest during Bloodbath",
+      "Quest reward for completing For the Love of Treviso"
+    ]
+  },
+  {
+    "name": "Anvil Breaker",
+    "type": "Maul",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 87.0,
+    "damage_per_rarity": 11.31,
+    "damage_per_level": 18.3,
+    "maximum_damage": 316.0,
+    "stagger_start": 165.0,
+    "stagger_per_rarity": 24.75,
+    "stagger_per_level": 33.0,
+    "maximum_stagger": 594.0,
+    "effects": {
+      "Effect 1": "+25% Stagger",
+      "Effect 2": "+20% damage with Charged Heavy attacks",
+      "Effect 3": "+50% damage vs. Overwhelmed enemies",
+      "Effect 4": "+50% Staggered duration"
+    },
+    "acquisition": [
+      "Chest in Dock Town's Smuggler's Docks",
+      "Shadow Dragons Faction Shop: Rank 3",
+      "Wisp merchant for the Shadow Dragons",
+      "Reward for completing Unwelcome Guests",
+      "Chest in Dock Town's Lower Chambers of the Chantry",
+      "Chest during The Soul of a City",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Arainai's Talon",
+    "type": "Longsword",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 180.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Archon's Gaze",
+    "type": "Elemental Stave",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 150.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Audacity",
+    "type": "Broadsword",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 192.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Azure Bow",
+    "type": "Shortbow",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 79.05,
+    "damage_per_rarity": 9.49,
+    "damage_per_level": 6.54,
+    "maximum_damage": 183.0,
+    "stagger_start": 45.0,
+    "stagger_per_rarity": 6.75,
+    "stagger_per_level": 9.0,
+    "maximum_stagger": 162.0,
+    "effects": {
+      "Effect 1": "+25% Hipfire damage",
+      "Effect 2": "+4 maximum Arrows",
+      "Effect 3": "This Bow does not lose accuracy",
+      "Effect 4": "+4% Bow damage per maximum Arrows capacity"
+    },
+    "acquisition": [
+      "Chest in Rivain Coast's Warden Castle",
+      "Chest during Bloodbath",
+      "Chest in Hossberg Wetlands's Solitude's Edge",
+      "Chest in Rivain Coast's Lava Caves (The Treasure of Sharksmouth Mountain)",
+      "Chest in Rivain Coast's Winding Shoreline (Dead Men Tell Some Tales)"
+    ]
+  },
+  {
+    "name": "Bandit's Bulwark",
+    "type": "Heater",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 92.0,
+    "damage_per_rarity": 11.04,
+    "damage_per_level": 11.8,
+    "maximum_damage": 255.0,
+    "stagger_start": 155.0,
+    "stagger_per_rarity": 23.25,
+    "stagger_per_level": 31.0,
+    "maximum_stagger": 558.0,
+    "effects": {
+      "Effect 1": "+20% Heavy attack damage",
+      "Effect 2": "+25% damage vs. Armor",
+      "Effect 3": "Gain Immovable when breaking an enemy's Armor",
+      "Effect 4": "Gain 50% penetration while Immovable is active"
+    },
+    "acquisition": [
+      "Mourn Watch Faction Shop: Rank 3",
+      "Chest in Necropolis Halls' Cascades",
+      "Enemy drop during Hauntings: Restless Dreams",
+      "Chest in Necropolis Halls' Chamber of the Unforged"
+    ]
+  },
+  {
+    "name": "Barbed Longsword",
+    "type": "Rapier",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 71.0,
+    "damage_per_rarity": 7.1,
+    "damage_per_level": 9.9,
+    "maximum_damage": 199.0,
+    "stagger_start": 69.0,
+    "stagger_per_rarity": 10.35,
+    "stagger_per_level": 13.8,
+    "maximum_stagger": 249.0,
+    "effects": {
+      "Effect 1": "+25% Stagger",
+      "Effect 2": "Light attacks deal bonus damage based on the enemy's Stagger meter",
+      "Effect 3": "Enemies hit with this weapon take twice as long to regenerate their Stagger",
+      "Effect 4": "Gain 50 Momenum on successful Takedown"
+    },
+    "acquisition": [
+      "Chest in Dock Town's Temple Courtyard",
+      "Alis in Dock Town",
+      "Shadow Dragons Faction Shop: Rank 1",
+      "Wisp merchant for the Shadow Dragons",
+      "Chest in Dock Town's Lens' Cache",
+      "Chest during The Soul of a City",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Battered Bow",
+    "type": "Shortbow",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 36.55,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": 37.0,
+    "stagger_start": 4.0,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": 4.0,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Given at the start of the game to a rogue Rook"
+    ]
+  },
+  {
+    "name": "Bloodletter's Twinblade",
+    "type": "Longsword",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 114.0,
+    "damage_per_rarity": 11.4,
+    "damage_per_level": 5.6,
+    "maximum_damage": 216.0,
+    "stagger_start": 40.0,
+    "stagger_per_rarity": 6.0,
+    "stagger_per_level": 8.0,
+    "maximum_stagger": 144.0,
+    "effects": {
+      "Effect 1": "+30% Charged attack damage",
+      "Effect 2": "Apply Bleeding on Charged attacks while at maximum Momentum",
+      "Effect 3": "+50% increased Momentum generation and Stagger vs. Bleeding enemies",
+      "Effect 4": "When Bleeding enemies attack, you do not lose Momentum or Adrenaline"
+    },
+    "acquisition": [
+      "Chest during Sea of Blood",
+      "Antivan Crows Faction Shop: Rank 3",
+      "Novelty Sword Dealer in Treviso",
+      "Quest reward for completing The Siege of Weisshaupt",
+      "Quest reward for completing For Gold and Glory",
+      "Chest during Bloodbath"
+    ]
+  },
+  {
+    "name": "Brute Hammer",
+    "type": "Maul",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 250.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Captain's Heater",
+    "type": "Heater",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 76.0,
+    "damage_per_rarity": 9.12,
+    "damage_per_level": 13.4,
+    "maximum_damage": 247.0,
+    "stagger_start": 135.0,
+    "stagger_per_rarity": 20.25,
+    "stagger_per_level": 27.0,
+    "maximum_stagger": 486.0,
+    "effects": {
+      "Effect 1": "+30 Defense",
+      "Effect 2": "+100 Health",
+      "Effect 3": "+10% Resistances",
+      "Effect 4": "Weapon damage is increased by 15% of the sum of all your Resistances"
+    },
+    "acquisition": [
+      "Chest during A Warden's Best Friend",
+      "Hossberg Wetlands - Flooded Farmlands (during Something Wrong)",
+      "Hossberg Wetlands - Clara",
+      "Chest during The Siege of Weisshaupt - First Gate Wall",
+      "Grey Wardens Faction Shop: Rank 2",
+      "Enemy drop during Something's Coming",
+      "Chest during The Profane and the Lost"
+    ]
+  },
+  {
+    "name": "Casket Sharp",
+    "type": "Great Axe",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 325.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Chilled Grasp",
+    "type": "Elemental Orb",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 73.0,
+    "damage_per_rarity": 7.3,
+    "damage_per_level": 8.7,
+    "maximum_damage": 190.0,
+    "stagger_start": 52.0,
+    "stagger_per_rarity": 7.8,
+    "stagger_per_level": 10.4,
+    "maximum_stagger": 188.0,
+    "effects": {
+      "Effect 1": "+30 Defense",
+      "Effect 2": "+25% Cold Resistance",
+      "Effect 3": "Perfect Dodge applies Chilled to nearby enemies",
+      "Effect 4": "+70 Defense vs. Chilled enemies"
+    },
+    "acquisition": [
+      "Chest during A Warden's Best Friend",
+      "Chest during The Siege of Weisshaupt",
+      "Grey Wardens faction shop: Rank 3",
+      "Chest during The Profane and the Lost"
+    ]
+  },
+  {
+    "name": "Cold Steel",
+    "type": "Longsword",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 73.95,
+    "damage_per_rarity": 7.4,
+    "damage_per_level": 7.05,
+    "maximum_damage": 175.0,
+    "stagger_start": 92.0,
+    "stagger_per_rarity": 13.8,
+    "stagger_per_level": 18.4,
+    "maximum_stagger": 332.0,
+    "effects": {
+      "Effect 1": "+15% Cold Resistance",
+      "Effect 2": "Your bonus Necrotic damage is added to this weapon",
+      "Effect 3": "Charged attacks apply Chilled",
+      "Effect 4": "Necrosis also applies Frozen to Chilled enemies"
+    },
+    "acquisition": [
+      "Shadow Dragons Faction Shop: Rank 4",
+      "Chest in Hossberg Wetlands' Cavernous Tunnels",
+      "Chest in Lighthouse",
+      "Chest during Slaying the Fangscorcher",
+      "Black Emporium",
+      "Chest during The Soul of a City"
+    ]
+  },
+  {
+    "name": "Cordova's Toothpick",
+    "type": "Saber",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 30.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Cryptwood Bow",
+    "type": "Shortbow",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 80.75,
+    "damage_per_rarity": 9.69,
+    "damage_per_level": 6.37,
+    "maximum_damage": 184.0,
+    "stagger_start": 45.0,
+    "stagger_per_rarity": 6.75,
+    "stagger_per_level": 9.0,
+    "maximum_stagger": 162.0,
+    "effects": {
+      "Effect 1": "Deal +40 added Necrotic damage",
+      "Effect 2": "+20% damage vs. enemies suffering from Necrosis",
+      "Effect 3": "Weakpoint hits apply Necrosis",
+      "Effect 4": "Necrosis stacks now increase in potency by an additional 20% per stack"
+    },
+    "acquisition": [
+      "Chest in Necropolis Halls' Hollow Belfry, Lower",
+      "Mourn Watch Faction Shop: Rank 4",
+      "Enemy drop during Pinnacle of Its Kind",
+      "Enemy drop during Desperate in Dock Town"
+    ]
+  },
+  {
+    "name": "Crystalline Greataxe",
+    "type": "Great axe",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 102.0,
+    "damage_per_rarity": 13.26,
+    "damage_per_level": 12.75,
+    "maximum_damage": 283.0,
+    "stagger_start": 60.0,
+    "stagger_per_rarity": 9.0,
+    "stagger_per_level": 12.0,
+    "maximum_stagger": 216.0,
+    "effects": {
+      "Effect 1": "+15% Cold Resistance",
+      "Effect 2": "Necrotic bonus also affects this weapon's base damage",
+      "Effect 3": "Charged attacks apply Chilled",
+      "Effect 4": "When you apply Chilled, also apply Necrosis. Necrosis now deals Cold damage"
+    },
+    "acquisition": [
+      "Alis in Dock Town",
+      "Shadow Dragons Faction Shop: Rank 4",
+      "Chest in Rivain Coast's Warden Castle",
+      "Black Emporium",
+      "Chest during The Returned Cultist Case",
+      "Chest during The Eternal Hymn"
+    ]
+  },
+  {
+    "name": "Cutthroat's Sword",
+    "type": "Broadsword",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 70.0,
+    "damage_per_rarity": 7.0,
+    "damage_per_level": 10.0,
+    "maximum_damage": 198.0,
+    "stagger_start": 77.0,
+    "stagger_per_rarity": 11.55,
+    "stagger_per_level": 15.4,
+    "maximum_stagger": 278.0,
+    "effects": {
+      "Effect 1": "+20% Critical damage",
+      "Effect 2": "Gain Precision on Perfect Dodge",
+      "Effect 3": "+10% Precision effectiveness",
+      "Effect 4": "Gain 25% Penetration while Precision is active"
+    },
+    "acquisition": [
+      "Chest during A Warden's Best Friend",
+      "Chest in Hossberg Wetlands' Flooded Farmlands",
+      "Clara in Hossberg Wetlands",
+      "Chest during The Siege of Weisshaupt",
+      "Grey Wardens Faction Shop: Rank 2",
+      "Enemy drop during Something's Coming",
+      "Chest during The Profane and the Lost"
+    ]
+  },
+  {
+    "name": "Dark Shard (rogue)",
+    "type": "Longsword",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 63.0,
+    "damage_per_rarity": 6.3,
+    "damage_per_level": 10.7,
+    "maximum_damage": 196.0,
+    "stagger_start": 107.0,
+    "stagger_per_rarity": 16.05,
+    "stagger_per_level": 21.4,
+    "maximum_stagger": 386.0,
+    "effects": {
+      "Effect 1": "+15% Heavy attack damage",
+      "Effect 2": "+25% damage vs. Armor",
+      "Effect 3": "Gain Enhanced Damage when breaking an enemy's Armor",
+      "Effect 4": "Enhanced Damage now also grants +50% damage vs. Armor and Barrier"
+    },
+    "acquisition": [
+      "Chest during The Singing Blade",
+      "Chest in Arlathan Forest's Waterfront Glades",
+      "Chest in Hossberg Wetlands' Old Crossroads",
+      "Chest in Hossberg Wetlands' Inner Courtyard",
+      "Quest reward for completing The Tempered Soul, Everlasting"
+    ]
+  },
+  {
+    "name": "Dark Shard (warrior)",
+    "type": "Longsword",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 61.2,
+    "damage_per_rarity": 7.34,
+    "damage_per_level": 10.88,
+    "maximum_damage": 200.0,
+    "stagger_start": 81.0,
+    "stagger_per_rarity": 12.15,
+    "stagger_per_level": 16.2,
+    "maximum_stagger": 292.0,
+    "effects": {
+      "Effect 1": "+15% Necrotic Resistance",
+      "Effect 2": "+15% Necrotic damage",
+      "Effect 3": "Critical hits apply Necrosis if not already applied",
+      "Effect 4": "Whenever Necrosis is applied to a target, instead of an affliction deal 100 Necrotic damage in an area around them"
+    },
+    "acquisition": [
+      "Chest during Sea of Blood",
+      "Arlathan Forest - Ancient Aqueduct",
+      "Arlathan Forest - Riverside Ruins",
+      "Chest in Treviso or wisp merchant",
+      "Reward chest during A Murder of Crows"
+    ]
+  },
+  {
+    "name": "Dauntless Greatbow",
+    "type": "Longbow",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 60.35,
+    "damage_per_rarity": 7.24,
+    "damage_per_level": 8.41,
+    "maximum_damage": 174.0,
+    "stagger_start": 40.0,
+    "stagger_per_rarity": 6.0,
+    "stagger_per_level": 8.0,
+    "maximum_stagger": 144.0,
+    "effects": {
+      "Effect 1": "Deal +40 added Electricity damage",
+      "Effect 2": "+15% Electric damage",
+      "Effect 3": "Deal +10% additional Electric damage for each remaining Arrow",
+      "Effect 4": "Weakpoint hits on enemies with 3 or more Shocked stacks cause lightning to chain to nearby enemies."
+    },
+    "acquisition": [
+      "Veil Jumpers Faction Shop: Rank 3",
+      "Enemy drop during Loyal Friends",
+      "Chest in the Crossroad's Heights of Athim (Disrupt and Conquer)",
+      "Chest during Unwanted Guests",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Dragon's War Bow",
+    "type": "Longbow",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 70.65,
+    "damage_per_rarity": 9.08,
+    "damage_per_level": 6.88,
+    "maximum_damage": 181.0,
+    "stagger_start": 58.0,
+    "stagger_per_rarity": 8.7,
+    "stagger_per_level": 11.6,
+    "maximum_stagger": 209.0,
+    "effects": {
+      "Effect 1": "+15% Fire Resistance",
+      "Effect 2": "Bonus Electric damage applies to weapon damage",
+      "Effect 3": "Weakpoint hits vs. Shocked enemies apply Burning",
+      "Effect 4": "Burning reduces the target's Electric Resistance and Fire Resistance by 10% per stack"
+    },
+    "acquisition": [
+      "Alis in Dock Town",
+      "Shadow Dragons Faction Shop: Rank 4",
+      "Chest in Rivain Coast's Warden Castle",
+      "Black Emporium",
+      "Chest during The Returned Cultist Case",
+      "Chest during The Eternal Hymn"
+    ]
+  },
+  {
+    "name": "Duelist's Blade",
+    "type": "Rapier",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 78.0,
+    "damage_per_rarity": 7.8,
+    "damage_per_level": 9.2,
+    "maximum_damage": 202.0,
+    "stagger_start": 84.0,
+    "stagger_per_rarity": 12.6,
+    "stagger_per_level": 16.8,
+    "maximum_stagger": 303.0,
+    "effects": {
+      "Effect 1": "Deal +40 added Necrotic damage",
+      "Effect 2": "Apply Necrosis when you hit with the Riposte trait",
+      "Effect 3": "When Necrosis expires, deal Physical damage to the target",
+      "Effect 4": "+10% Necrotic damage per Necrosis stack"
+    },
+    "acquisition": [
+      "Chest in Necropolis Halls' Vault of the Beloved",
+      "Mourn Watch Faction Shop: Rank 1",
+      "Enemy drop during Pinnacle of Its Kind",
+      "Chest during The Sacrifice of Souls"
+    ]
+  },
+  {
+    "name": "Elven Rockbreaker",
+    "type": "Maul",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 126.0,
+    "damage_per_rarity": 16.38,
+    "damage_per_level": 14.4,
+    "maximum_damage": 326.0,
+    "stagger_start": 224.0,
+    "stagger_per_rarity": 33.6,
+    "stagger_per_level": 44.8,
+    "maximum_stagger": 807.0,
+    "effects": {
+      "Effect 1": "+15% Rage generation",
+      "Effect 2": "+8 Rage on kill",
+      "Effect 3": "Gain Enhanced Damage when expending Rage 3 times in a short duration",
+      "Effect 4": "Maximum Rage increased by 50"
+    },
+    "acquisition": [
+      "Enemy drop during Pinnacle of Its Kind",
+      "Chest in Lighthouse",
+      "Chest during The Demon's Bargain",
+      "Chest during Blood of Arlathan",
+      "Chest in Arlathan Forest's Shadowy Groove"
+    ]
+  },
+  {
+    "name": "Emberborn Shard",
+    "type": "Great axe",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 154.0,
+    "damage_per_rarity": 20.02,
+    "damage_per_level": 11.6,
+    "maximum_damage": 351.0,
+    "stagger_start": 85.0,
+    "stagger_per_rarity": 12.75,
+    "stagger_per_level": 17.0,
+    "maximum_stagger": 306.0,
+    "effects": {
+      "Effect 1": "+25% Affliction damage",
+      "Effect 2": "Apply Burning with your next attack after defeating an enemy with this weapon",
+      "Effect 3": "+20% Weapon damage per Burning stack on target",
+      "Effect 4": "Gain +10% Burning damage per stack"
+    },
+    "acquisition": [
+      "Chest in Hossberg Wetlands' Cavernous Tunnels",
+      "Chest in Lighthouse",
+      "Chest during Slaying the Fangscorcher",
+      "Black Emporium",
+      "Chest during The Soul of a City"
+    ]
+  },
+  {
+    "name": "Enchanted Longblade",
+    "type": "Saber",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 88.0,
+    "damage_per_rarity": 8.8,
+    "damage_per_level": 8.2,
+    "maximum_damage": 206.0,
+    "stagger_start": 92.0,
+    "stagger_per_rarity": 13.8,
+    "stagger_per_level": 18.4,
+    "maximum_stagger": 332.0,
+    "effects": {
+      "Effect 1": "+20% Final attack damage",
+      "Effect 2": "Gain Necrotic Weapons on kills with Final attacks",
+      "Effect 3": "While Necrotic Weapons is active, Final attacks apply Necrosis",
+      "Effect 4": "Melee attacks leech life from enemies suffering from Necrosis while Necrotic Weapons is active"
+    },
+    "acquisition": [
+      "Mourn Watch Faction Shop: Rank 3",
+      "Chest in Necropolis Halls' Cascades",
+      "Enemy drop during Hauntings: Restless Dreams",
+      "Chest in Necropolis Halls' Chamber of the Unforged"
+    ]
+  },
+  {
+    "name": "Encrusted Whorl",
+    "type": "Heater",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 84.0,
+    "damage_per_rarity": 10.08,
+    "damage_per_level": 12.6,
+    "maximum_damage": 251.0,
+    "stagger_start": 145.0,
+    "stagger_per_rarity": 21.75,
+    "stagger_per_level": 29.0,
+    "maximum_stagger": 522.0,
+    "effects": {
+      "Effect 1": "+20% Agile attack damage",
+      "Effect 2": "Agile attacks have an increased chance to disrupt enemies",
+      "Effect 3": "Agile attacks are Critical vs. enemies with High Health",
+      "Effect 4": "Agile attacks gain damage each second while Sprinting, up to +50%"
+    },
+    "acquisition": [
+      "Chest in Rivain Coast's Winding Shoreline",
+      "Lords of Fortune Faction Shop: Rank 3",
+      "Chest in Rivain Coast's Warden Castle",
+      "Chest in Rivain Coast's Cliff Climb",
+      "Chest in Rivain Coast's Lava Caves"
+    ]
+  },
+  {
+    "name": "Etched Raider's Axe",
+    "type": "Great axe",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 111.0,
+    "damage_per_rarity": 14.43,
+    "damage_per_level": 15.9,
+    "maximum_damage": 328.0,
+    "stagger_start": 55.0,
+    "stagger_per_rarity": 8.25,
+    "stagger_per_level": 11.0,
+    "maximum_stagger": 198.0,
+    "effects": {
+      "Effect 1": "+30% Charged attack damage",
+      "Effect 2": "+20% Agile attack damage",
+      "Effect 3": "The second hit of Charged Light attacks now also count as an Agile attack",
+      "Effect 4": "Charged attacks vs enemies with Low Health or Agile attacks vs enemies with High Health apply Bleeding"
+    },
+    "acquisition": [
+      "Chest during The Singing Blade",
+      "Chest in Arlathan Forest's Waterfront Glades",
+      "Chest in Hossberg Wetlands' Old Crossroads",
+      "Chest in Hossberg Wetlands' Inner Courtyard",
+      "Quest reward for completing The Tempered Soul, Everlasting"
+    ]
+  },
+  {
+    "name": "Executioner's Blade",
+    "type": "Longsword",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 85.0,
+    "damage_per_rarity": 10.2,
+    "damage_per_level": 11.5,
+    "maximum_damage": 241.0,
+    "stagger_start": 81.0,
+    "stagger_per_rarity": 12.5,
+    "stagger_per_level": 16.2,
+    "maximum_stagger": 292.0,
+    "effects": {
+      "Effect 1": "+30% Charged attack damage",
+      "Effect 2": "+25% Stagger dealt by Charged attacks",
+      "Effect 3": "Charged attacks deal Critical damage vs. Overwhelmed enemies",
+      "Effect 4": "Charged attacks deal bonus damage relative to the enemy’s Stagger"
+    },
+    "acquisition": [
+      "Antivan Crows Faction Shop: Rank 2",
+      "Chest in Treviso's Streets of Coin Financials",
+      "Chest during A Slow Poison",
+      "Chest during Bloodbath",
+      "Quest reward for completing For the Love of Treviso"
+    ]
+  },
+  {
+    "name": "Fade-Touched Bulwark",
+    "type": "Heater",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 145.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Fade-Touched War Axe",
+    "type": "Great axe",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 79.0,
+    "damage_per_rarity": 10.27,
+    "damage_per_level": 19.1,
+    "maximum_damage": 312.0,
+    "stagger_start": 47.0,
+    "stagger_per_rarity": 7.05,
+    "stagger_per_level": 9.4,
+    "maximum_stagger": 170.0,
+    "effects": {
+      "Effect 1": "+15% damage vs. health",
+      "Effect 2": "Gain Precision on kills with this weapon",
+      "Effect 3": "+50% damage vs. enemies with Low Health while Precision is active",
+      "Effect 4": "While Precision is active, Critical attacks vs. enemies with Low Health are lethal"
+    },
+    "acquisition": [
+      "Veil Jumpers Faction Shop: Rank 1",
+      "The Crossroads Converged City after completing Gate of Lost Ages"
+    ]
+  },
+  {
+    "name": "Fadelight",
+    "type": "Arcane Orb",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 77.0,
+    "damage_per_rarity": 7.7,
+    "damage_per_level": 8.3,
+    "maximum_damage": 191.0,
+    "stagger_start": 122.0,
+    "stagger_per_rarity": 18.3,
+    "stagger_per_level": 24.4,
+    "maximum_stagger": 440.0,
+    "effects": {
+      "Effect 1": "+15% damage vs. health",
+      "Effect 2": "+25% healing",
+      "Effect 3": "Gain 250 health on Perfect Defense",
+      "Effect 4": "+25% Light attack damage while you have no potions"
+    },
+    "acquisition": [
+      "Mourn Watch Faction Shop: Rank 3",
+      "Chest in Necropolis Halls' Cascades",
+      "Enemy drop during Hauntings: Restless Dreams",
+      "Chest in Necropolis Halls' Chamber of the Unforged"
+    ]
+  },
+  {
+    "name": "Firebrand",
+    "type": "Elemental Orb",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 60.0,
+    "damage_per_rarity": 6.0,
+    "damage_per_level": 10.0,
+    "maximum_damage": 184.0,
+    "stagger_start": 35.0,
+    "stagger_per_rarity": 5.25,
+    "stagger_per_level": 7.0,
+    "maximum_stagger": 126.0,
+    "effects": {
+      "Effect 1": "+20% damage vs. enemies with Low Health",
+      "Effect 2": "Gain Precision on kill with this weapon",
+      "Effect 3": "Precision also increases Fire damage by +25%",
+      "Effect 4": "Precision is now triggered by any Fire Ability"
+    },
+    "acquisition": [
+      "Chest during The Singing Blade",
+      "Veil Jumpers Faction Shop: Rank 4",
+      "Chest in Arlathan Forest's Shadowy Groove section",
+      "Chest during Unwanted Guests",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Flamebranch",
+    "type": "Elemental Stave",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 52.0,
+    "damage_per_rarity": 5.2,
+    "damage_per_level": 10.8,
+    "maximum_damage": 181.0,
+    "stagger_start": 17.0,
+    "stagger_per_rarity": 2.55,
+    "stagger_per_level": 3.4,
+    "maximum_stagger": 62.0,
+    "effects": {
+      "Effect 1": "+15% Mana generation",
+      "Effect 2": "Hitting a Burning enemy with this weapon generates +2 Mana",
+      "Effect 3": "+50 maximum Mana",
+      "Effect 4": "Deal +25% bonus Fire Ability damage for every 50 Mana spent"
+    },
+    "acquisition": [
+      "Chest during In Entropy's Grasp",
+      "Chest in the Crossroads' Converged City",
+      "Clara in the Hossberg Wetlands",
+      "Lords of Fortune Faction Shop: Rank 2",
+      "Chest during The Siege of Weisshaupt"
+    ]
+  },
+  {
+    "name": "Flying Kite",
+    "type": "Targe",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 74.0,
+    "damage_per_rarity": 8.88,
+    "damage_per_level": 13.6,
+    "maximum_damage": 246.0,
+    "stagger_start": 125.0,
+    "stagger_per_rarity": 18.75,
+    "stagger_per_level": 25.0,
+    "maximum_stagger": 450.0,
+    "effects": {
+      "Effect 1": "+25% Charged Shield Toss damage",
+      "Effect 2": "+25% damage vs. Barrier",
+      "Effect 3": "Shield Toss adds 25% damage vs. Barrier stat as extra damage",
+      "Effect 4": "Deal Electric damage around your target when breaking their Barrier"
+    },
+    "acquisition": [
+      "Chest in Dock Town's Warrens",
+      "Shadow Dragons Faction Shop: Rank 2",
+      "Chest in Dock Town's Glandivalis Square",
+      "Chest in Dock Town's Catacombs",
+      "Chest in Rivain Coast's Cliff Climb",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Focal Blade",
+    "type": "Rapier",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 112.0,
+    "damage_per_rarity": 11.2,
+    "damage_per_level": 5.8,
+    "maximum_damage": 215.0,
+    "stagger_start": 107.0,
+    "stagger_per_rarity": 16.05,
+    "stagger_per_level": 21.4,
+    "maximum_stagger": 386.0,
+    "effects": {
+      "Effect 1": "Deal +40 added Electricity damage",
+      "Effect 2": "Final attacks deal an additional 100 Electric damage",
+      "Effect 3": "Apply Shocked on Final attacks",
+      "Effect 4": "Shocked now reduces enemy Electric Resistance by 25"
+    },
+    "acquisition": [
+      "Enemy drop during Pinnacle of Its Kind",
+      "Chest in Lighthouse",
+      "Chest during The Demon's Bargain",
+      "Chest during Blood of Arlathan",
+      "Chest in Arlathan Forest's Shadowy Groove"
+    ]
+  },
+  {
+    "name": "Frostbranch",
+    "type": "Elemental Stave",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 60.0,
+    "damage_per_rarity": 6.0,
+    "damage_per_level": 10.0,
+    "maximum_damage": 184.0,
+    "stagger_start": 26.0,
+    "stagger_per_rarity": 3.9,
+    "stagger_per_level": 5.2,
+    "maximum_stagger": 94.0,
+    "effects": {
+      "Effect 1": "+20% Charged attack damage",
+      "Effect 2": "+50% Charged attack damage vs. Armor",
+      "Effect 3": "Apply Frozen to enemies when this weapon breaks their Armor",
+      "Effect 4": "Charged attacks with this weapon are Critical vs. Frozen enemies"
+    },
+    "acquisition": [
+      "Chest during The Singing Blade",
+      "Chest in Arlathan Forest's Waterfront Glades",
+      "Chest in Hossberg Wetlands' Old Crossroads",
+      "Chest in Hossberg Wetlands' Inner Courtyard",
+      "Quest reward for completing The Tempered Soul, Everlasting"
+    ]
+  },
+  {
+    "name": "Frozen Focus",
+    "type": "Elemental Orb",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 34.0,
+    "damage_per_rarity": null,
+    "damage_per_level": 12.6,
+    "maximum_damage": 160.0,
+    "stagger_start": 30.0,
+    "stagger_per_rarity": null,
+    "stagger_per_level": 6.0,
+    "maximum_stagger": 90.0,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Acquired at the start of the game"
+    ]
+  },
+  {
+    "name": "Glacial Rod",
+    "type": "Elemental Stave",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 68.0,
+    "damage_per_rarity": 6.8,
+    "damage_per_level": 9.2,
+    "maximum_damage": 188.0,
+    "stagger_start": 35.0,
+    "stagger_per_rarity": 5.25,
+    "stagger_per_level": 7.0,
+    "maximum_stagger": 126.0,
+    "effects": {
+      "Effect 1": "+20% Heavy attack damage",
+      "Effect 2": "Heavy attacks with this weapon apply an additional Chilled stack on full Staff Energy",
+      "Effect 3": "+50% Staff Energy charge rate",
+      "Effect 4": "+2 maximum Chilled stacks"
+    },
+    "acquisition": [
+      "Quest reward for completing On Blighted Wings or On Deadly Wings",
+      "Chest in the Crossroads' Elvhenan Haven",
+      "Chest during Blood of Arlathan",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Glory Hunter's Bow",
+    "type": "Shortbow",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 61.2,
+    "damage_per_rarity": 7.34,
+    "damage_per_level": 8.33,
+    "maximum_damage": 174.0,
+    "stagger_start": 40.0,
+    "stagger_per_rarity": 6.0,
+    "stagger_per_level": 8.0,
+    "maximum_stagger": 144.0,
+    "effects": {
+      "Effect 1": "+20% Charged attack damage",
+      "Effect 2": "20% damage vs. enemies 20 or more meters away",
+      "Effect 3": "Weakpoint hits at 20 or more meters away deal 50% of your Critical damage as additional Weakpoint damage",
+      "Effect 4": "Ranged companions deal +100% weapon damage"
+    },
+    "acquisition": [
+      "Quest reward for completing On Blighted Wings or On Deadly Wings",
+      "Chest in the Crossroads' Elvhenan's Haven",
+      "Chest during Blood of Arlathan",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Golden Grassblade",
+    "type": "Saber",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 63.0,
+    "damage_per_rarity": 6.3,
+    "damage_per_level": 10.7,
+    "maximum_damage": 196.0,
+    "stagger_start": 62.0,
+    "stagger_per_rarity": 9.3,
+    "stagger_per_level": 12.4,
+    "maximum_stagger": 224.0,
+    "effects": {
+      "Effect 1": "+30 Defense",
+      "Effect 2": "Reduce incoming damage by 5% for every missing Arrow, up to 25%",
+      "Effect 3": "Weapon attacks gain +10% of your Defense as bonus damage",
+      "Effect 4": "Gain +20 Defense per active Advantage"
+    },
+    "acquisition": [
+      "Chest during The Singing Blade",
+      "Veil Jumpers Faction Shop: Rank 4",
+      "Chest in Arlathan Forest's Shadowy Groove section",
+      "Chest during Unwanted Guests",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Gravenstone",
+    "type": "Targe",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 235.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Grip and Rip",
+    "type": "Longbow",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 122.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Guard's Broadaxe",
+    "type": "Axe",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 99.0,
+    "damage_per_rarity": 11.88,
+    "damage_per_level": 10.1,
+    "maximum_damage": 248.0,
+    "stagger_start": 66.0,
+    "stagger_per_rarity": 9.9,
+    "stagger_per_level": 13.2,
+    "maximum_stagger": 238.0,
+    "effects": {
+      "Effect 1": "+20% damage while at Low Health",
+      "Effect 2": "Final attacks are Critical if you have no Potions",
+      "Effect 3": "Gain a Potion on defeating an enemy if you have none",
+      "Effect 4": "Critical Hits leech 10% of damage dealt"
+    },
+    "acquisition": [
+      "Chest in Necropolis Halls' Vault of the Beloved",
+      "Mourn Watch Faction Shop: Rank 1",
+      "Enemy drop during Pinnacle of Its Kind",
+      "Chest during The Sacrifice of Souls"
+    ]
+  },
+  {
+    "name": "Heart of Fire",
+    "type": "Elemental Orb (Unique Orb)",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 180.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Imperial Knot",
+    "type": "Maul",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 275.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Keen with a Twist",
+    "type": "Saber",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 79.0,
+    "damage_per_rarity": 7.9,
+    "damage_per_level": 9.1,
+    "maximum_damage": 202.0,
+    "stagger_start": 84.0,
+    "stagger_per_rarity": 12.6,
+    "stagger_per_level": 16.8,
+    "maximum_stagger": 303.0,
+    "effects": {
+      "Effect 1": "+20% Agile attack damage",
+      "Effect 2": "Agile attacks apply Bleeding on impact if not already applied",
+      "Effect 3": "+10% Critical damage for each nearby Bleeding enemy",
+      "Effect 4": "Critical bonus is also added to all Bleeding damage"
+    },
+    "acquisition": [
+      "Chest in Rivain Coast's Winding Shoreline",
+      "Lords of Fortune Faction Shop: Rank 3",
+      "Chest in Rivain Coast's Warden Castle",
+      "Chest in Rivain Coast's Cliff Climb",
+      "Chest in Rivain Coast's Lava Caves"
+    ]
+  },
+  {
+    "name": "Mage's Gambit",
+    "type": "Arcane Orb",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 75.0,
+    "damage_per_rarity": 7.5,
+    "damage_per_level": 8.5,
+    "maximum_damage": 190.0,
+    "stagger_start": 122.0,
+    "stagger_per_rarity": 18.3,
+    "stagger_per_level": 24.4,
+    "maximum_stagger": 440.0,
+    "effects": {
+      "Effect 1": "+20% Final attack damage",
+      "Effect 2": "Hitting with a Final attack will alternate the damage type of this weapon between Electric and Fire",
+      "Effect 3": "+15% Fire and Electric damage",
+      "Effect 4": "Critical hits apply Burning or Shocked based on the current damage type of the Orb"
+    },
+    "acquisition": [
+      "Shadow Dragons Faction Shop: Rank 4",
+      "Hossberg Wetlands - Cavernous Tunnels",
+      "The Black Emporium",
+      "Lighthouse - Watchtower",
+      "Slaying the Fangscorcher - Deep Woods"
+    ]
+  },
+  {
+    "name": "Mercenary's Blade",
+    "type": "Saber",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 71.0,
+    "damage_per_rarity": 7.1,
+    "damage_per_level": 9.9,
+    "maximum_damage": 199.0,
+    "stagger_start": 69.0,
+    "stagger_per_rarity": 10.35,
+    "stagger_per_level": 13.8,
+    "maximum_stagger": 249.0,
+    "effects": {
+      "Effect 1": "+15% damage vs. health",
+      "Effect 2": "+25% healing",
+      "Effect 3": "Gain 300 health on Perfect Defense",
+      "Effect 4": "Deal +25% damage with Sword attacks while you have no Potions"
+    },
+    "acquisition": [
+      "Chest in Dock Town's Warrens",
+      "Shadow Dragons Faction Shop: Rank 2",
+      "Chest in Dock Town's Glandivalis Square",
+      "Chest in Dock Town's Catacombs",
+      "Chest in Rivain Coast's Cliff Climb",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Meredith's Legacy",
+    "type": "Rapier (rogue)\nLongsword (warrior)\nArcane Stave (mage)",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 266.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Mythal's Light",
+    "type": "Longsword (Warrior/Rogue)\nMageknife (Mage)",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 0.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": 200.0,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": "Deal +80 added Fire damage",
+      "Effect 2": "Deal +80 added Necrotic damage",
+      "Effect 3": "Deal +80 added Electricity damage",
+      "Effect 4": "Deal +80 added Cold damage"
+    },
+    "acquisition": [
+      "Reward for completing Regrets of the Dread Wolf"
+    ]
+  },
+  {
+    "name": "Neckbreaker",
+    "type": "Axe",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 89.0,
+    "damage_per_rarity": 10.68,
+    "damage_per_level": 11.1,
+    "maximum_damage": 243.0,
+    "stagger_start": 86.0,
+    "stagger_per_rarity": 12.9,
+    "stagger_per_level": 17.2,
+    "maximum_stagger": 310.0,
+    "effects": {
+      "Effect 1": "Attack My Target applies Burning to Antaam enemies (30-second cooldown)",
+      "Effect 2": "The entire party deals +25% damage vs. Antaam enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Starting equipment for Taash",
+      "Andreas in Hossberg Wetlands"
+    ]
+  },
+  {
+    "name": "Necropolis Defender",
+    "type": "Targe",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 107.0,
+    "damage_per_rarity": 12.84,
+    "damage_per_level": 10.3,
+    "maximum_damage": 262.0,
+    "stagger_start": 68.0,
+    "stagger_per_rarity": 10.2,
+    "stagger_per_level": 13.6,
+    "maximum_stagger": 245.0,
+    "effects": {
+      "Effect 1": "Deal +40 added Necrotic damage",
+      "Effect 2": "+1 Shield Toss bounces",
+      "Effect 3": "Shield Toss Charged to maximum applies Necrosis to the first target hit",
+      "Effect 4": "When Shield Toss hits a target, any nearby enemies suffering from Necrosis take additional damage"
+    },
+    "acquisition": [
+      "Chest in Necropolis Halls' Hollow Belfry, Lower area",
+      "Mourn Watch Faction Shop: Rank 4",
+      "Enemy drop during Desperate in Dock Town"
+    ]
+  },
+  {
+    "name": "Optimist's Span",
+    "type": "Broadsword",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 180.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Proving Steel (broadsword)",
+    "type": "Broadsword",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 54.0,
+    "damage_per_rarity": 5.4,
+    "damage_per_level": 11.6,
+    "maximum_damage": 192.0,
+    "stagger_start": 54.0,
+    "stagger_per_rarity": 8.1,
+    "stagger_per_level": 10.8,
+    "maximum_stagger": 195.0,
+    "effects": {
+      "Effect 1": "+20% Charged attack damage",
+      "Effect 2": "Gain Immovable on every third Charged attack",
+      "Effect 3": "Generate +20% Momentum while you have Immovable",
+      "Effect 4": "While you have Immovable, you no longer lose Momentum when hit"
+    },
+    "acquisition": [
+      "Chest during In Entropy's Grasp",
+      "Chest in the Crossroads' Converged City",
+      "Clara in the Hossberg Wetlands",
+      "Lords of Fortune Faction Shop: Rank 2",
+      "Chest during The Siege of Weisshaupt"
+    ]
+  },
+  {
+    "name": "Proving Steel (longsword)",
+    "type": "Longsword",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 101.0,
+    "damage_per_rarity": 12.12,
+    "damage_per_level": 9.9,
+    "maximum_damage": 249.0,
+    "stagger_start": 81.0,
+    "stagger_per_rarity": 12.15,
+    "stagger_per_level": 16.2,
+    "maximum_stagger": 292.0,
+    "effects": {
+      "Effect 1": "+20% Agile attack damage",
+      "Effect 2": "Agile attacks apply Bleeding if not already applied",
+      "Effect 3": "+25% Bleeding damage",
+      "Effect 4": "All Bleeding damage ignores defense"
+    },
+    "acquisition": [
+      "Lords of Fortune Faction Shop: Rank 4",
+      "Chest during The Siege of Weisshaupt",
+      "Chest in Rivain Coast's Castle Bailey",
+      "Enemy drop during Hauntings: Shadows of Fortune",
+      "Enemy drop during Lair of the Dragon King"
+    ]
+  },
+  {
+    "name": "Raider's Cleaver",
+    "type": "Axe",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 70.0,
+    "damage_per_rarity": 8.4,
+    "damage_per_level": 13.0,
+    "maximum_damage": 234.0,
+    "stagger_start": 33.0,
+    "stagger_per_rarity": 4.95,
+    "stagger_per_level": 6.6,
+    "maximum_stagger": 119.0,
+    "effects": {
+      "Effect 1": "+15% damage vs. health",
+      "Effect 2": "Final attacks apply Bleeding if not already applied",
+      "Effect 3": "+10% Critical damage added for every Bleeding enemy near you",
+      "Effect 4": "Your Critical damage bonus is also applied to all Bleeding damage"
+    },
+    "acquisition": [
+      "Chest during In Entropy's Grasp",
+      "Chest in the Crossroads' Converged City",
+      "Clara in the Hossberg Wetlands",
+      "Lords of Fortune Faction Shop: Rank 2",
+      "Chest during The Siege of Weisshaupt"
+    ]
+  },
+  {
+    "name": "Recruit's Sword",
+    "type": "Longsword",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 48.0,
+    "damage_per_rarity": null,
+    "damage_per_level": 15.2,
+    "maximum_damage": 200.0,
+    "stagger_start": 24.0,
+    "stagger_per_rarity": null,
+    "stagger_per_level": 4.8,
+    "maximum_stagger": 72.0,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Given at the start of the game"
+    ]
+  },
+  {
+    "name": "Reinforced Longbow",
+    "type": "Longbow",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 62.05,
+    "damage_per_rarity": 7.45,
+    "damage_per_level": 8.24,
+    "maximum_damage": 175.0,
+    "stagger_start": 40.0,
+    "stagger_per_rarity": 6.0,
+    "stagger_per_level": 8.0,
+    "maximum_stagger": 144.0,
+    "effects": {
+      "Effect 1": "+15% Weakpoint damage",
+      "Effect 2": "+30% Charged attack damage",
+      "Effect 3": "Weakpoint hits ignore Defense",
+      "Effect 4": "Each Weakpoint you hit increases Weakpoint damage by 25% up to 200% (resets when combat ends)"
+    },
+    "acquisition": [
+      "Chest during Sea of Blood",
+      "Antivan Crows Faction Shop: Rank 4",
+      "Chest in Treviso's Streets of Coin Financials",
+      "Bloodbath - Fallen Chantry",
+      "Fire and Ice quest reward"
+    ]
+  },
+  {
+    "name": "Reptile Recurve",
+    "type": "Shortbow",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 241.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Rialto Sunsetter",
+    "type": "Longsword",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 88.0,
+    "damage_per_rarity": 8.8,
+    "damage_per_level": 8.2,
+    "maximum_damage": 206.0,
+    "stagger_start": 84.0,
+    "stagger_per_rarity": 12.6,
+    "stagger_per_level": 16.8,
+    "maximum_stagger": 303.0,
+    "effects": {
+      "Effect 1": "+20% Agile attack damage",
+      "Effect 2": "Agile attacks have an increased chance to disrupt enemies",
+      "Effect 3": "Agile attacks are Critical vs. enemies with High Health",
+      "Effect 4": "Agile attacks gain damage each second while Sprinting, up to +50%"
+    },
+    "acquisition": [
+      "Lords of Fortune Faction Shop: Rank 4",
+      "Chest during The Siege of Weisshaupt",
+      "Chest in Rivain Coast's Castle Bailey",
+      "Enemy drop during Hauntings: Shadows of Fortune",
+      "Enemy drop during Lair of the Dragon King"
+    ]
+  },
+  {
+    "name": "Rivaini Thornback",
+    "type": "Targe",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 85.0,
+    "damage_per_rarity": 10.2,
+    "damage_per_level": 12.5,
+    "maximum_damage": 251.0,
+    "stagger_start": 51.0,
+    "stagger_per_rarity": 7.65,
+    "stagger_per_level": 10.2,
+    "maximum_stagger": 184.0,
+    "effects": {
+      "Effect 1": "+20% Final attack damage",
+      "Effect 2": "+20% Penetration",
+      "Effect 3": "Final attacks apply Bleeding if not already applied",
+      "Effect 4": "+100% damage vs. Bleeding enemies"
+    },
+    "acquisition": [
+      "Chest during Sea of Blood",
+      "Chest in Crossroads' Elvhenan's Haven",
+      "Lords of Fortune Faction Shop: Rank 1",
+      "Chest in Rivain Coast's Lava Caves",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Rusty Sword",
+    "type": "Broadsword",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 32.0,
+    "damage_per_rarity": null,
+    "damage_per_level": 13.8,
+    "maximum_damage": 170.0,
+    "stagger_start": 14.0,
+    "stagger_per_rarity": null,
+    "stagger_per_level": 2.8,
+    "maximum_stagger": 42.0,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Given at the start of the game"
+    ]
+  },
+  {
+    "name": "Scorch Staff",
+    "type": "Elemental Stave",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Epic",
+    "damage_start": 102.0,
+    "damage_per_rarity": 10.2,
+    "damage_per_level": 5.8,
+    "maximum_damage": 201.0,
+    "stagger_start": 72.0,
+    "stagger_per_rarity": 10.8,
+    "stagger_per_level": 14.4,
+    "maximum_stagger": 260.0,
+    "effects": {
+      "Effect 1": "+25% Fire Resistance",
+      "Effect 2": "+15% Fire damage",
+      "Effect 3": "Heal 100 on kills with this weapon",
+      "Effect 4": "Your Fire Resistance also contributes to your Fire damage bonus"
+    },
+    "acquisition": [
+      "Chest during The Siege of Weisshaupt",
+      "Grey Wardens Faction Shop: Rank 4"
+    ]
+  },
+  {
+    "name": "Seafarer's Cutlass",
+    "type": "Broadsword",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 61.0,
+    "damage_per_rarity": 6.1,
+    "damage_per_level": 10.9,
+    "maximum_damage": 195.0,
+    "stagger_start": 69.0,
+    "stagger_per_rarity": 10.35,
+    "stagger_per_level": 13.8,
+    "maximum_stagger": 249.0,
+    "effects": {
+      "Effect 1": "+25% Rally Party duration",
+      "Effect 2": "Gain Rally Party when hitting 3 or more enemies with this weapon",
+      "Effect 3": "Companions ignore enemy Defense while Rally Party is active",
+      "Effect 4": "Rally Party now also affects you"
+    },
+    "acquisition": [
+      "Chest during Sea of Blood",
+      "Chest in Crossroads' Elvhenan's Haven",
+      "Lords of Fortune Faction Shop: Rank 1",
+      "Chest in Rivain Coast's Lava Caves",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Sentinel's Glory",
+    "type": "Heater",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 67.0,
+    "damage_per_rarity": 8.04,
+    "damage_per_level": 14.3,
+    "maximum_damage": 243.0,
+    "stagger_start": 115.0,
+    "stagger_per_rarity": 17.25,
+    "stagger_per_level": 23.0,
+    "maximum_stagger": 414.0,
+    "effects": {
+      "Effect 1": "+15% Physical Resistance",
+      "Effect 2": "Deal 250 Stagger to your target on Perfect Defense",
+      "Effect 3": "Deal 250 Stagger around you on Perfect Defense",
+      "Effect 4": "Staggering an enemy nullifies their Defense for the duration"
+    },
+    "acquisition": [
+      "Chest during The Singing Blade",
+      "Veil Jumpers Faction Shop: Rank 4",
+      "Chest in Arlathan Forest's Shadowy Groove section",
+      "Chest during Unwanted Guests",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Serviceable Rapier",
+    "type": "Rapier",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 30.0,
+    "damage_per_rarity": null,
+    "damage_per_level": 14.0,
+    "maximum_damage": 170.0,
+    "stagger_start": 30.0,
+    "stagger_per_rarity": null,
+    "stagger_per_level": 6.0,
+    "maximum_stagger": 90.0,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Shadowbreath",
+    "type": "Elemental Stave",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 73.0,
+    "damage_per_rarity": 7.3,
+    "damage_per_level": 8.7,
+    "maximum_damage": 190.0,
+    "stagger_start": 94.0,
+    "stagger_per_rarity": 14.1,
+    "stagger_per_level": 18.8,
+    "maximum_stagger": 339.0,
+    "effects": {
+      "Effect 1": "+25% Ranged attack damage",
+      "Effect 2": "+15% Weakpoint damage",
+      "Effect 3": "-20% ranged Mana cost",
+      "Effect 4": "Ranged attack damage increases by up to 100% based on missing Mana"
+    },
+    "acquisition": [
+      "Alis in Dock Town",
+      "Shadow Dragons Faction Shop: Rank 4",
+      "Chest in Rivain Coast's Warden Castle",
+      "Black Emporium",
+      "Chest during The Returned Cultist Case",
+      "Chest during The Eternal Hymn"
+    ]
+  },
+  {
+    "name": "Shockbranch",
+    "type": "Arcane Stave",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 68.0,
+    "damage_per_rarity": 6.8,
+    "damage_per_level": 9.2,
+    "maximum_damage": 188.0,
+    "stagger_start": 78.0,
+    "stagger_per_rarity": 11.7,
+    "stagger_per_level": 15.6,
+    "maximum_stagger": 281.0,
+    "effects": {
+      "Effect 1": "+20% Final attack damage",
+      "Effect 2": "Deal +40 added Electricity damage",
+      "Effect 3": "Gain Shocking Weapons when Final attacks defeat an enemy",
+      "Effect 4": "Defeating enemies with a Final attack increases the damage of Shocking Weapons by +20% (resets when combat ends)"
+    },
+    "acquisition": [
+      "Chest in Dock Town's Smuggler's Docks",
+      "Shadow Dragons Faction Shop: Rank 3",
+      "Wisp merchant for the Shadow Dragons",
+      "Reward for completing Unwelcome Guests",
+      "Chest in Dock Town's Lower Chambers of the Chantry",
+      "Chest during The Soul of a City",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Skirmisher's Round",
+    "type": "Targe",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 75.0,
+    "damage_per_rarity": 9.0,
+    "damage_per_level": 13.5,
+    "maximum_damage": 246.0,
+    "stagger_start": 35.0,
+    "stagger_per_rarity": 5.25,
+    "stagger_per_level": 7.0,
+    "maximum_stagger": 126.0,
+    "effects": {
+      "Effect 1": "+15% Ranged attack damage",
+      "Effect 2": "+15% Weakpoint damage",
+      "Effect 3": "+20% Stagger on Weakpoint hits",
+      "Effect 4": "Shield Toss damage increases with each bounce"
+    },
+    "acquisition": [
+      "Chest during In Entropy's Grasp",
+      "Veil Jumpers Faction Shop: Rank 2",
+      "Crossroads - Converged City",
+      "Dock Town - Thread Market",
+      "Chest during Blood of Arlathan"
+    ]
+  },
+  {
+    "name": "Skirmisher's Shortbow",
+    "type": "Shortbow",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 62.05,
+    "damage_per_rarity": 7.45,
+    "damage_per_level": 8.24,
+    "maximum_damage": 175.0,
+    "stagger_start": 26.0,
+    "stagger_per_rarity": 3.9,
+    "stagger_per_level": 5.2,
+    "maximum_stagger": 94.0,
+    "effects": {
+      "Effect 1": "+25% damage vs. Barrier",
+      "Effect 2": "Enemies hit by this weapon can no longer regenerate Barrier",
+      "Effect 3": "This weapon leeches health when damaging Barrier",
+      "Effect 4": "When you break a Barrier, all nearby enemies take Electric damage"
+    },
+    "acquisition": [
+      "Chest in Dock Town's Smuggler's Docks",
+      "Shadow Dragons Faction Shop: Rank 3",
+      "Wisp merchant for the Shadow Dragons",
+      "Reward for completing Unwelcome Guests",
+      "Chest in Dock Town's Lower Chambers of the Chantry",
+      "Chest during The Soul of a City",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Skullcrusher",
+    "type": "Maul",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 86.0,
+    "damage_per_rarity": 11.18,
+    "damage_per_level": 18.4,
+    "maximum_damage": 315.0,
+    "stagger_start": 165.0,
+    "stagger_per_rarity": 24.75,
+    "stagger_per_level": 33.0,
+    "maximum_stagger": 594.0,
+    "effects": {
+      "Effect 1": "+20% Heavy attack damage",
+      "Effect 2": "+25% damage vs. Armor",
+      "Effect 3": "Gain Enhanced Damage when breaking an enemy's Armor",
+      "Effect 4": "Enhanced Damage now also grants +25% damage vs. Armor and Barrier"
+    },
+    "acquisition": [
+      "Chest during Sea of Blood",
+      "Antivan Crows Faction Shop: Rank 4",
+      "Chest in Treviso's Streets of Coin Financials district"
+    ]
+  },
+  {
+    "name": "Spellbound Longsword",
+    "type": "Longsword",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 81.0,
+    "damage_per_rarity": 9.72,
+    "damage_per_level": 11.9,
+    "maximum_damage": 239.0,
+    "stagger_start": 81.0,
+    "stagger_per_rarity": 12.15,
+    "stagger_per_level": 16.2,
+    "maximum_stagger": 292.0,
+    "effects": {
+      "Effect 1": "Deal +40 added Fire damage",
+      "Effect 2": "Gain Flaming Weapons on kills with this weapon",
+      "Effect 3": "Half of your Fire Resistance is added as damage to your Flaming Weapons",
+      "Effect 4": "Apply Burning on Charged attacks while Flaming Weapons is active"
+    },
+    "acquisition": [
+      "Chest in Dock Town's Temple Courtyard",
+      "Alis in Dock Town",
+      "Shadow Dragons Faction Shop: Rank 1",
+      "Wisp merchant for the Shadow Dragons",
+      "Chest in Dock Town's Lens' Cache",
+      "Chest during The Soul of a City",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Spiritcaller",
+    "type": "Arcane Stave",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 72.0,
+    "damage_per_rarity": 7.2,
+    "damage_per_level": 8.8,
+    "maximum_damage": 189.0,
+    "stagger_start": 94.0,
+    "stagger_per_rarity": 14.1,
+    "stagger_per_level": 18.8,
+    "maximum_stagger": 389.0,
+    "effects": {
+      "Effect 1": "+30 Defense",
+      "Effect 2": "+20% Resistances while at Low Health",
+      "Effect 3": "This weapon leeches health on hit if you are at Low Health",
+      "Effect 4": "Low Health effects trigger at 10% higher health"
+    },
+    "acquisition": [
+      "Chest in Necropolis Halls' Hollow Belfry, Lower",
+      "Mourn Watch Faction Shop: Rank 4",
+      "Enemy drop during Pinnacle of Its Kind",
+      "Enemy drop during Desperate in Dock Town"
+    ]
+  },
+  {
+    "name": "Storm Needle",
+    "type": "Rapier",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 44.0,
+    "damage_per_rarity": 4.4,
+    "damage_per_level": 12.6,
+    "maximum_damage": 188.0,
+    "stagger_start": 54.0,
+    "stagger_per_rarity": 8.1,
+    "stagger_per_level": 10.8,
+    "maximum_stagger": 195.0,
+    "effects": {
+      "Effect 1": "+20% Penetration",
+      "Effect 2": "Critical vs. enemies with High Health",
+      "Effect 3": "Melee Critical hits ignore Defense",
+      "Effect 4": "Melee Critical hits deal 30% of the damage in an area around the target"
+    },
+    "acquisition": [
+      "Chest during In Entropy's Grasp",
+      "Veil Jumpers Faction Shop: Rank 1",
+      "Chest in the Crossroads' Converged City",
+      "Chest during House of the Dead",
+      "Chest during Unwanted Guests"
+    ]
+  },
+  {
+    "name": "Stormcaller",
+    "type": "Arcane Stave",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 83.0,
+    "damage_per_rarity": 8.3,
+    "damage_per_level": 7.7,
+    "maximum_damage": 194.0,
+    "stagger_start": 53.0,
+    "stagger_per_rarity": 7.95,
+    "stagger_per_level": 10.6,
+    "maximum_stagger": 1914.0,
+    "effects": {
+      "Effect 1": "+20% Charged Light damage",
+      "Effect 2": "Charged attacks apply Shocked on hit if not already applied",
+      "Effect 3": "Gain Rally Party on defeating a Shocked enemy",
+      "Effect 4": "Companion cooldowns are reduced by 15% while Rally Party is active"
+    },
+    "acquisition": [
+      "Chest in Rivain Coast's Warden Castle",
+      "Chest during Bloodbath",
+      "Chest in Hossberg Wetlands's Solitude's Edge",
+      "Chest in Rivain Coast's Lava Caves (The Treasure of Sharksmouth Mountain)",
+      "Chest in Rivain Coast's Winding Shoreline (Dead Men Tell Some Tales)"
+    ]
+  },
+  {
+    "name": "Stormcharger",
+    "type": "Elemental Orb",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 120.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Stormsphere",
+    "type": "Arcane Orb",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 54.0,
+    "damage_per_rarity": 5.4,
+    "damage_per_level": 10.6,
+    "maximum_damage": 182.0,
+    "stagger_start": 95.0,
+    "stagger_per_rarity": 14.25,
+    "stagger_per_level": 19.0,
+    "maximum_stagger": 342.0,
+    "effects": {
+      "Effect 1": "+20% Agile attack damage",
+      "Effect 2": "Agile attacks apply Shocked on hit if not already applied",
+      "Effect 3": "Agile attacks have an increased chance to disrupt enemies",
+      "Effect 4": "Knocking Down a Shocked enemy causes a lightning bolt to strike them"
+    },
+    "acquisition": [
+      "Chest during Sea of Blood",
+      "Chest in Crossroads' Elvhenan's Haven",
+      "Lords of Fortune Faction Shop: Rank 1",
+      "Chest in Rivain Coast's Lava Caves",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "The Bargain",
+    "type": "Arcane Stave (Unique)",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 187.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "The Hard Way",
+    "type": "Axe",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 160.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Thunderclap",
+    "type": "Arcane Orb",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 68.0,
+    "damage_per_rarity": 6.8,
+    "damage_per_level": 9.2,
+    "maximum_damage": 188.0,
+    "stagger_start": 95.0,
+    "stagger_per_rarity": 14.25,
+    "stagger_per_level": 19.0,
+    "maximum_stagger": 342.0,
+    "effects": {
+      "Effect 1": "+25% damage vs. Barrier",
+      "Effect 2": "Enemies hit by this weapon can no longer regenerate Barrier",
+      "Effect 3": "This weapon leeches health when damaging Barrier",
+      "Effect 4": "When you break a Barrier, all nearby enemies take Electric damage"
+    },
+    "acquisition": [
+      "Chest in Dock Town's Warrens",
+      "Shadow Dragons Faction Shop: Rank 2",
+      "Chest in Dock Town's Glandivalis Square",
+      "Chest in Dock Town's Catacombs",
+      "Chest in Rivain Coast's Cliff Climb",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Trueflight Bow",
+    "type": "Longbow",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Epic",
+    "damage_start": 92.65,
+    "damage_per_rarity": 11.12,
+    "damage_per_level": 5.18,
+    "maximum_damage": 189.0,
+    "stagger_start": 75.0,
+    "stagger_per_rarity": 11.25,
+    "stagger_per_level": 15.0,
+    "maximum_stagger": 270.0,
+    "effects": {
+      "Effect 1": "+25% damage vs. Armor",
+      "Effect 2": "Ranged attacks with this weapon deal bonus damage to Armor instead of Barrier",
+      "Effect 3": "Gain Enhanced Damage when breaking an enemy's Armor",
+      "Effect 4": "This weapon completely ignores enemy Defense, and your Penetration is applied as bonus damage"
+    },
+    "acquisition": [
+      "Chest during The Siege of Weisshaupt",
+      "Grey Wardens Faction Shop: Rank 4"
+    ]
+  },
+  {
+    "name": "Twin-Edged Pick",
+    "type": "Axe",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 90.0,
+    "damage_per_rarity": 10.8,
+    "damage_per_level": 11.0,
+    "maximum_damage": 244.0,
+    "stagger_start": 50.0,
+    "stagger_per_rarity": 7.5,
+    "stagger_per_level": 10.0,
+    "maximum_stagger": 180.0,
+    "effects": {
+      "Effect 1": "+20% Penetration",
+      "Effect 2": "Final attacks are Critical vs. enemies with High Health",
+      "Effect 3": "Critical hits reapply penetrated damage again",
+      "Effect 4": "Critical hits cascade damage to other nearby enemies"
+    },
+    "acquisition": [
+      "Chest during Sea of Blood",
+      "Antivan Crows Faction Shop: Rank 3",
+      "Novelty Sword Dealer in Treviso",
+      "Quest reward for completing The Siege of Weisshaupt",
+      "Quest reward for completing For Gold and Glory",
+      "Chest during Bloodbath"
+    ]
+  },
+  {
+    "name": "Urthemiel's Ash",
+    "type": "Elemental Orb",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 72.0,
+    "damage_per_rarity": 7.2,
+    "damage_per_level": 8.8,
+    "maximum_damage": 189.0,
+    "stagger_start": 52.0,
+    "stagger_per_rarity": 7.8,
+    "stagger_per_level": 10.4,
+    "maximum_stagger": 188.0,
+    "effects": {
+      "Effect 1": "+25% Burning duration",
+      "Effect 2": "Burning enemies deal -25% damage for the duration",
+      "Effect 3": "+1 maximum Burning stacks",
+      "Effect 4": "+20% Burning damage per stack"
+    },
+    "acquisition": [
+      "Chest during A Warden's Best Friend",
+      "Chest in Hossberg Wetlands' Flooded Farmlands",
+      "Clara in Hossberg Wetlands",
+      "Chest during The Siege of Weisshaupt",
+      "Faction Shop: Rank 2",
+      "Enemy drop during Something's Coming",
+      "Chest during The Profane and the Lost"
+    ]
+  },
+  {
+    "name": "Veil's Bough",
+    "type": "Longsword",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 60.35,
+    "damage_per_rarity": 7.24,
+    "damage_per_level": 10.96,
+    "maximum_damage": 199.0,
+    "stagger_start": 81.0,
+    "stagger_per_rarity": 12.15,
+    "stagger_per_level": 16.2,
+    "maximum_stagger": 292.0,
+    "effects": {
+      "Effect 1": "+15% Electric Resistance",
+      "Effect 2": "Fire bonus also affects this weapon's base damage.",
+      "Effect 3": "Charged attacks apply Shocked",
+      "Effect 4": "Final attacks against Shocked targets cause lightning to chain to nearby enemies"
+    },
+    "acquisition": [
+      "Quest reward for completing On Blighted Wings or On Deadly Wings",
+      "Chest in the Crossroads' Elvhenan Haven",
+      "Chest during Blood of Arlathan",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Veil's Edge",
+    "type": "Shortbow",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 47.6,
+    "damage_per_rarity": 5.71,
+    "damage_per_level": 9.69,
+    "maximum_damage": 168.0,
+    "stagger_start": 16.0,
+    "stagger_per_rarity": 2.4,
+    "stagger_per_level": 3.2,
+    "maximum_stagger": 58.0,
+    "effects": {
+      "Effect 1": "+50% Arrow regeneration",
+      "Effect 2": "Gain Precision on every third Weakpoint hit",
+      "Effect 3": "+10% Precision effectiveness",
+      "Effect 4": "Critical hits from Precision also Knock Back enemies on hit"
+    },
+    "acquisition": [
+      "Chest during In Entropy's Grasp",
+      "Veil Jumpers Faction Shop: Rank 2",
+      "Crossroads - Converged City",
+      "Dock Town - Thread Market",
+      "Chest during Blood of Arlathan"
+    ]
+  },
+  {
+    "name": "Veilseeker",
+    "type": "Arcane Stave",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 100.0,
+    "damage_per_rarity": 10.0,
+    "damage_per_level": 6.0,
+    "maximum_damage": 200.0,
+    "stagger_start": 78.0,
+    "stagger_per_rarity": 11.7,
+    "stagger_per_level": 15.6,
+    "maximum_stagger": 281.0,
+    "effects": {
+      "Effect 1": "+20% Light attack damage",
+      "Effect 2": "Final attacks with this weapon fire an additional projectile",
+      "Effect 3": "Final attacks with this weapon fire an additional projectile if you have at least 3 Staff Energy charges",
+      "Effect 4": "Final attacks with this weapon create 4 projectiles, each dealing a different magical damage type"
+    },
+    "acquisition": [
+      "Chest during Sea of Blood",
+      "Antivan Crows Faction Shop: Rank 4"
+    ]
+  },
+  {
+    "name": "Veilsong",
+    "type": "Arcane Orb",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 39.0,
+    "damage_per_rarity": 3.9,
+    "damage_per_level": 12.1,
+    "maximum_damage": 176.0,
+    "stagger_start": 84.0,
+    "stagger_per_rarity": 12.6,
+    "stagger_per_level": 16.8,
+    "maximum_stagger": 303.0,
+    "effects": {
+      "Effect 1": "+25% Stagger",
+      "Effect 2": "This weapon deals bonus damage equal to 20% of the enemy's Stagger",
+      "Effect 3": "Enemies hit with this weapon take twice as long to regenerate their Stagger",
+      "Effect 4": "Gain health on Takedown"
+    },
+    "acquisition": [
+      "Chest during In Entropy's Grasp",
+      "Veil Jumpers Faction Shop: Rank 2",
+      "Crossroads - Converged City",
+      "Dock Town - Thread Market",
+      "Chest during Blood of Arlathan"
+    ]
+  },
+  {
+    "name": "Vigilant Greathammer",
+    "type": "Maul",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Epic",
+    "damage_start": 117.0,
+    "damage_per_rarity": 15.21,
+    "damage_per_level": 15.3,
+    "maximum_damage": 331.0,
+    "stagger_start": 212.0,
+    "stagger_per_rarity": 31.8,
+    "stagger_per_level": 42.4,
+    "maximum_stagger": 764.0,
+    "effects": {
+      "Effect 1": "+30 Defense",
+      "Effect 2": "Weapon attacks gain +10% of your Defense as bonus damage",
+      "Effect 3": "Gain 1 Defense for each percent of missing health",
+      "Effect 4": "Gain +20 Defense per active Advantage"
+    },
+    "acquisition": [
+      "Chest during The Siege of Weisshaupt",
+      "Grey Wardens Faction Shop: Rank 4"
+    ]
+  },
+  {
+    "name": "Wedge of Destiny (Aged Ten Years)",
+    "type": "Targe",
+    "owner": "Rook",
+    "unique": true,
+    "base_rarity": "Unique",
+    "damage_start": 42.0,
+    "damage_per_rarity": null,
+    "damage_per_level": null,
+    "maximum_damage": null,
+    "stagger_start": null,
+    "stagger_per_rarity": null,
+    "stagger_per_level": null,
+    "maximum_stagger": null,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": []
+  },
+  {
+    "name": "Weisshaupt's Wail",
+    "type": "Broadsword",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 69.0,
+    "damage_per_rarity": 6.9,
+    "damage_per_level": 10.1,
+    "maximum_damage": 198.0,
+    "stagger_start": 77.0,
+    "stagger_per_rarity": 11.55,
+    "stagger_per_level": 15.4,
+    "maximum_stagger": 278.0,
+    "effects": {
+      "Effect 1": "+15% Light attack damage",
+      "Effect 2": "+20% Light Final attack damage",
+      "Effect 3": "Gain Rally Party for every third Final attack you land",
+      "Effect 4": "Companion cooldowns are reduced by 15% while Rally Party is active"
+    },
+    "acquisition": [
+      "Chest during A Warden's Best Friend",
+      "Chest during The Siege of Weisshaupt",
+      "Grey Wardens faction shop: Rank 3",
+      "Chest during The Profane and the Lost"
+    ]
+  },
+  {
+    "name": "Winged Glaive",
+    "type": "Great Axe",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Uncommon",
+    "damage_start": 124.0,
+    "damage_per_rarity": 16.12,
+    "damage_per_level": 14.6,
+    "maximum_damage": 335.0,
+    "stagger_start": 70.0,
+    "stagger_per_rarity": 10.5,
+    "stagger_per_level": 14.0,
+    "maximum_stagger": 252.0,
+    "effects": {
+      "Effect 1": "+15% Light attack damage",
+      "Effect 2": "+20% Light Final attack damage",
+      "Effect 3": "Gain Rally Party when hitting 3 or more enemies with this weapon",
+      "Effect 4": "Companion cooldowns are reduced by 15% while Rally Party is active"
+    },
+    "acquisition": [
+      "Chest during A Warden's Best Friend",
+      "Chest during The Siege of Weisshaupt",
+      "Grey Wardens faction shop: Rank 3",
+      "Chest during The Profane and the Lost"
+    ]
+  },
+  {
+    "name": "Wintersbreath",
+    "type": "Elemental Orb",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 66.0,
+    "damage_per_rarity": 6.6,
+    "damage_per_level": 9.4,
+    "maximum_damage": 187.0,
+    "stagger_start": 43.0,
+    "stagger_per_rarity": 6.45,
+    "stagger_per_level": 8.6,
+    "maximum_stagger": 155.0,
+    "effects": {
+      "Effect 1": "+30% Charged attack damage",
+      "Effect 2": "+25% damage vs. Chilled enemies",
+      "Effect 3": "Charged attacks apply Chilled",
+      "Effect 4": "Chilled stacks also reduces Cold Resistance"
+    },
+    "acquisition": [
+      "Veil Jumpers Faction Shop: Rank 3",
+      "Enemy drop during Loyal Friends",
+      "Chest in the Crossroad's Heights of Athim (Disrupt and Conquer)",
+      "Chest during Unwanted Guests",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Woodsong Cleaver",
+    "type": "Axe",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 78.0,
+    "damage_per_rarity": 9.36,
+    "damage_per_level": 12.2,
+    "maximum_damage": 238.0,
+    "stagger_start": 50.0,
+    "stagger_per_rarity": 7.5,
+    "stagger_per_level": 10.0,
+    "maximum_stagger": 180.0,
+    "effects": {
+      "Effect 1": "+15% Rage generation",
+      "Effect 2": "+100% Rage generated from taking damage",
+      "Effect 3": "Barrier and Armor damage is increased by 1% for every 2 Rage",
+      "Effect 4": "Regenerate Rage over time while in combat"
+    },
+    "acquisition": [
+      "Veil Jumpers Faction Shop: Rank 3",
+      "Enemy drop during Loyal Friends",
+      "Chest in the Crossroad's Heights of Athim (Disrupt and Conquer)",
+      "Chest during Unwanted Guests",
+      "Black Emporium"
+    ]
+  },
+  {
+    "name": "Woodworker's Mallet",
+    "type": "Maul",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 60.0,
+    "damage_per_rarity": null,
+    "damage_per_level": 21.0,
+    "maximum_damage": 270.0,
+    "stagger_start": 39.0,
+    "stagger_per_rarity": null,
+    "stagger_per_level": 7.8,
+    "maximum_stagger": 117.0,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Given at the start of the game"
+    ]
+  },
+  {
+    "name": "Worn Buckler",
+    "type": "Targe",
+    "owner": "Rook",
+    "unique": false,
+    "base_rarity": "Common",
+    "damage_start": 50.0,
+    "damage_per_rarity": null,
+    "damage_per_level": 16.0,
+    "maximum_damage": 210.0,
+    "stagger_start": 25.0,
+    "stagger_per_rarity": null,
+    "stagger_per_level": 5.0,
+    "maximum_stagger": 75.0,
+    "effects": {
+      "Effect 1": null,
+      "Effect 2": null,
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Given at the start of the game"
+    ]
+  },
+  {
+    "name": "Battlehorn",
+    "type": "Axe",
+    "owner": "Taash",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 128.0,
+    "damage_per_rarity": 15.36,
+    "damage_per_level": 7.2,
+    "maximum_damage": 262.0,
+    "stagger_start": 62.0,
+    "stagger_per_rarity": 9.3,
+    "stagger_per_level": 12.4,
+    "maximum_stagger": 224.0,
+    "effects": {
+      "Effect 1": "Attack My Target applies Vulnerability to Fire damage (30-second cooldown)",
+      "Effect 2": "Vulnerability to Fire damage is increased by +25%",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest in Hossberg Wetlands' Gaspin Manor",
+      "Chest in Dock Town's Catacombs"
+    ]
+  },
+  {
+    "name": "Golden Locus",
+    "type": "Axe",
+    "owner": "Taash",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 108.0,
+    "damage_per_rarity": 12.96,
+    "damage_per_level": 9.2,
+    "maximum_damage": 252.0,
+    "stagger_start": 105.0,
+    "stagger_per_rarity": 15.75,
+    "stagger_per_level": 21.0,
+    "maximum_stagger": 378.0,
+    "effects": {
+      "Effect 1": "Attack My Target deals +25% damage vs. health; this bonus is doubled vs. Dragons",
+      "Effect 2": "Attack My Target's damage bonus is now tripled vs. Dragons",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Lords of Fortune Faction Shop: Rank 1",
+      "Chest in Grand Necropolis' Cascades"
+    ]
+  },
+  {
+    "name": "Jade Cleaver",
+    "type": "Axe",
+    "owner": "Taash",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 126.0,
+    "damage_per_rarity": 15.12,
+    "damage_per_level": 8.4,
+    "maximum_damage": 271.0,
+    "stagger_start": 70.0,
+    "stagger_per_rarity": 10.5,
+    "stagger_per_level": 14.0,
+    "maximum_stagger": 252.0,
+    "effects": {
+      "Effect 1": "The entire party gets +1 maximum Burning stacks",
+      "Effect 2": "Taash's basic attacks can interrupt enemies with maximum Burning stacks",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Chest in Necropolis Halls' The Path of Sighs",
+      "Lords of Fortune Faction Shop: Rank 2"
+    ]
+  },
+  {
+    "name": "Treasure",
+    "type": "Axe",
+    "owner": "Taash",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 83.0,
+    "damage_per_rarity": 9.96,
+    "damage_per_level": 12.7,
+    "maximum_damage": 250.0,
+    "stagger_start": 71.0,
+    "stagger_per_rarity": 10.65,
+    "stagger_per_level": 14.2,
+    "maximum_stagger": 256.0,
+    "effects": {
+      "Effect 1": "Taash gains +25% Weapon damage",
+      "Effect 2": "Taash's Weapon attacks are always Critical vs. Knocked Down enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Starting equipment for Taash",
+      "Chest in Rivain Coast's Clifftops"
+    ]
+  },
+  {
+    "name": "Tusk of Glory",
+    "type": "Axe",
+    "owner": "Taash",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 142.0,
+    "damage_per_rarity": 17.04,
+    "damage_per_level": 5.8,
+    "maximum_damage": 269.0,
+    "stagger_start": 99.0,
+    "stagger_per_rarity": 14.85,
+    "stagger_per_level": 19.8,
+    "maximum_stagger": 357.0,
+    "effects": {
+      "Effect 1": "Attack My Target applies Taunted: does not affect some of the strongest boss enemies (30-second cooldown)",
+      "Effect 2": "Taash deals +50% damage vs. Taunted enemies",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Lords of Fortune Faction Shop: Rank 3",
+      "Chest in Treviso's Drowned District"
+    ]
+  },
+  {
+    "name": "Viridian Tusk",
+    "type": "Axe",
+    "owner": "Taash",
+    "unique": false,
+    "base_rarity": "Rare",
+    "damage_start": 128.0,
+    "damage_per_rarity": 15.36,
+    "damage_per_level": 8.2,
+    "maximum_damage": 272.0,
+    "stagger_start": 89.0,
+    "stagger_per_rarity": 13.35,
+    "stagger_per_level": 17.8,
+    "maximum_stagger": 321.0,
+    "effects": {
+      "Effect 1": "Taunted Dragons take +50% damage",
+      "Effect 2": "Applying Taunted to Dragons deals 400 damage",
+      "Effect 3": null,
+      "Effect 4": null
+    },
+    "acquisition": [
+      "Lords of Fortune Faction Shop: Rank 3",
+      "Chest in Hossberg Wetlands' Gaspin Manor"
+    ]
+  }
+]
