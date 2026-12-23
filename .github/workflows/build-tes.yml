@@ -124,12 +124,12 @@ jobs:
 
   # ──────────────────────────────────────────────────────────────────────────
   # macOS (Apple Silicon native; runs on Intel Macs via Rosetta 2)
-  # macos-13 (Intel runner) was retired by GitHub; a single ARM build covers
-  # both architectures because macOS Rosetta 2 is transparent for this app.
+  # Pin to macos-14 (arm64) rather than macos-latest (macos-15) to avoid the
+  # arm64 runner capacity constraints that plague the bleeding-edge pool.
   # ──────────────────────────────────────────────────────────────────────────
   build-macos:
     name: Build macOS
-    runs-on: macos-latest
+    runs-on: macos-14
     steps:
       - uses: actions/checkout@v4
 
