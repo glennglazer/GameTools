@@ -3,6 +3,10 @@
     "tes-gametools": {
       "command": "python3.11",
       "args": ["TES/mcp/tes_mcp_server.py"]
+    },
+    "da-gametools": {
+      "command": "python3.11",
+      "args": ["DA/mcp/da_mcp_server.py"]
     }
   }
 }
