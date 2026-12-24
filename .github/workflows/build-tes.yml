@@ -124,12 +124,13 @@ jobs:
 
   # ──────────────────────────────────────────────────────────────────────────
   # macOS (Apple Silicon native; runs on Intel Macs via Rosetta 2)
-  # Pin to macos-14 (arm64) rather than macos-latest (macos-15) to avoid the
-  # arm64 runner capacity constraints that plague the bleeding-edge pool.
+  # Uses macos-latest.  arm64-specific labels (macos-14, macos-15) require a
+  # plan tier this account does not have.  macos-latest may queue during peak
+  # hours but will eventually acquire a runner.
   # ──────────────────────────────────────────────────────────────────────────
   build-macos:
     name: Build macOS
-    runs-on: macos-14
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
 
