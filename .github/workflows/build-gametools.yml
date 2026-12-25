@@ -1,20 +1,20 @@
-# GameTools TES — Cross-platform release build
+# GameTools — Cross-platform release build
 #
-# Trigger: push a tag matching tes-v* (e.g.  git tag tes-v1.0.0 && git push --tags)
+# Trigger: push a tag matching gametools-v* (e.g.  git tag gametools-v1.0.0 && git push --tags)
 #
 # Produces two artifacts uploaded to a GitHub Release:
-#   GameTools_TES_<version>_Setup.exe    (Windows installer via NSIS)
-#   GameTools_TES_<version>_macOS.dmg   (macOS, Apple Silicon native; runs on Intel via Rosetta 2)
+#   GameTools_<version>_Setup.exe    (Windows installer via NSIS)
+#   GameTools_<version>_macOS.dmg   (macOS, Apple Silicon native; runs on Intel via Rosetta 2)
 #
 # IMPORTANT: No Anthropic credentials are stored here or bundled into the
 # executables.  Users supply their own API key on first run.
 
-name: Build TES Release
+name: Build GameTools Release
 
 on:
   push:
     tags:
-      - 'tes-v*'
+      - 'gametools-v*'
 
 permissions:
   contents: write   # needed to create a GitHub Release
@@ -37,12 +37,12 @@ jobs:
       - name: Parse version from tag
         id: version
         shell: bash
-        run: echo "VERSION=${GITHUB_REF_NAME#tes-v}" >> "$GITHUB_OUTPUT"
+        run: echo "VERSION=${GITHUB_REF_NAME#gametools-v}" >> "$GITHUB_OUTPUT"
 
       - name: Install build dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install -r TES/executables/src/requirements.txt nuitka zstandard
+          python -m pip install -r executables/src/requirements.txt nuitka zstandard
 
       - name: Compile with Nuitka (standalone directory)
         # --onefile is NOT used: it extracts to %TEMP% at runtime, which means
@@ -53,11 +53,14 @@ jobs:
           python -m nuitka \
             --standalone \
             --windows-console-mode=disable \
-            --windows-icon-from-ico=TES/executables/assets/gametools.ico \
-            --include-data-dir=TES/executables/src/ui=ui \
-            --include-data-dir=TES/mcp=rag \
-            --include-data-files=TES/database/gametools.sqlite3=data/gametools.sqlite3 \
-            --output-filename=GameToolsTES.exe \
+            --windows-icon-from-ico=executables/assets/gametools.ico \
+            --include-data-dir=executables/src/ui=ui \
+            --include-data-dir=TES/mcp=rag/tes \
+            --include-data-dir=DA/mcp=rag/da \
+            --include-data-files=TES/database/gametools.sqlite3=data/tes/gametools.sqlite3 \
+            --include-data-files=DA/database/gametools.sqlite3=data/da/gametools.sqlite3 \
+            --include-data-files=DA/Awakening/database/gametools.sqlite3=data/awakening/gametools.sqlite3 \
+            --output-filename=GameTools.exe \
             --output-dir=build_out \
             --assume-yes-for-downloads \
             --nofollow-import-to=uvloop \
@@ -65,7 +68,7 @@ jobs:
             --nofollow-import-to=httptools \
             --include-module=h11 \
             --include-module=asyncio.windows_events \
-            TES/executables/src/main.py
+            executables/src/main.py
 
       - name: Install NSIS
         shell: pwsh
@@ -99,7 +102,7 @@ jobs:
           }
           Write-Host "NSIS: $NsisExe"
 
-          $NsiScript = (Join-Path (Get-Location) "TES\executables\scripts\wintel\gametools_tes.nsi")
+          $NsiScript = (Join-Path (Get-Location) "executables\scripts\wintel\gametools.nsi")
           $OutDir    = (Join-Path (Get-Location) "dist_out")
           & "$NsisExe" `
             "/DVERSION=$VERSION" `
@@ -112,14 +115,14 @@ jobs:
         shell: bash
         run: |
           VERSION="${{ steps.version.outputs.VERSION }}"
-          mv "dist_out/GameTools_TES_Setup_${VERSION}.exe" \
-             "dist_out/GameTools_TES_${VERSION}_Setup.exe" || true
+          mv "dist_out/GameTools_Setup_${VERSION}.exe" \
+             "dist_out/GameTools_${VERSION}_Setup.exe" || true
 
       - name: Upload Windows artifact
         uses: actions/upload-artifact@v4
         with:
           name: windows-installer
-          path: dist_out/GameTools_TES_*_Setup.exe
+          path: dist_out/GameTools_*_Setup.exe
           if-no-files-found: error
 
   # ──────────────────────────────────────────────────────────────────────────
@@ -142,11 +145,11 @@ jobs:
 
       - name: Parse version from tag
         id: version
-        run: echo "VERSION=${GITHUB_REF_NAME#tes-v}" >> "$GITHUB_OUTPUT"
+        run: echo "VERSION=${GITHUB_REF_NAME#gametools-v}" >> "$GITHUB_OUTPUT"
 
       - name: Install build dependencies
         run: |
-          pip install -r TES/executables/src/requirements.txt nuitka zstandard
+          pip install -r executables/src/requirements.txt nuitka zstandard
           brew install create-dmg || true
 
       - name: Compile with Nuitka
@@ -158,21 +161,24 @@ jobs:
           python -m nuitka \
             --standalone \
             --macos-create-app-bundle \
-            --macos-app-name="GameTools TES" \
+            --macos-app-name="GameTools" \
             --macos-app-version="${{ steps.version.outputs.VERSION }}" \
-            --macos-app-icon=TES/executables/assets/gametools.icns \
-            --include-data-dir=TES/executables/src/ui=ui \
-            --include-data-dir=TES/mcp=rag \
-            --include-data-files=TES/database/gametools.sqlite3=data/gametools.sqlite3 \
-            --output-filename=GameToolsTES \
+            --macos-app-icon=executables/assets/gametools.icns \
+            --include-data-dir=executables/src/ui=ui \
+            --include-data-dir=TES/mcp=rag/tes \
+            --include-data-dir=DA/mcp=rag/da \
+            --include-data-files=TES/database/gametools.sqlite3=data/tes/gametools.sqlite3 \
+            --include-data-files=DA/database/gametools.sqlite3=data/da/gametools.sqlite3 \
+            --include-data-files=DA/Awakening/database/gametools.sqlite3=data/awakening/gametools.sqlite3 \
+            --output-filename=GameTools \
             --output-dir=build_out \
             --assume-yes-for-downloads \
             --enable-plugin=anti-bloat \
-            TES/executables/src/main.py
+            executables/src/main.py
 
       - name: Locate, rename, sign, and package DMG
         # Nuitka names the bundle from the input module (main.py → main.app),
-        # not --output-filename.  Rename to "GameTools TES.app" so users see
+        # not --output-filename.  Rename to "GameTools.app" so users see
         # the proper name in their Applications folder.
         run: |
           echo "=== Nuitka output ==="
@@ -186,7 +192,7 @@ jobs:
           echo "Found: $APP_BUNDLE"
 
           # Rename to the user-visible name if Nuitka used a different name
-          FINAL_BUNDLE="$(dirname "$APP_BUNDLE")/GameTools TES.app"
+          FINAL_BUNDLE="$(dirname "$APP_BUNDLE")/GameTools.app"
           if [ "$APP_BUNDLE" != "$FINAL_BUNDLE" ]; then
             mv "$APP_BUNDLE" "$FINAL_BUNDLE"
           fi
@@ -197,24 +203,24 @@ jobs:
           mkdir -p dist_out
           VERSION="${{ steps.version.outputs.VERSION }}"
           create-dmg \
-            --volname "GameTools TES" \
+            --volname "GameTools" \
             --volicon "TES/executables/assets/gametools.icns" \
             --window-size 540 360 \
             --icon-size 128 \
-            --icon "GameTools TES.app" 140 180 \
+            --icon "GameTools.app" 140 180 \
             --app-drop-link 400 180 \
-            "dist_out/GameTools_TES_${VERSION}_macOS.dmg" \
+            "dist_out/GameTools_${VERSION}_macOS.dmg" \
             "$FINAL_BUNDLE" || \
-          hdiutil create -volname "GameTools TES" \
+          hdiutil create -volname "GameTools" \
             -srcfolder "$FINAL_BUNDLE" \
             -ov -format UDZO \
-            "dist_out/GameTools_TES_${VERSION}_macOS.dmg"
+            "dist_out/GameTools_${VERSION}_macOS.dmg"
 
       - name: Upload macOS artifact
         uses: actions/upload-artifact@v4
         with:
           name: macos-dmg
-          path: dist_out/GameTools_TES_*_macOS.dmg
+          path: dist_out/GameTools_*_macOS.dmg
           if-no-files-found: warn
 
   # ──────────────────────────────────────────────────────────────────────────
@@ -228,7 +234,7 @@ jobs:
     steps:
       - name: Parse version from tag
         id: version
-        run: echo "VERSION=${GITHUB_REF_NAME#tes-v}" >> "$GITHUB_OUTPUT"
+        run: echo "VERSION=${GITHUB_REF_NAME#gametools-v}" >> "$GITHUB_OUTPUT"
 
       - uses: actions/checkout@v4
 
@@ -246,36 +252,37 @@ jobs:
           path: release_assets/
 
       - name: Add README to release assets
-        run: cp TES/executables/README.md release_assets/README.md
+        run: cp TES/executables/README.md release_assets/README.md 2>/dev/null || cp executables/README.md release_assets/README.md 2>/dev/null || echo "No README found (skipping)"
 
       - name: Create Release
         uses: softprops/action-gh-release@v2.3.2
         with:
-          name: "GameTools TES v${{ steps.version.outputs.VERSION }}"
+          name: "GameTools v${{ steps.version.outputs.VERSION }}"
           tag_name: ${{ github.ref_name }}
           draft: false
           prerelease: false
           body: |
-            ## GameTools TES v${{ steps.version.outputs.VERSION }}
+            ## GameTools v${{ steps.version.outputs.VERSION }}
 
-            Crafting assistant for Morrowind, Oblivion, and Skyrim.
+            Crafting assistant for **The Elder Scrolls** (Morrowind, Oblivion, Skyrim) and **Dragon Age** (Origins, Awakening, DA2, Inquisition, The Veilguard).
 
             ### Downloads
             | Platform | File |
             |---|---|
-            | Windows 10/11 (x64) | `GameTools_TES_${{ steps.version.outputs.VERSION }}_Setup.exe` |
-            | macOS (Apple Silicon + Intel via Rosetta 2) | `GameTools_TES_${{ steps.version.outputs.VERSION }}_macOS.dmg` *(if present — see note below)* |
+            | Windows 10/11 (x64) | `GameTools_${{ steps.version.outputs.VERSION }}_Setup.exe` |
+            | macOS (Apple Silicon + Intel via Rosetta 2) | `GameTools_${{ steps.version.outputs.VERSION }}_macOS.dmg` *(if present — see note below)* |
 
             > **macOS**: The .dmg is built on a best-effort basis. If it is not attached to this
-            > release, macOS users can run the app directly from source: `pip install -r TES/executables/src/requirements.txt && python TES/executables/src/main.py`
+            > release, macOS users can run the app directly from source: `pip install -r executables/src/requirements.txt && python executables/src/main.py`
 
             📄 **See `README.md` in this release for installation instructions and first-time setup.**
 
             ### First-time setup
             1. Install the app for your platform (see README for OS security prompts)
-            2. Launch GameTools TES — your browser opens automatically
+            2. Launch GameTools — your browser opens automatically
             3. Click ⚙ Settings and enter your [Anthropic API key](https://console.anthropic.com)
-            4. Start asking questions!
+            4. Use the sidebar tabs to switch between TES and Dragon Age franchises
+            5. Start asking questions!
 
             > **Your API key is never included in this release.** It is stored in your
             > OS credential store (Windows Credential Manager / macOS Keychain) after you enter it.

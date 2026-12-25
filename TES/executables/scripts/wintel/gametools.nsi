@@ -1,4 +1,4 @@
-; GameTools TES — NSIS Installer Script
+; GameTools — NSIS Installer Script
 ; Requires NSIS 3.x (https://nsis.sourceforge.io/Download)
 ; Called by build_windows.ps1 (or CI) with:
 ;   /DVERSION=x.y.z  /DSRC_DIR=<abs-path-to-standalone-dist-dir>  /DOUT_DIR=<abs-path>
@@ -22,7 +22,7 @@ SetCompressor /SOLID lzma
   !define VERSION "1.0.0"
 !endif
 !ifndef SRC_DIR
-  !define SRC_DIR "GameToolsTES.dist"
+  !define SRC_DIR "GameTools.dist"
 !endif
 !ifndef OUT_DIR
   !define OUT_DIR "."
@@ -30,19 +30,19 @@ SetCompressor /SOLID lzma
 
 ; ── Installer metadata ────────────────────────────────────────────────────────
 Name "GameTools — The Elder Scrolls"
-OutFile "${OUT_DIR}\GameTools_TES_Setup_${VERSION}.exe"
-InstallDir "$PROGRAMFILES64\GameTools TES"
-InstallDirRegKey HKLM "Software\GameTools\TES" "InstallDir"
+OutFile "${OUT_DIR}\GameTools_Setup_${VERSION}.exe"
+InstallDir "$PROGRAMFILES64\GameTools"
+InstallDirRegKey HKLM "Software\GameTools" "InstallDir"
 RequestExecutionLevel admin
 ShowInstDetails show
 
 ; ── Branding ──────────────────────────────────────────────────────────────────
-BrandingText "GameTools TES v${VERSION}"
-Caption "GameTools TES v${VERSION} Setup"
+BrandingText "GameTools v${VERSION}"
+Caption "GameTools v${VERSION} Setup"
 
 ; ── Registry key for Programs and Features ────────────────────────────────────
-!define UNINSTALL_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\GameToolsTES"
-!define APP_KEY       "Software\GameTools\TES"
+!define UNINSTALL_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\GameTools"
+!define APP_KEY       "Software\GameTools"
 
 ; ── Pages ─────────────────────────────────────────────────────────────────────
 Page license
@@ -56,7 +56,7 @@ LicenseData "${__FILEDIR__}\..\..\..\..\LICENSE.txt"
 
 ; ── Sections ──────────────────────────────────────────────────────────────────
 
-Section "GameTools TES (required)" SecMain
+Section "GameTools (required)" SecMain
   SectionIn RO   ; required, cannot be unchecked
 
   SetOutPath "$INSTDIR"
@@ -90,17 +90,17 @@ Section "GameTools TES (required)" SecMain
   WriteUninstaller "$INSTDIR\Uninstall.exe"
 
   ; ── Start Menu shortcut ──────────────────────────────────────────────────
-  CreateDirectory "$SMPROGRAMS\GameTools TES"
-  CreateShortcut  "$SMPROGRAMS\GameTools TES\GameTools TES.lnk" \
-                  "$INSTDIR\GameToolsTES.exe" "" "$INSTDIR\GameToolsTES.exe" 0 \
+  CreateDirectory "$SMPROGRAMS\GameTools"
+  CreateShortcut  "$SMPROGRAMS\GameTools\GameTools.lnk" \
+                  "$INSTDIR\GameTools.exe" "" "$INSTDIR\GameTools.exe" 0 \
                   SW_SHOWNORMAL "" "GameTools — The Elder Scrolls Crafting Assistant"
 
 SectionEnd
 
 
 Section "Desktop Shortcut" SecDesktop
-  CreateShortcut "$DESKTOP\GameTools TES.lnk" \
-                 "$INSTDIR\GameToolsTES.exe" "" "$INSTDIR\GameToolsTES.exe" 0
+  CreateShortcut "$DESKTOP\GameTools.lnk" \
+                 "$INSTDIR\GameTools.exe" "" "$INSTDIR\GameTools.exe" 0
 SectionEnd
 
 
@@ -108,9 +108,9 @@ SectionEnd
 
 Section "Uninstall"
   ; Remove shortcuts
-  Delete "$SMPROGRAMS\GameTools TES\GameTools TES.lnk"
-  RMDir  "$SMPROGRAMS\GameTools TES"
-  Delete "$DESKTOP\GameTools TES.lnk"
+  Delete "$SMPROGRAMS\GameTools\GameTools.lnk"
+  RMDir  "$SMPROGRAMS\GameTools"
+  Delete "$DESKTOP\GameTools.lnk"
 
   ; Remove registry entries
   DeleteRegKey HKLM "${UNINSTALL_KEY}"
