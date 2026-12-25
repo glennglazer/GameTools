@@ -5,8 +5,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.75 Dexterity",
+    "offense_slot": "+3% Flanking damage bonus",
+    "defense_slot": "+3.5% cold damage resistance",
     "acquisition": "* Looted from Avvar in the Frostback Basin.",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Avvar Twill",
@@ -14,8 +17,11 @@
     "tier": 4,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+2 Willpower",
+    "offense_slot": "+2.25% chance to heal on kill",
+    "defense_slot": "+4% Spirit damage resistance",
     "acquisition": "* Rewarded upon completing A Cultured Exchange war table operation with Josephine. (x5) * Looted in the Frostback Basin, from a chest found at an Avvar chest during the side quest Jawbreaker. (x8) * Looted from the Hakkonite champion at Razikale's Reach in the Frostback Basin. (12-16) * Looted in the Old Temple, from a chest found next to a Hakkon Weapon Veilfire schematic; head to the end of the second hallway situated on the right. (x8) * Looted from a chest next to another Hakkon Weapon Veilfire schematic in the room just prior to final standoff with Gurd Harofsen. (x8) * Looted from Revenant Gurd Harofsen during the main quest Ameridan's End. (14-20)",
-    "value": 19049
+    "value": 19.049
   },
   {
     "name": "Cotton",
@@ -23,8 +29,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Willpower",
+    "offense_slot": "+1.5% chance to heal on kill",
+    "defense_slot": "+2% healing bonus from all sources",
     "acquisition": "* Random loot from . * Looted from One-Handed Warrior Bandits and Outlaws in the Hinterlands. * Looted from Blades of Hessarian on the Coast. * Looted from One-Handed Warrior Highwaymen in Crestwood. * Available at the Skyhold Customization Merchant for (infinite amount). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Dales Loden Wool",
@@ -32,8 +41,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.75 Magic",
+    "offense_slot": "+3% Barrier damage bonus",
+    "defense_slot": "+1.75% Magic defense",
     "acquisition": "* Random loot from . * Looted from Red Templars on the Coast, the Hissing Wastes, Emprise du Lion and the Arbor Wilds. * Available at Emporium's Crafting Materials for (x100). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Darkened Samite",
@@ -41,17 +53,23 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.5 Willpower",
+    "offense_slot": "+1.75% chance to heal on kill",
+    "defense_slot": "+3% spirit damage resistance",
     "acquisition": "* Random loot from . * Looted from Venatori Zealots in the Hinterlands and the Approach. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Dragon Webbing",
     "material_type": "Cloth",
     "tier": 4,
-    "primary": "High armor rating",
+    "primary": "Very High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Willpower / +1 Magic",
+    "offense_slot": "+3.5% critical damage",
+    "defense_slot": "+4% fire damage resistance",
     "acquisition": "* Looted from high dragons. * Available at Emporium's Crafting Materials for (x20). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x150). * Looted in Storm Coast Fissure, from the southeast canister located within the Legion of the Dead Camp (x20). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 19049
+    "value": 19.049
   },
   {
     "name": "Everknit Wool",
@@ -59,8 +77,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.5 Magic",
+    "offense_slot": "+2.5% Barrier Damage Bonus",
+    "defense_slot": "+1.5% Magic Defense",
     "acquisition": "* Random loot from . * Looted from Red Templars. * Looted from enemies in Caer Oswin. * Looted from Giants in Emprise du Lion and Emerald Graves. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Highever Weave",
@@ -68,8 +89,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Magic / +0.5 Willpower",
+    "offense_slot": "+1.5% attack",
+    "defense_slot": "+3% electric damage resistance",
     "acquisition": "* Random loot from . * Looted from Carta and Darkspawn in Valammar. * Looted from Hurlocks and Ghouls on the Coast and in the Still Ruins. * Looted from Venatori Marksman in Din'an Hanin and the Approach. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 6299
+    "value": 6.299
   },
   {
     "name": "Imperial Vestment Cotton",
@@ -77,8 +101,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.75 Willpower",
+    "offense_slot": "+2% Chance to heal on kill",
+    "defense_slot": "+3% Healing from all sources",
     "acquisition": "* Random loot from . * Looted from Sentinel Elves in the Arbor Wilds and the Temple of Mythal. * Looted from Venatori in the Hissing Wastes and during Iron Bull's companion quest Demands of the Qun. * Available at Emporium's Crafting Materials for (x100). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Infused Vyrantium Samite",
@@ -86,8 +113,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.75 Willpower",
+    "offense_slot": "+2% Chance to heal on kill",
+    "defense_slot": "+3.5% Spirit damage resistance",
     "acquisition": "* Random loot from . * Looted from Venatori in the Hissing Wastes. * Ten looted behind a locked door in the Still Ruins located in the Western Approach. * Available at Emporium's Crafting Materials for (x100). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "King's Willow Weave",
@@ -95,8 +125,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Magic / +0.75 Willpower",
+    "offense_slot": "+1.75% Attack",
+    "defense_slot": "+3.5% Electric damage resistance",
     "acquisition": "* Random loot from . * Looted from Darkspawn and Ghouls in Emprise du Lion. * Looted from Venatori in the Hissing Wastes. * Available at Emporium's Crafting Materials for (x100). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Lambswool",
@@ -104,8 +137,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Magic",
+    "offense_slot": "+2% barrier damage bonus",
+    "defense_slot": "+1% magic defense",
     "acquisition": "* Random loot from . * Looted in the Hinterlands from Templars Knights and Templar Archers during the Mage-Templar War. * Reward from Inquisition perk The Rare Stocks. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Lustrous Cotton",
@@ -113,8 +149,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.5 Willpower",
+    "offense_slot": "+1.75% chance to heal on kill",
+    "defense_slot": "+2.5% healing from all sources",
     "acquisition": "* Random loot from . * Looted from One-Handed Warrior Outlaws and Outlaw Archers in the Hinterlands. * Ten looted within Villa Maurel located in the Emerald Graves. * Looted from One-Handed Warrior White Claws in the Approach. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Plaideweave",
@@ -122,8 +161,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Magic",
+    "offense_slot": "+1% attack",
+    "defense_slot": "+2.5% electric resistance",
     "acquisition": "* Random loot from . * Looted from Archer Highwaymen in Crestwood. * Looted from East Road Bandits in the Hinterlands. * Looted from Carta members and Hurlocks in Valammar. * Looted from Darkspawn in Crestwood, the Coast, Coracavus and the Approach. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Plush Fustian Velvet",
@@ -131,8 +173,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Magic / +0.75 Willpower",
+    "offense_slot": "+1.75% Attack",
+    "defense_slot": "+3.5% Electric damage resistance",
     "acquisition": "* Random loot from . * Looted from Red Templar Knights and Marksmen on the Coast, the Emerald Graves, Emprise du Lion and the Arbor Wilds. * Looted from Grey Warden Spellbinders in Adamant Fortress during Here Lies the Abyss. * Six from Gather Cloth war table operation with Leliana (repeatable). * Available at Emporium's Crafting Materials for (x100). Inquisitor must be level 16+. * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 14399
+    "value": 14.399
   },
   {
     "name": "Ring Velvet",
@@ -140,8 +185,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Magic / +0.5 Willpower",
+    "offense_slot": "+1.5% attack",
+    "defense_slot": "+3% electric damage resistance",
     "acquisition": "* Random loot from . * Looted from Freemen on the Plains. * Looted from Harlequins in the Winter Palace. * Looted from Raider Footpad White Claws in Western Approach. * Looted from Corpses in the Cradle of Sulevin, Chateau d'Onterre, the Plains, the Lost Temple of Dirthamen, the Solasan Temple and corpses that spawn from fire in the Fallow Mire. * Two from Gather Cloth war table operation with Josephine alongside four Velveteen after Capturing Suledin Keep (repeatable). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Royale Sea Silk",
@@ -149,8 +197,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.75 Magic",
+    "offense_slot": "+3% Barrier damage bonus",
+    "defense_slot": "+1.75% Magic defense",
     "acquisition": "* Random loot from . * Looted from revenants. * Looted from Venatori in the Hissing Wastes. * Available at Emporium's Crafting Materials for (x100). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Samite",
@@ -158,8 +209,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Willpower",
+    "offense_slot": "+1.5% chance to heal on kill",
+    "defense_slot": "+2.5% spirit damage resistance",
     "acquisition": "* Random loot from . * Looted from One-Handed Warrior Bandits and Outlaws in the Hinterlands. * Looted from One-Handed Warrior Highwaymen in Crestwood. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Silk",
@@ -167,8 +221,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Magic",
+    "offense_slot": "+2% barrier damage bonus",
+    "defense_slot": "+1% magic defense",
     "acquisition": "* Random loot from . * Looted from Sellswords and Rebel Spellbinders in the Hinterlands during the Mage-Templar War. * Available at the Skyhold Customization Merchant for (infinite amount). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Silk Brocade",
@@ -176,8 +233,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.5 Magic",
+    "offense_slot": "+2.5% Barrier Damage Bonus",
+    "defense_slot": "+1.5% Magic Defense",
     "acquisition": "* Random loot from . * Looted from Highwaymen Prowlers in Crestwood. * Looted from Freemen on the Plains. * Looted from Venatori Spellbinders in Din'an Hanin, the Hinterlands, the Forbidden Oasis, the Approach and the Graves. * Looted from Carta Dwarves in Valammar. * Looted from Arcane Horrors. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Silken Nether Cloth",
@@ -185,8 +245,11 @@
     "tier": 4,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+2 Magic",
+    "offense_slot": "+3.5% Barrier damage bonus",
+    "defense_slot": "+2% Magic defense",
     "acquisition": "* Looted in the Frostback Basin, from a chest found within the east vault of Razikale's Reach. (x18) * Looted from the Ice Giant located at Cloudcap Lake. (22-33) * Looted from a found near the Ice Giant. (x7) * Looted from small camp located atop the cliff face positioned just north of the Ice Giant. (x9) * Looted from a , found in a secluded corner, within the cave situated just north of the River Inquisition Camp. (x11)",
-    "value": 19049
+    "value": 19.049
   },
   {
     "name": "Velveteen",
@@ -194,8 +257,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Magic",
+    "offense_slot": "+1% attack",
+    "defense_slot": "+2.5% electric damage resistance",
     "acquisition": "* Random loot from . * Looted from Outlaw Archers in the Hinterlands. * Looted from Archer Highwaymen in Crestwood. * Looted from Blades of Hessarian on the Coast. * Looted from Corpses in the Lost Temple of Dirthamen. * Six from Gather Cloth war table operation with Cullen after Capturing Suledin Keep (repeatable). * Available at the Skyhold Customization Merchant for (infinite amount). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "August Ram Leather",
@@ -203,8 +269,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.5 Dexterity",
+    "offense_slot": "+2.5% flanking damage bonus",
+    "defense_slot": "+3% cold damage resistance",
     "acquisition": "* Random loot from . * Looted from august rams in Emprise du Lion, the Emerald Graves and the Hissing Wastes. * Looted in Hinterlands from a chest on the far north side of the Blood Cliffs region. * Six from Gather Leather war table operation with Josephine (repeatable). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Bear Hide",
@@ -212,8 +281,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.5 Dexterity",
+    "offense_slot": "+1.5% critical chance",
+    "defense_slot": "+3% cold damage resistance",
     "acquisition": "* Random loot from . * Looted from bears in the Hinterlands and on the Coast. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Bronto Hide",
@@ -221,8 +293,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Cunning",
+    "offense_slot": "+2% critical damage",
+    "defense_slot": "+1% ranged defense",
     "acquisition": "* Random loot from . * Looted from brontos in the Emerald Graves. * Available at the Crossroads Merchant for (infinite amount). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Canine Leather",
@@ -230,8 +305,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Dexterity",
+    "offense_slot": "+2% flanking damage bonus",
+    "defense_slot": "+2.5% cold damage resistance",
     "acquisition": "* Random loot from . * Looted from black wolves, hyenas and mabaris. * Three from Gather Leather war table operation with Cullen after Capturing Suledin Keep (repeatable). * Available at the Crossroads Merchant for (infinite amount). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Craggy Skin",
@@ -239,8 +317,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.75 Cunning",
+    "offense_slot": "+3% critical damage",
+    "defense_slot": "+1.75% ranged defense",
     "acquisition": "* Looted from bogfishers only in the Frostback Basin. * Available at Emporium's Crafting Materials for (x100). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Deepstalker Hide",
@@ -248,17 +329,23 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Dexterity",
+    "offense_slot": "+1% chance to sunder target on hit",
+    "defense_slot": "+1% chance to sunder attacker on being hit",
     "acquisition": "* Random loot from . * Looted from deepstalkers in Crestwood and on the Coast. * Looted from the deepstalkers in the Deep Roads. * Looted from the Gibbering horror in the Raw Fade during the main quest Here Lies the Abyss. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Dragon Scales",
     "material_type": "Leather",
     "tier": 4,
-    "primary": "High armor rating",
+    "primary": "Very High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Cunning / +1 Dexterity",
+    "offense_slot": "+3.5% armor penetration",
+    "defense_slot": "+4% fire damage resistance",
     "acquisition": "* Looted from high dragons. * Available at Emporium's Crafting Materials for (x20). * Available by the Crafting Materials Merchant in the Legion of the Dead Camp for (x150). * Looted in Storm Coast Fissure, from the southeast canister located within the Legion of the Dead Camp (x20). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 19049
+    "value": 19.049
   },
   {
     "name": "Dragonling Scales",
@@ -266,8 +353,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Dexterity",
+    "offense_slot": "+1% chance to sunder target on hit",
+    "defense_slot": "+2.5% fire damage resistance",
     "acquisition": "* Random loot from . * Looted from dragonlings. * Available at the Crossroads Merchant for (infinite amount). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Druffalo Hide",
@@ -275,8 +365,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Dexterity",
+    "offense_slot": "+1% critical chance",
+    "defense_slot": "+2.5% cold damage resistance",
     "acquisition": "* Random loot from . * Looted from druffalos in Crestwood, Haven and the Hinterlands. * Available at the Crossroads Merchant for (infinite amount). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 2999
+    "value": 2.999
   },
   {
     "name": "Fennec Fur",
@@ -284,8 +377,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Dexterity",
+    "offense_slot": "+1% critical chance",
+    "defense_slot": "+2.5% cold damage resistance",
     "acquisition": "* Random loot from . * Looted from fennecs. * Available at the Crossroads Merchant for (infinite amount). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Gurgut Webbing",
@@ -293,8 +389,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Dexterity / +0.5 Cunning",
+    "offense_slot": "+1.5% chance to sunder target on hit",
+    "defense_slot": "+3% fire damage resistance",
     "acquisition": "* Random loot from . * Looted from gurguts on the Plains. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Halla Leather",
@@ -302,8 +401,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.5 Dexterity",
+    "offense_slot": "+2.5% Flanking Damage Bonus",
+    "defense_slot": "+3% Cold Damage Resistance",
     "acquisition": "* Random loot from . * Looted from hallas on the Plains. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Hardened Gurgut Skin",
@@ -311,8 +413,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Dexterity / +0.75 Cunning",
+    "offense_slot": "+1.75% chance to sunder target on hit",
+    "defense_slot": "+3.5% fire damage resistance",
     "acquisition": "* Looted from gurguts in the Frostback Basin. * Available at the Stone-Bear Hold Crafting Materials Merchant for (x30).",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Hardened Gurn Hide",
@@ -320,8 +425,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Dexterity / +0.75 Cunning",
+    "offense_slot": "+1.75% chance to sunder target on hit",
+    "defense_slot": "+1.75% chance to sunder attacker on being hit",
     "acquisition": "* Random loot from . * Looted from gurns in the Hissing Wastes. * Available at Emporium's Crafting Materials for (x100). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Hardened Tusket Skin",
@@ -329,8 +437,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.75 dexterity",
+    "offense_slot": "+3% flanking damage bonus",
+    "defense_slot": "+3.5% cold damage resistance",
     "acquisition": "* Looted from tuskets in the Frostback Basin.",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Ice Dragon Hide",
@@ -338,17 +449,23 @@
     "tier": 4,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+2 Dexterity",
+    "offense_slot": "+2% Critical chance",
+    "defense_slot": "+4% Cold damage resistance",
     "acquisition": "* Looted upon slaying Hakkon Wintersbreath in the Frostback Basin. (x14)",
-    "value": 19049
+    "value": 19.049
   },
   {
     "name": "Imbued Tusket Hide",
     "material_type": "Leather",
     "tier": 4,
-    "primary": "High armor rating",
+    "primary": "Very High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+2 Cunning",
+    "offense_slot": "+3.5% Critical damage",
+    "defense_slot": "+2% Ranged defense",
     "acquisition": "* Looted in the Frostback Basin, from imbued tuskets encountered in Swamp Kuldsdotten. * The number of Imbued Tusket that spawn appears to be capped at 6 with a fixed amount of Hides dropped for each with quantities similar to those listed as follows (if not identical): *1 - 10 Hides *2 - 8 Hides *3 - 10 Hides *4 - 10 Hides *5 - 8 Hides *6 - 10 Hides * Imbued Tusket are highly resistant to damage from any source except spirit damage, such as Mark of the Rift which will destroy them instantly.",
-    "value": 19049
+    "value": 19.049
   },
   {
     "name": "Lurker Scales",
@@ -356,8 +473,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.75 Cunning",
+    "offense_slot": "+3% critical damage",
+    "defense_slot": "+1.75% ranged defense",
     "acquisition": "* Random loot from . * Looted from lurkers in the Hissing Wastes. * Looted from lurkers in the Frostback Basin. * Available at the Stone-Bear Hold Crafting Materials Merchant for (x30). * Available at Emporium's Crafting Materials for (x100). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Nugskin",
@@ -365,8 +485,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Cunning",
+    "offense_slot": "+2% critical damage",
+    "defense_slot": "+1% ranged defense",
     "acquisition": "* Random loot from . * Looted from nugs. * Looted from tuskets in the Forbidden Oasis and on the Coast. * Six from Gather Leather war table operation with Cullen after Capturing Suledin Keep (repeatable). * Available at the Crossroads Merchant for (infinite amount). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Phoenix Scales",
@@ -374,8 +497,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Dexterity / +0.5 Cunning",
+    "offense_slot": "+1.5% chance to sunder target on hit",
+    "defense_slot": "+1.5% chance to sunder attacker on being hit",
     "acquisition": "* Random loot from . * Looted from phoenixes in the Approach. * Available for purchase on the Plains, from Master Taniel in the Dalish Encampment for (infinite amount). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Quillback Leather",
@@ -383,8 +509,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.5 Cunning",
+    "offense_slot": "+2.5% critical damage",
+    "defense_slot": "+1.5% ranged defense",
     "acquisition": "* Random loot from . * Looted from quillbacks in the Approach. * Available for purchase on the Plains, from Master Taniel in the Dalish Encampment for (infinite amount). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Ram Leather",
@@ -392,8 +521,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Dexterity",
+    "offense_slot": "+2% flanking damage bonus",
+    "defense_slot": "+2.5% cold damage resistance",
     "acquisition": "* Random loot from . * Looted from rams in Crestwood, the Hinterlands and on the Coast. * Available at the Crossroads Merchant in the Hinterlands for (infinite amount). * Available for purchase on the Plains, from Master Taniel in the Dalish Encampment for (infinite amount). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Red Hart Leather",
@@ -401,6 +533,9 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.75 Dexterity",
+    "offense_slot": "+3% flanking damage bonus",
+    "defense_slot": "+3.5% cold damage resistance",
     "acquisition": "* Available in Multiplayer only.",
     "value": null
   },
@@ -410,8 +545,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.5 Cunning",
+    "offense_slot": "+2.5% critical damage",
+    "defense_slot": "+1.5% ranged defense",
     "acquisition": "* Random loot from . * Looted from gurns in the Approach. * Looted from bogfishers in the Fallow Mire. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Snoufleur Skin",
@@ -419,8 +557,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.75 Dexterity",
+    "offense_slot": "+3% flanking damage bonus",
+    "defense_slot": "+3.5% cold damage resistance",
     "acquisition": "* Random loot from . * Looted from snoufleurs in Emprise du Lion and on the Plains. * Available at Emporium's Crafting Materials for (x100). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Varghest Scales",
@@ -428,8 +569,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Dexterity / +0.5 Cunning",
+    "offense_slot": "+1.5% chance to sunder target on hit",
+    "defense_slot": "+1.5% chance to sunder attacker on being hit",
     "acquisition": "* Random loot from . * Looted from varghests in the Approach. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Wyvern Scales",
@@ -437,8 +581,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Dexterity / +0.75 Cunning",
+    "offense_slot": "+1.75% Chance to sunder target on hit",
+    "defense_slot": "+3.5% Fire damage resistance",
     "acquisition": "* Random loot from . * Looted from wyverns in the Hissing Wastes. * Available at Emporium's Crafting Materials for (x100). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Bloodstone",
@@ -446,8 +593,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.5 Constitution",
+    "offense_slot": "+2.5% armor penetration",
+    "defense_slot": "+13 health",
     "acquisition": "* Random loot from . * Found in the Emerald Graves, Emprise du Lion and the Plains. * Six from Emprise du Lion Resources war table operation with Cullen (repeatable). * Three from Emprise du Lion Resources war table operation with Josephine (repeatable). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Blue Vitriol",
@@ -455,8 +605,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Strength",
+    "offense_slot": "+1% chance to stagger target on hit",
+    "defense_slot": "+1% chance to stagger attacker on being hit",
     "acquisition": "* Random loot from . * Found in the Fallow Mire. * Three from Fallow Mire Resources war table operation with Cullen (repeatable). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Dawnstone",
@@ -464,17 +617,23 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.75 Constitution",
+    "offense_slot": "+3% armor penetration",
+    "defense_slot": "+15 health",
     "acquisition": "* Random loot from . * Found in Emprise du Lion. * Available at Emporium's Crafting Materials for (x100). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Dragon Bone",
     "material_type": "Metal",
     "tier": 4,
-    "primary": "High armor rating",
+    "primary": "Very High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Constitution / +1 Strength",
+    "offense_slot": "+2% chance to sunder target on hit",
+    "defense_slot": "+4% fire damage resistance",
     "acquisition": "* Looted from high dragons. * Available at Emporium's Crafting Materials for (x40). * Available by the Crafting Materials Merchant in the Legion of the Dead Camp for (x150). * Looted in Storm Coast Fissure, from the southeast canister located within the Legion of the Dead Camp (x30). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 19049
+    "value": 19.049
   },
   {
     "name": "Drakestone",
@@ -482,8 +641,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Constitution",
+    "offense_slot": "+2% armor penetration",
+    "defense_slot": "+10 health",
     "acquisition": "* Random loot from . * Found in the Hinterlands and Valammar. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Everite",
@@ -491,8 +653,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.75 Strength",
+    "offense_slot": "+1.75% attack",
+    "defense_slot": "+1.75% melee defense",
     "acquisition": "* Random loot from . * Found in Emprise du Lion, the Emerald Graves and Frostback Basin. * Six from Gather Metals war table operation with Leliana after capturing Griffon Wing Keep (repeatable). * Available at the Stone-Bear Hold Crafting Materials Merchant for (x30). * Available at Emporium's Crafting Materials for (x100). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Ice Dragon Bone",
@@ -500,8 +665,11 @@
     "tier": 4,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+2 Strength",
+    "offense_slot": "+2% Attack",
+    "defense_slot": "+2% Melee defense",
     "acquisition": "* Looted upon slaying Hakkon Wintersbreath in the Frostback Basin. (x22) * Looted from a partially hidden high dragon skull found north of the Canyon Camp in the Frostback Basin (the skull is located in the uppermost section of the waterfall). (2-9)",
-    "value": 19049
+    "value": 19.049
   },
   {
     "name": "Iron",
@@ -509,8 +677,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Strength",
+    "offense_slot": "+1% attack",
+    "defense_slot": "+1% melee defense",
     "acquisition": "* Random loot from . * Found in Haven, the Hinterlands, Crestwood and on the Coast. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Lazurite",
@@ -518,8 +689,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Strength / +0.5 Constitution",
+    "offense_slot": "+1.5% chance to stagger target on hit",
+    "defense_slot": "+1.5% chance to stagger attacker on being hit",
     "acquisition": "* Random loot from . * Found in the Approach and the Hissing Wastes. * Six from Hissing Wastes Resources war table operation with Cullen (repeatable). * Three from Hissing Wastes Resources war table operation with Josephine (repeatable). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Nevarrite",
@@ -527,8 +701,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Strength / +0.75 Constitution",
+    "offense_slot": "+1.75% chance to stagger target on hit",
+    "defense_slot": "+1.75% chance to stagger attacker on being hit",
     "acquisition": "* Random loot from . * Found in Hissing Wastes. * Available at Emporium's Crafting Materials for (x100). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Obsidian",
@@ -536,8 +713,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Strength / +0.5 Constitution",
+    "offense_slot": "+1.5% chance to stagger target on hit",
+    "defense_slot": "+1.5% chance to stagger attacker on being hit",
     "acquisition": "* Random loot from . * Found in the Hinterlands (Blood Cliffs), Crestwood, Emerald Graves and the Exalted Plains. * Six from Crestwood Resources war table operation with Cullen (repeatable). * Three from Crestwood Resources war table operation with Josephine (repeatable). * Available from Gertrude in the Emerald Graves for (infinite amount). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Onyx",
@@ -545,8 +725,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Strength",
+    "offense_slot": "+1% chance to stagger target on hit",
+    "defense_slot": "+1% chance to stagger attacker on being hit",
     "acquisition": "* Random loot from . * Found in the Hinterlands. * Six from Hinterland Resources war table operation with Cullen (repeatable). * Three from Hinterland Resources war table operation with Josephine (repeatable). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Paragon's Luster",
@@ -554,8 +737,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.5 Strength",
+    "offense_slot": "+1.5% attack",
+    "defense_slot": "+1.5% melee defense",
     "acquisition": "* Random loot from . * Found in the Forbidden Oasis, the Approach, the Plains and the Flooded Caves in Crestwood. * Six from Western Approach Resources war table operation with Cullen (repeatable). * Three from Western Approach Resources war table operation with Josephine (repeatable). * Six from Gather Metals war table operation with Cullen after capturing Griffon Wing Keep (repeatable). * Four from Gather Metals war table operation with Josephine alongside two Everite after capturing Griffon Wing Keep (repeatable). * Available from Gertrude in the Emerald Graves for (infinite amount). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Pyrophite",
@@ -563,8 +749,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.5 Constitution",
+    "offense_slot": "+2.5% damage to guard",
+    "defense_slot": "+13 health",
     "acquisition": "* Random loot from . * Found in the Emerald Graves. * Six from Emerald Graves Resources war table operation with Cullen (repeatable). * Three from Emerald Graves Resources war table operation with Josephine (repeatable). * Available from Gertrude in the Emerald Graves for (infinite amount). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Serault Infused Glass",
@@ -572,8 +761,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.5 Strength",
+    "offense_slot": "+1.5% attack",
+    "defense_slot": "+1.5% melee defense",
     "acquisition": "* Available from Bonny Sims in Skyhold for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Serpentstone",
@@ -581,8 +773,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Strength",
+    "offense_slot": "+1% attack",
+    "defense_slot": "+1% melee defense",
     "acquisition": "* Random loot from . * Found on the Coast, the Forbidden Oasis and the Hissing Wastes. * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 2999
+    "value": 2.999
   },
   {
     "name": "Silverite",
@@ -590,8 +785,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Strength / +0.75 Constitution",
+    "offense_slot": "+1.75% chance to stagger target on hit",
+    "defense_slot": "+1.75% chance to stagger attacker on being hit",
     "acquisition": "* Random loot from . * Found in the Arbor Wilds, Emprise du Lion and the Frostback Basin. * Available at Emporium's Crafting Materials for (x100). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Stormheart",
@@ -599,8 +797,11 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.75 Strength",
+    "offense_slot": "+1.75% attack",
+    "defense_slot": "+1.75% melee defense",
     "acquisition": "* Random loot from . * Found in the Flooded Caves in Crestwood, the Emerald Graves and the Arbor Wilds. * Available at Emporium's Crafting Materials for (x100). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 1439
+    "value": 14.39
   },
   {
     "name": "Summer Stone",
@@ -608,8 +809,11 @@
     "tier": 1,
     "primary": "Low armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1 Constitution",
+    "offense_slot": "+2% damage to guard",
+    "defense_slot": "+10 health",
     "acquisition": "* Random loot from . * Found on the Coast and the Fallow Mire. * Three from Fallow Mire Resources war table operation with Cullen (repeatable). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 299
+    "value": 2.99
   },
   {
     "name": "Veil Quartz",
@@ -617,8 +821,11 @@
     "tier": 4,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+2 Constitution",
+    "offense_slot": "+3.5% Armor Penetration",
+    "defense_slot": "+16 Health",
     "acquisition": "* Looted after closing Fade rifts in the Frostback Basin. (5-9) * Four deposits can be found across the Frostback Basin. (5-9, see Gallery below) * Looted from a Qunari corpse found in The Grand Stairway section of the Deep Roads. (x22)",
-    "value": 19049
+    "value": 19.049
   },
   {
     "name": "Veridium",
@@ -626,8 +833,11 @@
     "tier": 2,
     "primary": "Medium armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.5 Strength",
+    "offense_slot": "+1.5% attack",
+    "defense_slot": "+1.5% melee defense",
     "acquisition": "* Random loot from . * Found in Crestwood, the Emerald Graves and on the Exalted Plains. * Looted in Hinterlands from a chest on the far north side of the Blood Cliffs region. * Six from Exalted Plains Resources war table operation with Cullen (repeatable). * Three from Exalted Plains Resources war table operation with Josephine (repeatable). * Available at Emporium's Crafting Materials for (infinite amount). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (infinite amount). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 630
+    "value": 6.3
   },
   {
     "name": "Volcanic Aurum",
@@ -635,7 +845,10 @@
     "tier": 3,
     "primary": "High armor rating",
     "staff_damage_type": null,
+    "utility_slot": "+1.75 Constitution",
+    "offense_slot": "+3% damage to guard",
+    "defense_slot": "+15 health",
     "acquisition": "* Random loot from . * Found in the Hissing Wastes, inside The Canyon. * Available at Emporium's Crafting Materials for (x100). * Available at the Crafting Materials Merchant in the Legion of the Dead Camp for (x100). * Available at the Winter Palace Merchant for (infinite amount).",
-    "value": 14399
+    "value": 14.399
   }
 ]

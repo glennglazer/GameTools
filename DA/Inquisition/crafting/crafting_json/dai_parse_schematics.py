@@ -27,6 +27,8 @@ def strip_links(text: str) -> str:
     text = re.sub(r"\[\[([^\]|]+)\|([^\]]+)\]\]", r"\2", text)
     text = re.sub(r"\[\[([^\]]+)\]\]", r"\1", text)
     text = re.sub(r"'{2,3}", "", text)
+    # Replace <br> separators with " / " before stripping remaining HTML
+    text = re.sub(r"<br\s*/?>", " / ", text, flags=re.IGNORECASE)
     text = re.sub(r"<[^>]+>", "", text)
     return text.strip()
 
@@ -98,9 +100,10 @@ def parse_template_fields(block: str) -> dict[str, str]:
 
 # ── slot parser ───────────────────────────────────────────────────────────────
 
-# Matches: '''Primary:''' 4 Metal or '''Masterwork:''' 1 (any)
+# Matches armor/weapon primary slots (wiki uses '''Armor:''' and '''Damage:''') and
+# the standard slot types.  "Armor" and "Damage" are normalized to "Primary".
 _SLOT_RE = re.compile(
-    r"'''(Primary|Utility|Offense|Defense|Masterwork):'''\s*(\d+)\s*([\w\s\-/()]+?)(?=<br|'''|$)",
+    r"'''(Primary|Armor|Damage|Utility|Offense|Defense|Masterwork):'''\s*(\d+)\s*([\w\s\-/()]+?)(?=<br|'''|$)",
     re.IGNORECASE,
 )
 
@@ -109,11 +112,15 @@ def parse_slots(stats: str) -> list[dict]:
     """Parse the stats field into a list of {slot_type, qty, material_type} dicts.
 
     Input example:
-        '''Primary:''' 4 Metal <br>'''Utility:''' 2 Cloth <br>'''Masterwork:''' 1 (any)
+        '''Armor:''' 21 Leather <br>'''Defense:''' 6 Leather <br>'''Masterwork:''' 1 (any)
     """
     slots = []
     for m in _SLOT_RE.finditer(stats):
-        slot_type = m.group(1).strip().capitalize()
+        raw_type = m.group(1).strip()
+        if raw_type.lower() in ("armor", "damage"):
+            slot_type = "Primary"
+        else:
+            slot_type = raw_type.capitalize()
         qty = int(m.group(2))
         material_type = m.group(3).strip().rstrip(".")
         # Normalize "any" for masterwork
@@ -127,18 +134,46 @@ def parse_slots(stats: str) -> list[dict]:
 
 def extract_tier(name: str, fields: dict[str, str]) -> int | None:
     """Try to extract tier from schematic name or template fields."""
-    # E.g. "Prowler Armor Schematic" (Tier 2 hidden in description or requires)
-    for source in (name, fields.get("description", ""), fields.get("requires", "")):
+    # Plain integer |tier = N field takes priority (e.g. |tier = 4)
+    tier_raw = fields.get("tier", "").strip()
+    if tier_raw.isdigit():
+        return int(tier_raw)
+    for source in (name, fields.get("description", ""), fields.get("requires", ""), tier_raw):
         m = re.search(r"[Tt]ier\s*(\d)", source)
         if m:
             return int(m.group(1))
     # Roman numeral in description: Tier I..IV
     roman = {"I": 1, "II": 2, "III": 3, "IV": 4}
-    for source in (name, fields.get("description", ""), fields.get("requires", "")):
+    for source in (name, fields.get("description", ""), fields.get("requires", ""), tier_raw):
         m = re.search(r"[Tt]ier\s*(IV|III|II|I)\b", source)
         if m:
             return roman[m.group(1)]
     return None
+
+
+# ── stat-range parser (armor_values / damage_values) ─────────────────────────
+
+_STAT_RANGE_RE = re.compile(
+    r"(\d+(?:\.\d+)?)\s*[–\-]\s*(\d+(?:\.\d+)?)\s*[–\-]\s*(\d+(?:\.\d+)?)\s*[–\-]\s*(\d+(?:\.\d+)?)"
+)
+
+
+def parse_stat_range(raw: str) -> dict | None:
+    """Parse 'N–N–N–N' range into {Low, Medium, High, Very High} dict.
+
+    Handles both en-dash (–) and hyphen (-) separators from wiki pages.
+    Returns None if the field is absent or unparseable.
+    """
+    if not raw:
+        return None
+    m = _STAT_RANGE_RE.search(raw.strip())
+    if not m:
+        return None
+    vals = []
+    for i in range(1, 5):
+        v = float(m.group(i))
+        vals.append(int(v) if v == int(v) else round(v, 2))
+    return {"Low": vals[0], "Medium": vals[1], "High": vals[2], "Very High": vals[3]}
 
 
 # ── class restriction ─────────────────────────────────────────────────────────
@@ -156,8 +191,13 @@ def extract_class_restriction(requires: str) -> str | None:
 # ── acquisition parser ────────────────────────────────────────────────────────
 
 def parse_acquisition(fields: dict[str, str]) -> str | None:
-    """Return clean acquisition text, or None."""
-    raw = fields.get("acquisition", "") or fields.get("location", "")
+    """Return clean acquisition text, or None.
+
+    Rune schematic pages use |locations = ... (plural) rather than |acquisition.
+    """
+    raw = (fields.get("acquisition", "")
+           or fields.get("location", "")
+           or fields.get("locations", ""))
     if not raw:
         return None
     return clean_text(raw) or None
@@ -185,6 +225,7 @@ def parse_armor_schematic(page: str, schematic_type: str, wikitext: str) -> dict
     requires_raw = fields.get("requires", "")
     class_restriction = extract_class_restriction(requires_raw)
     acquisition = parse_acquisition(fields)
+    armor_values = parse_stat_range(fields.get("armor", ""))
 
     return {
         "name": name,
@@ -192,6 +233,7 @@ def parse_armor_schematic(page: str, schematic_type: str, wikitext: str) -> dict
         "tier": tier,
         "class_restriction": class_restriction,
         "slots": json.dumps(slots),
+        "armor_values": json.dumps(armor_values) if armor_values else None,
         "acquisition": acquisition,
         "requires": clean_text(requires_raw) or None,
     }
@@ -217,12 +259,16 @@ def parse_weapon_schematic(page: str, weapon_type: str, wikitext: str) -> dict |
     tier = extract_tier(name, fields)
     acquisition = parse_acquisition(fields)
     requires_raw = fields.get("requires", "")
+    damage_values = parse_stat_range(fields.get("damage", ""))
+    dps_values = parse_stat_range(fields.get("dps", ""))
 
     return {
         "name": name,
         "weapon_type": weapon_type,
         "tier": tier,
         "slots": json.dumps(slots),
+        "damage_values": json.dumps(damage_values) if damage_values else None,
+        "dps_values": json.dumps(dps_values) if dps_values else None,
         "acquisition": acquisition,
         "requires": clean_text(requires_raw) or None,
     }
@@ -230,8 +276,10 @@ def parse_weapon_schematic(page: str, weapon_type: str, wikitext: str) -> dict |
 
 # ── rune schematic parser ─────────────────────────────────────────────────────
 
+# Matches list items like:  :{{:Blank Runestone (Inquisition)|style=iconmini}} (1)
+# Group 1 = full page name (e.g. "Blank Runestone (Inquisition)"),  Group 2 = qty
 _MATERIAL_ROW_RE = re.compile(
-    r"\|\s*\[\[([^\]|]+)(?:\|[^\]]*)?\]\]\s*\|\|\s*(\d+)"
+    r":{{:([^|{}]+?)\|[^}]*}}\s*\((\d+)\)"
 )
 
 
@@ -256,6 +304,7 @@ def parse_rune_schematic(
         acquisition = parse_acquisition(fields)
 
     # Extract materials from "== Materials required ==" section
+    # Format: :{{:PageName (Inquisition)|style=iconmini}} (N)
     materials = []
     mat_section_m = re.search(
         r"== Materials required ==\s*\n(.*?)(?:\n==|\Z)", schematic_wt, re.DOTALL
@@ -264,6 +313,8 @@ def parse_rune_schematic(
         mat_section = mat_section_m.group(1)
         for rm in _MATERIAL_ROW_RE.finditer(mat_section):
             mat_name = rm.group(1).strip()
+            # Strip disambiguation suffix like " (Inquisition)"
+            mat_name = re.sub(r"\s*\([^)]+\)\s*$", "", mat_name).strip()
             qty = int(rm.group(2))
             materials.append({"material": mat_name, "qty": qty})
 
@@ -276,8 +327,8 @@ def parse_rune_schematic(
         if rune_block:
             rune_fields = parse_template_fields(rune_block)
             rune_name = clean_text(rune_fields.get("name", "")) or rune_page
-            # Effect is in the stats field for rune items
-            raw_stats = rune_fields.get("stats", "")
+            # Rune item pages use |effects = ...; some use |stats =
+            raw_stats = rune_fields.get("effects", "") or rune_fields.get("stats", "")
             rune_effect = clean_text(raw_stats) or None
             # Rune type from item type field or description
             rune_type_raw = rune_fields.get("type", "") or rune_fields.get("itemtype", "")

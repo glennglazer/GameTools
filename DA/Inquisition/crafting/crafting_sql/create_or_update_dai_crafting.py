@@ -78,7 +78,11 @@ def _to_row_set(df: pd.DataFrame) -> frozenset:
 
 
 def full_replace(df: pd.DataFrame, table: str, conn: sqlite3.Connection) -> None:
-    """Replace table rows only if content differs from current DB."""
+    """Replace table rows only if content differs from current DB.
+
+    If the DataFrame's columns differ from the existing table schema (new columns
+    added or removed), the table is dropped and recreated before reloading.
+    """
     cur = conn.cursor()
     exists = cur.execute(
         f"SELECT name FROM sqlite_master WHERE type='table' AND name='{table}'"
@@ -95,6 +99,20 @@ def full_replace(df: pd.DataFrame, table: str, conn: sqlite3.Connection) -> None
         return
 
     df_old = pd.read_sql_query(f"SELECT * FROM {table}", conn)
+
+    # Schema changed \u2192 drop and recreate so pandas can apply the new DDL
+    if set(df.columns) != set(df_old.columns):
+        cur.execute(f"DROP TABLE {table}")
+        conn.commit()
+        df.to_sql(table, conn, if_exists="append", method="multi", index=False)
+        added_cols = sorted(set(df.columns) - set(df_old.columns))
+        removed_cols = sorted(set(df_old.columns) - set(df.columns))
+        parts = []
+        if added_cols:   parts.append(f"added cols: {', '.join(added_cols)}")
+        if removed_cols: parts.append(f"removed cols: {', '.join(removed_cols)}")
+        print(f"  {len(df):4d} rows \u2192 {table} (schema updated \u2014 {'; '.join(parts)})")
+        return
+
     old_rows = _to_row_set(df_old.reindex(columns=df.columns))
     new_rows = _to_row_set(df)
 

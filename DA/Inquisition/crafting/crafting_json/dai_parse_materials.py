@@ -124,7 +124,7 @@ def extract_tier(name: str, fields: dict[str, str]) -> int | None:
 #   "Low armor rating (staff damage type: cold)"
 #   "High armor rating (staff damage type: lightning)"
 _PRIMARY_RE = re.compile(
-    r"(Low|Medium|High) armor rating(?:\s*\(staff damage type:\s*(\w+)\))?",
+    r"(Very High|High|Medium|Low) armor rating(?:\s*\(staff damage type:\s*(\w+)\))?",
     re.IGNORECASE,
 )
 
@@ -135,7 +135,7 @@ def parse_primary(primary_raw: str) -> tuple[str | None, str | None]:
         return None, None
     m = _PRIMARY_RE.search(primary_raw)
     if m:
-        rating = m.group(1).capitalize() + " armor rating"
+        rating = m.group(1).title() + " armor rating"
         staff_type = m.group(2) if m.group(2) else None
         return rating, staff_type
     return clean_text(primary_raw) or None, None
@@ -143,19 +143,27 @@ def parse_primary(primary_raw: str) -> tuple[str | None, str | None]:
 
 # ── value (gold) parser ────────────────────────────────────────────────────────
 
-def parse_value(fields: dict[str, str]) -> int | None:
-    """Extract numeric gold value from the value/cost field."""
+def parse_value(fields: dict[str, str]) -> float | None:
+    """Extract numeric gold value from the value/cost field.
+
+    CraftingMaterialTransformer stores value as a plain decimal in gold
+    (e.g. '14.39'), NOT as a {{CurrencyInquisition|N}} template.  Stripping
+    non-digits would turn '14.39' into 1439; we parse as float instead.
+    """
     raw = fields.get("value", "") or fields.get("cost", "")
     if not raw:
         return None
-    # {{CurrencyInquisition|N}} → N (already in gold)
-    m = re.search(r"\{\{CurrencyInquisition\|(\d+)\}\}", raw)
+    # {{CurrencyInquisition|N}} → N (some pages use this form)
+    m = re.search(r"\{\{CurrencyInquisition\|(\d+(?:\.\d+)?)\}\}", raw)
     if m:
-        return int(m.group(1))
-    # Plain integer
-    raw_clean = re.sub(r"[^\d]", "", raw)
-    if raw_clean:
-        return int(raw_clean)
+        return float(m.group(1))
+    # Plain decimal / integer (e.g. "14.39" or "15")
+    try:
+        v = float(raw.strip())
+        if v > 0:
+            return round(v, 4)
+    except ValueError:
+        pass
     return None
 
 
@@ -184,12 +192,19 @@ def parse_crafting_material(page: str, material_type: str, wikitext: str) -> dic
     acquisition_raw = fields.get("acquisition", "") or fields.get("location", "")
     acquisition = clean_text(acquisition_raw) or None
 
+    utility_slot = clean_text(fields.get("utility", "")) or None
+    offense_slot = clean_text(fields.get("offense", "")) or None
+    defense_slot = clean_text(fields.get("defense", "")) or None
+
     return {
         "name": name,
         "material_type": material_type,
         "tier": tier,
         "primary": primary,
         "staff_damage_type": staff_damage_type,
+        "utility_slot": utility_slot,
+        "offense_slot": offense_slot,
+        "defense_slot": defense_slot,
         "acquisition": acquisition,
         "value": value,
     }

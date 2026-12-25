@@ -4,215 +4,215 @@
     "rune_name": "Cleansing Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Corpse Heart\", \"qty\": 6}]",
+    "rune_effect": "+20 Damage vs. Corrupted",
+    "acquisition": "Fallow Mire"
   },
   {
     "name": "Corrupting Rune Schematic",
     "rune_name": "Corrupting Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Red Lyrium\", \"qty\": 6}]",
+    "rune_effect": "+20 Damage vs. Living",
+    "acquisition": "Undercroft, Skyhold"
   },
   {
     "name": "Demon-Slaying Rune Schematic",
     "rune_name": "Demon-Slaying Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Dragon Blood\", \"qty\": 6}]",
+    "rune_effect": "+20 Damage vs. Demons",
+    "acquisition": "Skyhold"
   },
   {
     "name": "Dragon-Slaying Rune Schematic",
     "rune_name": "Dragon-Slaying Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Giant Spider Gland\", \"qty\": 6}]",
+    "rune_effect": "+20 Damage vs. Dragons",
+    "acquisition": "Skyhold"
   },
   {
     "name": "Fire Rune Schematic",
     "rune_name": "Fire Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Fire Essence\", \"qty\": 6}]",
+    "rune_effect": "+10 Fire Damage",
+    "acquisition": "Hinterlands / Western Approach / Hissing Wastes"
   },
   {
     "name": "Frost Rune Schematic",
     "rune_name": "Frost Rune",
     "rune_type": null,
     "tier": null,
-    "materials": "[]",
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Frost Essence\", \"qty\": 6}]",
     "rune_effect": null,
-    "acquisition": null
+    "acquisition": "Hinterlands / Western Approach / Emprise Du Lion"
   },
   {
     "name": "Lightning Rune Schematic",
     "rune_name": "Lightning Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Lightning Essence\", \"qty\": 6}]",
+    "rune_effect": "+10 Electricity Damage",
+    "acquisition": "Storm Coast / Crestwood / Emerald Graves"
   },
   {
     "name": "Master Cleansing Rune Schematic",
     "rune_name": "Master Cleansing Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Arcane Horror Heart\", \"qty\": 6}]",
+    "rune_effect": "+32 Damage vs. Corrupted",
+    "acquisition": "Still Ruins, Western Approach"
   },
   {
     "name": "Master Corrupting Rune Schematic",
     "rune_name": "Master Corrupting Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Intense Red Lyrium\", \"qty\": 6}]",
+    "rune_effect": "+32 Damage vs. Living",
+    "acquisition": "Echoback Fort, Western Approach"
   },
   {
     "name": "Master Demon-Slaying Rune Schematic",
     "rune_name": "Master Demon-Slaying Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Intense Dragon Blood\", \"qty\": 6}]",
+    "rune_effect": "+32 Damage vs. Demons",
+    "acquisition": "Caer Bronach, Crestwood"
   },
   {
     "name": "Master Dragon-Slaying Rune Schematic",
     "rune_name": "Master Dragon-Slaying Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Poison Spider Glands\", \"qty\": 6}]",
+    "rune_effect": "+32 Damage vs. Dragons",
+    "acquisition": "Dragon Island, Storm Coast"
   },
   {
     "name": "Master Fire Rune Schematic",
     "rune_name": "Master Fire Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Intense Fire Essence\", \"qty\": 6}]",
+    "rune_effect": "+16 Fire Damage",
+    "acquisition": "Hinterlands / Western Approach / Hissing Wastes"
   },
   {
     "name": "Master Frost Rune Schematic",
     "rune_name": "Master Frost Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Intense Frost Essence\", \"qty\": 6}]",
+    "rune_effect": "+16 Cold Damage",
+    "acquisition": "Hinterlands / Western Approach / Emprise Du Lion"
   },
   {
     "name": "Master Lightning Rune Schematic",
     "rune_name": "Master Lightning Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Intense Lightning Essence\", \"qty\": 6}]",
+    "rune_effect": "+16 Electricity Damage",
+    "acquisition": "Storm Coast / Crestwood / Emerald Graves"
   },
   {
     "name": "Master Spirit Rune Schematic",
     "rune_name": "Master Spirit Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Intense Spirit Essence\", \"qty\": 9}]",
+    "rune_effect": "+16 Spirit Damage",
+    "acquisition": "Western Approach / Cradle of Sulevin"
   },
   {
     "name": "Spirit Rune Schematic",
     "rune_name": "Spirit Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Spirit Essence\", \"qty\": 9}]",
+    "rune_effect": "+10 Spirit Damage",
+    "acquisition": "Western Approach / Cradle of Sulevin"
   },
   {
     "name": "Superb Cleansing Rune Schematic",
     "rune_name": "Superb Cleansing Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Revenant Heart\", \"qty\": 6}]",
+    "rune_effect": "+50 Damage vs. Corrupted",
+    "acquisition": "Suledin Keep, Emprise Du Lion"
   },
   {
     "name": "Superb Corrupting Rune Schematic",
     "rune_name": "Superb Corrupting Rune",
     "rune_type": null,
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Pure Red Lyrium\", \"qty\": 6}]",
+    "rune_effect": "+50 Damage vs. Living",
+    "acquisition": "Shrine of Dumat / Skyhold"
   },
   {
     "name": "Superb Demon-Slaying Rune Schematic",
     "rune_name": "Superb Demon-Slaying Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Pure Dragon Blood\", \"qty\": 6}]",
+    "rune_effect": "+50 Damage vs. Demons",
+    "acquisition": "Hissing Wastes"
   },
   {
     "name": "Superb Dragon-Slaying Rune Schematic",
     "rune_name": "Superb Dragon-Slaying Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Wyvern Poison Glands\", \"qty\": 6}]",
+    "rune_effect": "+50 Damage vs. Dragons",
+    "acquisition": "Shrine of Dumat / Skyhold"
   },
   {
     "name": "Superb Fire Rune Schematic",
     "rune_name": "Superb Fire Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Pure Fire Essence\", \"qty\": 6}]",
+    "rune_effect": "+25 Fire Damage",
+    "acquisition": "Hinterlands / Western Approach / Hissing Wastes"
   },
   {
     "name": "Superb Frost Rune Schematic",
     "rune_name": "Superb Frost Rune",
     "rune_type": null,
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Pure Frost Essence\", \"qty\": 6}]",
+    "rune_effect": "+25 Cold Damage",
+    "acquisition": "Hinterlands / Western Approach / Emprise Du Lion"
   },
   {
     "name": "Superb Lightning Rune Schematic",
     "rune_name": "Superb Lightning Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Pure Lightning Essence\", \"qty\": 6}]",
+    "rune_effect": "+25 Electricity Damage",
+    "acquisition": "Storm Coast / Crestwood / Emerald Graves"
   },
   {
     "name": "Superb Spirit Rune Schematic",
     "rune_name": "Superb Spirit Rune",
     "rune_type": "Rune",
     "tier": null,
-    "materials": "[]",
-    "rune_effect": null,
-    "acquisition": null
+    "materials": "[{\"material\": \"Blank Runestone\", \"qty\": 1}, {\"material\": \"Pure Spirit Essence\", \"qty\": 9}]",
+    "rune_effect": "+25 Spirit Damage",
+    "acquisition": "Western Approach / Cradle of Sulevin"
   }
 ]
