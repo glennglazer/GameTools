@@ -124,13 +124,14 @@ jobs:
 
   # ──────────────────────────────────────────────────────────────────────────
   # macOS (Apple Silicon native; runs on Intel Macs via Rosetta 2)
-  # Uses macos-latest.  arm64-specific labels (macos-14, macos-15) require a
-  # plan tier this account does not have.  macos-latest may queue during peak
-  # hours but will eventually acquire a runner.
+  # Best-effort: macOS arm64 runners are not reliably available on this plan.
+  # continue-on-error means the release publishes from Windows even if this
+  # job fails.  When a macOS runner does succeed the .dmg is attached too.
   # ──────────────────────────────────────────────────────────────────────────
   build-macos:
     name: Build macOS
     runs-on: macos-latest
+    continue-on-error: true
     steps:
       - uses: actions/checkout@v4
 
@@ -214,7 +215,7 @@ jobs:
         with:
           name: macos-dmg
           path: dist_out/GameTools_TES_*_macOS.dmg
-          if-no-files-found: error
+          if-no-files-found: warn
 
   # ──────────────────────────────────────────────────────────────────────────
   # Publish GitHub Release
@@ -222,6 +223,7 @@ jobs:
   release:
     name: Create GitHub Release
     needs: [build-windows, build-macos]
+    if: always() && needs.build-windows.result == 'success'
     runs-on: ubuntu-latest
     steps:
       - name: Parse version from tag
@@ -230,9 +232,17 @@ jobs:
 
       - uses: actions/checkout@v4
 
-      - name: Download all artifacts
+      - name: Download Windows artifact
         uses: actions/download-artifact@v4
         with:
+          name: windows-installer
+          path: release_assets/
+
+      - name: Download macOS artifact (if available)
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: macos-dmg
           path: release_assets/
 
       - name: Add README to release assets
@@ -254,7 +264,10 @@ jobs:
             | Platform | File |
             |---|---|
             | Windows 10/11 (x64) | `GameTools_TES_${{ steps.version.outputs.VERSION }}_Setup.exe` |
-            | macOS (Apple Silicon + Intel via Rosetta 2) | `GameTools_TES_${{ steps.version.outputs.VERSION }}_macOS.dmg` |
+            | macOS (Apple Silicon + Intel via Rosetta 2) | `GameTools_TES_${{ steps.version.outputs.VERSION }}_macOS.dmg` *(if present — see note below)* |
+
+            > **macOS**: The .dmg is built on a best-effort basis. If it is not attached to this
+            > release, macOS users can run the app directly from source: `pip install -r TES/executables/src/requirements.txt && python TES/executables/src/main.py`
 
             📄 **See `README.md` in this release for installation instructions and first-time setup.**
 
