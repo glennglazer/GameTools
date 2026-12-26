@@ -252,7 +252,7 @@ jobs:
           path: release_assets/
 
       - name: Add README to release assets
-        run: cp TES/executables/README.md release_assets/README.md 2>/dev/null || cp executables/README.md release_assets/README.md 2>/dev/null || echo "No README found (skipping)"
+        run: cp README.md release_assets/README.md
 
       - name: Create Release
         uses: softprops/action-gh-release@v2.3.2
