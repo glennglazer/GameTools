@@ -26,5 +26,8 @@ This software makes queries to the Anthropic API. Use of the Anthropic API is
 subject to Anthropic's Terms of Service: https://www.anthropic.com/terms
 
 Game data is sourced from the Unofficial Elder Scrolls Pages (UESP)
-and the Fandom Elder Scrolls Wiki. All game content is property of
+and the Fandom Elder Scrolls Wiki. All Elder Scrolls content is property of
 Bethesda Softworks / ZeniMax Media.
+
+Game data is also sourced from the Dragon Age Wiki (dragonage.fandom.com).
+All Dragon Age content is property of BioWare / Electronic Arts.
